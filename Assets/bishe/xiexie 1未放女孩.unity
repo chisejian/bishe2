@@ -30176,6 +30176,7 @@ MonoBehaviour:
   - {fileID: 2145814587}
   - {fileID: 1486657909}
   - {fileID: 410309973}
+  meshAsset: {fileID: 0}
   ownedObjects:
   - {fileID: 427929860}
   - {fileID: 133523369}
@@ -58130,6 +58131,16 @@ MonoBehaviour:
   irregularity: 0.35
   trunkBend: 0.07
   trunkTwist: 0
+  useReferenceTrunk: 0
+  referenceTrunk: {fileID: 0}
+  referenceBranchStretch: 1
+  referenceCrownOffset: 0
+  referenceBend: 0
+  referenceBendDirection: 0
+  referenceAddedBranches: 0
+  referenceCrownStart: 0.48
+  referenceCrownBaseRatio: 0.16
+  referenceCanopyVersion: 0
   branchTipRatio: 0.24
   radialSides: 8
   crownProfile:
@@ -58356,6 +58367,7 @@ MonoBehaviour:
     parentT: 0
     isTrunk: 1
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.30881882, y: 5.5246577, z: 0.05925992}
     - {x: 2.3728538, y: 7.508235, z: -0.03724876}
@@ -58367,6 +58379,7 @@ MonoBehaviour:
     parentT: 0.27636364
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.35016316, y: 6.579621, z: 0.06058322}
     - {x: -1.3092198, y: 8.281671, z: 1.2788626}
@@ -58378,6 +58391,7 @@ MonoBehaviour:
     parentT: 0.32909092
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.38209102, y: 7.634892, z: 0.055125006}
     - {x: 0.5743425, y: 9.5205965, z: -2.1278872}
@@ -58389,6 +58403,7 @@ MonoBehaviour:
     parentT: 0.38181818
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.40414202, y: 8.690351, z: 0.042120203}
     - {x: 2.2239532, y: 10.39583, z: 1.8313226}
@@ -58400,6 +58415,7 @@ MonoBehaviour:
     parentT: 0.43454546
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.41679245, y: 9.745866, z: 0.022926215}
     - {x: -2.080844, y: 11.498473, z: -0.36320996}
@@ -58411,6 +58427,7 @@ MonoBehaviour:
     parentT: 0.4872727
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.41923502, y: 10.801321, z: -0.0026613786}
     - {x: 2.4825351, y: 12.290093, z: -1.0393074}
@@ -58422,6 +58439,7 @@ MonoBehaviour:
     parentT: 0.53999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.41025883, y: 11.856571, z: -0.034629006}
     - {x: -0.73184055, y: 13.206084, z: 1.7037174}
@@ -58433,6 +58451,7 @@ MonoBehaviour:
     parentT: 0.59272724
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.39141354, y: 12.911597, z: -0.069441125}
     - {x: -0.6327857, y: 14.100387, z: -1.8520412}
@@ -58444,6 +58463,7 @@ MonoBehaviour:
     parentT: 0.6454545
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.36287564, y: 13.966311, z: -0.10705542}
     - {x: 2.4271092, y: 15.061831, z: 0.5299754}
@@ -58455,6 +58475,7 @@ MonoBehaviour:
     parentT: 0.6981818
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.32590836, y: 15.020802, z: -0.14371015}
     - {x: -1.7884003, y: 16.136162, z: 0.46341318}
@@ -58466,6 +58487,7 @@ MonoBehaviour:
     parentT: 0.7509091
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.27972558, y: 16.075024, z: -0.17740038}
     - {x: 1.1866797, y: 16.759182, z: -1.4230975}
@@ -58477,6 +58499,7 @@ MonoBehaviour:
     parentT: 0.8036363
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.7592902, y: 8.546069, z: -0.030690603}
     - {x: 4.0671606, y: 8.890647, z: -0.7900448}
@@ -58488,6 +58511,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.3693185, y: 9.424596, z: 0.056093838}
     - {x: 5.1230965, y: 9.750913, z: 1.3661062}
@@ -58499,6 +58523,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -2.444948, y: 9.164367, z: 2.129148}
     - {x: -2.4473891, y: 9.735169, z: 3.1526928}
@@ -58510,6 +58535,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.7123744, y: 9.849167, z: 3.0955446}
     - {x: -4.5335255, y: 10.1406555, z: 2.6825192}
@@ -58521,6 +58547,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.72575265, y: 10.501557, z: -3.6203704}
     - {x: 0.20167795, y: 10.704629, z: -4.531323}
@@ -58532,6 +58559,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.9185672, y: 11.281899, z: -5.3100777}
     - {x: 1.9280453, y: 11.497539, z: -5.626476}
@@ -58543,6 +58571,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.5704296, y: 11.254769, z: 3.054703}
     - {x: 4.692708, y: 12.190543, z: 2.2688012}
@@ -58554,6 +58583,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.0602107, y: 11.820108, z: 4.3123083}
     - {x: 5.0025396, y: 12.132721, z: 5.0193076}
@@ -58565,6 +58595,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.8411505, y: 12.387243, z: -0.6964747}
     - {x: -4.1418076, y: 13.1450405, z: 0.7025907}
@@ -58576,6 +58607,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -5.730528, y: 12.99197, z: -1.1157833}
     - {x: -6.1933284, y: 13.211516, z: -2.0602956}
@@ -58587,6 +58619,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.9916263, y: 13.03424, z: -1.7185951}
     - {x: 4.114403, y: 13.807993, z: -2.8961837}
@@ -58598,6 +58631,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.623688, y: 13.507324, z: -2.3773088}
     - {x: 6.1153216, y: 14.188348, z: -1.4647578}
@@ -58609,6 +58643,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -1.4853436, y: 13.881735, z: 2.987651}
     - {x: -1.0628623, y: 14.056249, z: 4.211995}
@@ -58620,6 +58655,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -2.223171, y: 14.314112, z: 4.3912}
     - {x: -3.4284296, y: 14.543054, z: 3.7770321}
@@ -58631,6 +58667,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -1.3911773, y: 14.677226, z: -3.1447294}
     - {x: -2.4597917, y: 14.832223, z: -2.9829595}
@@ -58642,6 +58679,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -2.1902857, y: 15.000568, z: -4.4812446}
     - {x: -1.6174357, y: 15.477733, z: -5.297107}
@@ -58653,6 +58691,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.938852, y: 15.568398, z: 1.0609037}
     - {x: 4.5665364, y: 15.746055, z: -0.00032952428}
@@ -58664,6 +58703,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.4502835, y: 15.798559, z: 1.6518886}
     - {x: 4.9382963, y: 15.897247, z: 2.944956}
@@ -58675,6 +58715,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.347981, y: 16.651634, z: 0.94566405}
     - {x: -3.5619369, y: 16.958088, z: 2.0323143}
@@ -58686,6 +58727,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -4.9178357, y: 16.88555, z: 1.4630122}
     - {x: -5.5523453, y: 17.215017, z: 0.42549786}
@@ -58697,6 +58739,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 1.874058, y: 17.054304, z: -2.3608518}
     - {x: 1.7245046, y: 17.367577, z: -2.965354}
@@ -58708,6 +58751,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 2.5561109, y: 17.14815, z: -3.2856798}
     - {x: 3.3713307, y: 17.705717, z: -3.2953572}
@@ -58719,6 +58763,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.3389435, y: 9.034513, z: -1.3481073}
     - {x: 4.1762195, y: 9.088015, z: -1.7008159}
@@ -58730,6 +58775,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.6385727, y: 9.071049, z: -1.8778495}
     - {x: 5.0535045, y: 9.279719, z: -1.8221985}
@@ -58741,6 +58787,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.8807087, y: 9.809056, z: 2.3983195}
     - {x: 5.147579, y: 10.056592, z: 2.8429065}
@@ -58752,6 +58799,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.622239, y: 9.697911, z: 3.3296187}
     - {x: 3.9232671, y: 9.789429, z: 3.6771693}
@@ -58763,6 +58811,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -2.5321631, y: 10.010175, z: 3.8931124}
     - {x: -2.094213, y: 10.0395, z: 3.9726503}
@@ -58774,6 +58823,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -2.6978638, y: 10.157931, z: 4.6463523}
     - {x: -3.138852, y: 10.234772, z: 4.8395867}
@@ -58785,6 +58835,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -5.166185, y: 10.232304, z: 2.344238}
     - {x: -5.4438915, y: 10.310408, z: 2.6710372}
@@ -58796,6 +58847,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -5.7531, y: 10.203888, z: 2.0132947}
     - {x: -5.5962005, y: 10.412823, z: 1.673123}
@@ -58807,6 +58859,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -0.28125325, y: 10.706885, z: -5.2253284}
     - {x: -0.81410533, y: 10.771436, z: -5.3200693}
@@ -58818,6 +58871,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -0.7588156, y: 10.580408, z: -5.8103695}
     - {x: -0.3944108, y: 10.837215, z: -6.2740374}
@@ -58829,6 +58883,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 2.752055, y: 11.508666, z: -5.837154}
     - {x: 2.5409265, y: 11.734138, z: -6.2157497}
@@ -58840,6 +58895,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.4986157, y: 11.388934, z: -5.9905663}
     - {x: 3.7843645, y: 11.500311, z: -5.615357}
@@ -58851,6 +58907,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.483161, y: 12.6636305, z: 1.6996024}
     - {x: 5.0080185, y: 12.87128, z: 0.93472147}
@@ -58862,6 +58919,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 6.3264403, y: 12.981131, z: 1.0765965}
     - {x: 6.807906, y: 13.500127, z: 1.67121}
@@ -58873,6 +58931,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.870006, y: 12.269, z: 5.5302076}
     - {x: 4.958558, y: 12.45908, z: 5.692008}
@@ -58884,6 +58943,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.6599917, y: 12.313427, z: 6.0116024}
     - {x: 4.368277, y: 12.507132, z: 5.8166423}
@@ -58895,6 +58955,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -4.425475, y: 13.502105, z: 1.7177938}
     - {x: -3.9857984, y: 13.690683, z: 2.291796}
@@ -58906,6 +58967,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -4.7724924, y: 13.678062, z: 2.7375715}
     - {x: -5.403026, y: 14.048774, z: 2.8892992}
@@ -58917,6 +58979,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -6.5564766, y: 13.226562, z: -2.8239498}
     - {x: -6.891317, y: 13.395583, z: -2.9744382}
@@ -58928,6 +58991,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -6.8751564, y: 13.11091, z: -3.5125475}
     - {x: -6.7833204, y: 13.395519, z: -3.9208622}
@@ -58939,6 +59003,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.1877875, y: 14.195713, z: -3.7404778}
     - {x: 3.6894236, y: 14.563725, z: -4.0502567}
@@ -58950,6 +59015,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.2517314, y: 14.445389, z: -4.6417394}
     - {x: 4.835636, y: 14.471327, z: -4.922045}
@@ -58961,6 +59027,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 6.504935, y: 14.530357, z: -0.8355612}
     - {x: 7.056824, y: 14.623541, z: -1.0857493}
@@ -58972,6 +59039,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 6.9579782, y: 14.75202, z: -0.18761748}
     - {x: 6.9553003, y: 15.047912, z: 0.42200536}
@@ -58983,6 +59051,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -0.7114112, y: 13.994208, z: 5.214183}
     - {x: -0.028266095, y: 14.2367115, z: 5.2365904}
@@ -58994,6 +59063,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -0.40188769, y: 13.781678, z: 6.0843816}
     - {x: -1.0878171, y: 13.997194, z: 6.366693}
@@ -59005,6 +59075,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -4.437522, y: 14.518568, z: 3.3476443}
     - {x: -5.014019, y: 14.591666, z: 3.610087}
@@ -59016,6 +59087,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -5.3507395, y: 14.331592, z: 3.0237238}
     - {x: -5.7839847, y: 14.4434805, z: 2.3628528}
@@ -59027,6 +59099,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.33867, y: 14.788761, z: -2.8976066}
     - {x: -3.148731, y: 15.019646, z: -2.2745712}
@@ -59038,6 +59111,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -4.1090713, y: 14.618667, z: -2.8596175}
     - {x: -4.30631, y: 14.7531, z: -3.2764077}
@@ -59049,6 +59123,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -1.1586343, y: 15.692582, z: -5.883311}
     - {x: -1.5221316, y: 15.759853, z: -6.306365}
@@ -59060,6 +59135,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -0.67154837, y: 15.778561, z: -6.448551}
     - {x: -0.18469766, y: 16.093346, z: -6.5224104}
@@ -59071,6 +59147,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.012923, y: 15.697457, z: -0.9017364}
     - {x: 4.7064734, y: 16.13481, z: -1.4535048}
@@ -59082,6 +59159,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 5.3502817, y: 15.504449, z: -1.7140303}
     - {x: 5.913053, y: 15.787071, z: -1.7891666}
@@ -59093,6 +59171,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.425261, y: 15.753173, z: 3.9803605}
     - {x: 4.550068, y: 16.036215, z: 4.6192474}
@@ -59104,6 +59183,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.9264054, y: 15.461103, z: 4.8243237}
     - {x: 3.3855786, y: 15.803545, z: 4.875245}
@@ -59115,6 +59195,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.633027, y: 17.035303, z: 2.8982792}
     - {x: -3.133937, y: 17.293596, z: 3.1877468}
@@ -59126,6 +59207,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -3.6176634, y: 16.970263, z: 3.7031739}
     - {x: -4.0858984, y: 17.267048, z: 3.9283257}
@@ -59137,6 +59219,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -5.966111, y: 17.294046, z: -0.43709794}
     - {x: -6.404655, y: 17.32567, z: -0.28404373}
@@ -59148,6 +59231,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: -6.2741976, y: 17.217113, z: -1.2653521}
     - {x: -5.8045425, y: 17.504742, z: -1.5847085}
@@ -59159,6 +59243,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 1.5977185, y: 17.51191, z: -3.4100397}
     - {x: 1.3835464, y: 17.678652, z: -3.5025}
@@ -59170,6 +59255,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 1.455157, y: 17.576422, z: -3.8553913}
     - {x: 1.6259238, y: 17.71119, z: -4.0520344}
@@ -59181,6 +59267,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 3.9418383, y: 17.988857, z: -3.3696735}
     - {x: 3.8129408, y: 18.11023, z: -3.8213158}
@@ -59192,6 +59279,7 @@ MonoBehaviour:
     parentT: 0.59999996
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 4.5458903, y: 18.179976, z: -3.5169222}
     - {x: 4.779362, y: 18.380095, z: -3.016687}
@@ -59203,6 +59291,7 @@ MonoBehaviour:
     parentT: 0.84
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.2677446, y: 16.322182, z: -0.18491086}
     - {x: 0.70221007, y: 17.612616, z: 0.19751172}
@@ -59214,6 +59303,7 @@ MonoBehaviour:
     parentT: 0.816
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.23560058, y: 16.961878, z: -0.20252292}
     - {x: -0.6753125, y: 18.009605, z: -0.12678804}
@@ -59225,6 +59315,7 @@ MonoBehaviour:
     parentT: 0.848
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.20166142, y: 17.601557, z: -0.21698284}
     - {x: 0.92680144, y: 18.383204, z: -0.8709187}
@@ -59236,6 +59327,7 @@ MonoBehaviour:
     parentT: 0.88
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.16522458, y: 18.241205, z: -0.22603635}
     - {x: 0.125272, y: 18.784224, z: 0.8889189}
@@ -59247,6 +59339,7 @@ MonoBehaviour:
     parentT: 0.912
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   - points:
     - {x: 0.12721772, y: 18.880787, z: -0.23255594}
     - {x: -0.70460325, y: 19.194523, z: -1.1485553}
@@ -59258,6 +59351,7 @@ MonoBehaviour:
     parentT: 0.944
     isTrunk: 0
     isFrond: 0
+    referenceAddition: 0
   attachments: []
   paintedFlowers: []
   generatedBranches: 1
@@ -86820,15 +86914,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8944336655422409503, guid: f6d148d888ffbf54b9afe9936dfaec1f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 268.9787
+      value: 249.51868
       objectReference: {fileID: 0}
     - target: {fileID: 8944336655422409503, guid: f6d148d888ffbf54b9afe9936dfaec1f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 18.875
+      value: 36.675
       objectReference: {fileID: 0}
     - target: {fileID: 8944336655422409503, guid: f6d148d888ffbf54b9afe9936dfaec1f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 30.622698
+      value: 125.622696
       objectReference: {fileID: 0}
     - target: {fileID: 8944336655422409503, guid: f6d148d888ffbf54b9afe9936dfaec1f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -97995,72 +98089,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f1ed2daa7f20b8446a5449d79d39e243, type: 3}
---- !u!1001 &1326437716
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.7129154
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1.2139
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 241.96756
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 10.10191
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 103.03041
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.19308683
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.9811817
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 157.734
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-      propertyPath: m_Name
-      value: "\u7F8E\u672F\u9986(1)"
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: -4976201624760367464, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 05ba42b0139f61f42bb74f755554ac1b, type: 3}
 --- !u!1001 &1326465866
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -135897,15 +135925,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2070925441746177912, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 268.9787
+      value: 249.51868
       objectReference: {fileID: 0}
     - target: {fileID: 2070925441746177912, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 18.875
+      value: 36.675
       objectReference: {fileID: 0}
     - target: {fileID: 2070925441746177912, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 30.622698
+      value: 125.622696
       objectReference: {fileID: 0}
     - target: {fileID: 2070925441746177912, guid: a1a802ecaf6775746bb2a929fb554ad8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -146665,15 +146693,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 272.66
+      value: 253.2
       objectReference: {fileID: 0}
     - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 17.5
+      value: 35.3
       objectReference: {fileID: 0}
     - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 32.2
+      value: 127.2
       objectReference: {fileID: 0}
     - target: {fileID: 3893294197879345259, guid: 64dce48905ffd9b4293e595fa6941544, type: 3}
       propertyPath: m_LocalRotation.w
@@ -154984,6 +155012,7 @@ MonoBehaviour:
   - {fileID: 1767814269}
   - {fileID: 1742294248}
   - {fileID: 622120724}
+  meshAsset: {fileID: 0}
   ownedObjects:
   - {fileID: 2077626802}
   - {fileID: 1083521234}
@@ -160651,7 +160680,6 @@ SceneRoots:
   - {fileID: 428056764}
   - {fileID: 1661933336}
   - {fileID: 798063505}
-  - {fileID: 1326437716}
   - {fileID: 1620890946}
   - {fileID: 803265621}
   - {fileID: 716836276}
