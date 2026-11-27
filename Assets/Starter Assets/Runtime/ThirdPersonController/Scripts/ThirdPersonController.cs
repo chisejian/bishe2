@@ -28,6 +28,27 @@ namespace StarterAssets
         [Tooltip("Acceleration and deceleration")]
         public float SpeedChangeRate = 10.0f;
 
+        [Header("Aim Mode")]
+        [Tooltip("Move speed while aiming forward or strafing in m/s")]
+        public float AimMoveSpeed = 1.85f;
+
+        [Tooltip("Move speed while aiming and walking backward in m/s")]
+        public float AimBackwardSpeed = 1.55f;
+
+        [Tooltip("How fast the character aligns to camera/aim yaw while aiming")]
+        [Range(0.01f, 0.3f)]
+        public float AimRotationSmoothTime = 0.06f;
+
+        [Tooltip("Horizontal velocity smoothing speed while aiming")]
+        public float AimVelocitySmoothSpeed = 10.0f;
+
+        [Tooltip("Mouse/look sensitivity multiplier while aiming")]
+        [Range(0.2f, 1.5f)]
+        public float AimLookSensitivityMultiplier = 0.65f;
+
+        [Tooltip("Animator blend damping time for 2D aim strafe parameters")]
+        public float AimAnimDampTime = 0.1f;
+
         public AudioClip LandingAudioClip;
         public AudioClip[] FootstepAudioClips;
         [Range(0, 1)] public float FootstepAudioVolume = 0.5f;
@@ -97,6 +118,34 @@ namespace StarterAssets
         private int _animIDJump;
         private int _animIDFreeFall;
         private int _animIDMotionSpeed;
+        private int _animIDIsAiming;
+        private int _animIDAimMoveX;
+        private int _animIDAimMoveY;
+        private bool _hasAimAnimParams;
+
+        // aim mode runtime state
+        private bool _isAiming;
+        private bool _useAimYawOverride;
+        private float _aimYawOverride;
+        private Vector3 _aimHorizontalVelocity;
+
+        public bool IsAiming => _isAiming;
+
+        public void SetAiming(bool aiming)
+        {
+            if (_isAiming == aiming) return;
+            _isAiming = aiming;
+            if (_hasAnimator && _hasAimAnimParams)
+            {
+                _animator.SetBool(_animIDIsAiming, _isAiming);
+            }
+        }
+
+        public void SetAimYawOverride(bool useOverride, float worldYaw)
+        {
+            _useAimYawOverride = useOverride;
+            _aimYawOverride = worldYaw;
+        }
 
 #if ENABLE_INPUT_SYSTEM
         private PlayerInput _playerInput;
@@ -173,6 +222,22 @@ namespace StarterAssets
             _animIDJump = Animator.StringToHash("Jump");
             _animIDFreeFall = Animator.StringToHash("FreeFall");
             _animIDMotionSpeed = Animator.StringToHash("MotionSpeed");
+            _animIDIsAiming = Animator.StringToHash("IsAiming");
+            _animIDAimMoveX = Animator.StringToHash("AimMoveX");
+            _animIDAimMoveY = Animator.StringToHash("AimMoveY");
+
+            _hasAimAnimParams = false;
+            if (_hasAnimator && _animator != null)
+            {
+                bool hasBool = false, hasX = false, hasY = false;
+                foreach (var p in _animator.parameters)
+                {
+                    if (p.nameHash == _animIDIsAiming) hasBool = true;
+                    else if (p.nameHash == _animIDAimMoveX) hasX = true;
+                    else if (p.nameHash == _animIDAimMoveY) hasY = true;
+                }
+                _hasAimAnimParams = hasBool && hasX && hasY;
+            }
         }
 
         private void GroundedCheck()
@@ -197,9 +262,10 @@ namespace StarterAssets
             {
                 //Don't multiply mouse input by Time.deltaTime;
                 float deltaTimeMultiplier = IsCurrentDeviceMouse ? 1.0f : Time.deltaTime;
+                float sensitivity = _isAiming ? AimLookSensitivityMultiplier : 1.0f;
 
-                _cinemachineTargetYaw += _input.look.x * deltaTimeMultiplier;
-                _cinemachineTargetPitch += _input.look.y * deltaTimeMultiplier;
+                _cinemachineTargetYaw += _input.look.x * deltaTimeMultiplier * sensitivity;
+                _cinemachineTargetPitch += _input.look.y * deltaTimeMultiplier * sensitivity;
             }
 
             // clamp our rotations so our values are limited 360 degrees
@@ -213,6 +279,12 @@ namespace StarterAssets
 
         private void Move()
         {
+            if (_isAiming)
+            {
+                MoveAiming();
+                return;
+            }
+
             // set target speed based on move speed, sprint speed and if sprint is pressed
             float targetSpeed = _input.sprint ? SprintSpeed : MoveSpeed;
 
@@ -266,6 +338,7 @@ namespace StarterAssets
 
 
             Vector3 targetDirection = Quaternion.Euler(0.0f, _targetRotation, 0.0f) * Vector3.forward;
+            _aimHorizontalVelocity = targetDirection.normalized * _speed;
 
             // move the player
             _controller.Move(targetDirection.normalized * (_speed * Time.deltaTime) +
@@ -276,6 +349,74 @@ namespace StarterAssets
             {
                 _animator.SetFloat(_animIDSpeed, _animationBlend);
                 _animator.SetFloat(_animIDMotionSpeed, inputMagnitude);
+                if (_hasAimAnimParams)
+                {
+                    _animator.SetBool(_animIDIsAiming, false);
+                    _animator.SetFloat(_animIDAimMoveX, 0f, AimAnimDampTime, Time.deltaTime);
+                    _animator.SetFloat(_animIDAimMoveY, 0f, AimAnimDampTime, Time.deltaTime);
+                }
+            }
+        }
+
+        private void MoveAiming()
+        {
+            float aimYaw = _useAimYawOverride
+                ? _aimYawOverride
+                : (_mainCamera != null ? _mainCamera.transform.eulerAngles.y : transform.eulerAngles.y);
+
+            // Always smoothly rotate character to face aim/camera horizontal direction
+            float rotation = Mathf.SmoothDampAngle(transform.eulerAngles.y, aimYaw, ref _rotationVelocity,
+                AimRotationSmoothTime);
+            transform.rotation = Quaternion.Euler(0.0f, rotation, 0.0f);
+            _targetRotation = rotation;
+
+            Vector2 moveInput = _input.move;
+            Vector3 desiredHorizontalVelocity = Vector3.zero;
+            if (moveInput.sqrMagnitude > 0.0001f)
+            {
+                float inputMagnitude = _input.analogMovement ? Mathf.Clamp01(moveInput.magnitude) : 1f;
+                Vector2 dir2D = moveInput.normalized;
+
+                // Slightly slower when walking backward to match the backward walk stride naturally
+                float forwardBlend = Mathf.Clamp01(-dir2D.y);
+                float maxSpeed = Mathf.Lerp(AimMoveSpeed, AimBackwardSpeed, forwardBlend);
+
+                Quaternion yawRot = Quaternion.Euler(0.0f, aimYaw, 0.0f);
+                Vector3 worldDir = yawRot * new Vector3(dir2D.x, 0.0f, dir2D.y);
+                desiredHorizontalVelocity = worldDir * (maxSpeed * inputMagnitude);
+            }
+
+            float smoothT = 1f - Mathf.Exp(-AimVelocitySmoothSpeed * Time.deltaTime);
+            _aimHorizontalVelocity = Vector3.Lerp(_aimHorizontalVelocity, desiredHorizontalVelocity, smoothT);
+            if (_aimHorizontalVelocity.sqrMagnitude < 0.0004f && desiredHorizontalVelocity == Vector3.zero)
+            {
+                _aimHorizontalVelocity = Vector3.zero;
+            }
+
+            _speed = _aimHorizontalVelocity.magnitude;
+            _animationBlend = Mathf.Lerp(_animationBlend, _speed, Time.deltaTime * SpeedChangeRate);
+
+            _controller.Move(_aimHorizontalVelocity * Time.deltaTime +
+                             new Vector3(0.0f, _verticalVelocity, 0.0f) * Time.deltaTime);
+
+            if (_hasAnimator)
+            {
+                _animator.SetFloat(_animIDSpeed, _animationBlend);
+                _animator.SetFloat(_animIDMotionSpeed, 1f);
+
+                if (_hasAimAnimParams)
+                {
+                    float localX = Vector3.Dot(_aimHorizontalVelocity, transform.right);
+                    float localY = Vector3.Dot(_aimHorizontalVelocity, transform.forward);
+
+                    float normX = Mathf.Clamp(localX / Mathf.Max(0.1f, AimMoveSpeed), -1f, 1f);
+                    float denomY = localY < 0f ? Mathf.Max(0.1f, AimBackwardSpeed) : Mathf.Max(0.1f, AimMoveSpeed);
+                    float normY = Mathf.Clamp(localY / denomY, -1f, 1f);
+
+                    _animator.SetBool(_animIDIsAiming, true);
+                    _animator.SetFloat(_animIDAimMoveX, normX, AimAnimDampTime, Time.deltaTime);
+                    _animator.SetFloat(_animIDAimMoveY, normY, AimAnimDampTime, Time.deltaTime);
+                }
             }
         }
 
