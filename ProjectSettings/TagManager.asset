@@ -6,6 +6,7 @@ TagManager:
   tags:
   - CinemachineTarget
   - PW - Nature
+  - Terrain_Icons_Camera
   layers:
   - Default
   - TransparentFX
@@ -20,9 +21,9 @@ TagManager:
   - PW_Object_Medium
   - PW_Object_Large
   - Interactive
-  - 
-  - 
-  - 
+  - Terrain
+  - TerrainScanID
+  - SpecialObjectOutline
   - 
   - 
   - 

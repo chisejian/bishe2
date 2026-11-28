@@ -1,5 +1,68 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6858714249809873237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a74f5e0a04ddcd549aefcb17faa4ecfd, type: 3}
+  m_Name: Terrain Icons Render
+  m_EditorClassIdentifier: Assembly-CSharp::GameDevBuddies.TerrainIconsRendererFeature
+  m_Active: 1
+  _terrainIconsCameraTag: Terrain_Icons_Camera
+  _renderPassesSettings:
+  - ProfilingPassName: Terrain Depth & Normals
+    OutputColorTexture: {fileID: 8400000, guid: b0853c0f7d26b454092d1f81345fa7be, type: 2}
+    OutputDepthTexture: {fileID: 8400000, guid: 45307118dc9f9154ead7ecb6f2a6b2a1, type: 2}
+    ShouldClearOutputTexture: 1
+    SupportedLayersMask:
+      serializedVersion: 2
+      m_Bits: 8192
+    SupportedShaderPassNames:
+    - DepthNormalsTerrainIcons
+    OverrideMaterial: {fileID: 0}
+    OverrideMaterialPassIndex: 0
+  - ProfilingPassName: All Other Depth & Normals
+    OutputColorTexture: {fileID: 8400000, guid: b0853c0f7d26b454092d1f81345fa7be, type: 2}
+    OutputDepthTexture: {fileID: 8400000, guid: 45307118dc9f9154ead7ecb6f2a6b2a1, type: 2}
+    ShouldClearOutputTexture: 0
+    SupportedLayersMask:
+      serializedVersion: 2
+      m_Bits: 1
+    SupportedShaderPassNames:
+    - UniversalForward
+    OverrideMaterial: {fileID: 2100000, guid: ad5cb347c16e45043ab5673e9b4c0936, type: 2}
+    OverrideMaterialPassIndex: 0
+--- !u!114 &-5148800798457392467
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a74f5e0a04ddcd549aefcb17faa4ecfd, type: 3}
+  m_Name: Terrain Icons Special Objects ID Render
+  m_EditorClassIdentifier: Assembly-CSharp::GameDevBuddies.TerrainIconsRendererFeature
+  m_Active: 1
+  _terrainIconsCameraTag: Terrain_Icons_Camera
+  _renderPassesSettings:
+  - ProfilingPassName: Terrain Scan Special Objects
+    OutputColorTexture: {fileID: 8400000, guid: b0853c0f7d26b454092d1f81345fa7be, type: 2}
+    OutputDepthTexture: {fileID: 0}
+    ShouldClearOutputTexture: 0
+    SupportedLayersMask:
+      serializedVersion: 2
+      m_Bits: 16384
+    SupportedShaderPassNames:
+    - Terrain_Icons_ID
+    OverrideMaterial: {fileID: 0}
+    OverrideMaterialPassIndex: 0
 --- !u!114 &-2617077266269466933
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -41,7 +104,11 @@ MonoBehaviour:
   m_RendererFeatures:
   - {fileID: 7833122117494664109}
   - {fileID: -2617077266269466933}
-  m_RendererFeatureMap: ad6b866f10d7b46ccb0e429a1746aedb
+  - {fileID: 5543479007156616449}
+  - {fileID: -6858714249809873237}
+  - {fileID: -5148800798457392467}
+  - {fileID: 7566924395292797401}
+  m_RendererFeatureMap: ad6b866f10d7b46ccb0e429a1746aedb01bd6751c964ee4cab362c94baf3d0a0ad12b30cf4c88bb8d929aa6fa51d0369
   m_UseNativeRenderPass: 1
   xrSystemData: {fileID: 0}
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
@@ -70,6 +137,51 @@ MonoBehaviour:
   m_DepthTextureFormat: 0
   m_AccurateGbufferNormals: 0
   m_IntermediateTextureMode: 0
+--- !u!114 &5543479007156616449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
+  m_Name: TerrainScan
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.FullScreenPassRendererFeature
+  m_Active: 1
+  injectionPoint: 550
+  fetchColorBuffer: 1
+  requirements: 5
+  passMaterial: {fileID: 2100000, guid: 2818746260a38c244abcedda2c8ff0b8, type: 2}
+  passIndex: 0
+  bindDepthStencilAttachment: 0
+  m_Version: 1
+--- !u!114 &7566924395292797401
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b42e365b61d6c341bfa785efae0a486, type: 3}
+  m_Name: SpecialObjectsOutline
+  m_EditorClassIdentifier: Assembly-CSharp::GameDevBuddies.SpecialObjectsOutlineRenderer
+  m_Active: 1
+  _mainCameraTag: MainCamera
+  _specialObjectsOutlinePassSettings:
+    NormalsRT: {fileID: 8400000, guid: 627d3c9ff2a61144f94a75486caf6cca, type: 2}
+    SupportedLayersMask:
+      serializedVersion: 2
+      m_Bits: 32768
+    SupportedShaderPassNames:
+    - UniversalForward
+    NormalsRenderMaterial: {fileID: 2100000, guid: ecec37968b097854ca99a3de0ece8557, type: 2}
+    NormalsRenderMaterialPassIndex: 0
+    OutlineRenderMaterial: {fileID: 2100000, guid: 2f871b32e71296d43821ba46e2161597, type: 2}
+    OutlineRenderMaterialPassIndex: 0
 --- !u!114 &7833122117494664109
 MonoBehaviour:
   m_ObjectHideFlags: 0

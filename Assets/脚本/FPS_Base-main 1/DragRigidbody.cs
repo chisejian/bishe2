@@ -17,6 +17,9 @@ public class DragRigidbody : MonoBehaviour
 	public float distance = 15f;
 	public float minDragDistance = 1.6f;
 	public float scrollDepthSpeed = 3.0f;
+	[Tooltip("可抓取的 Layer 多选下拉框（推荐，可同时勾选多个 Layer，如 Interactive 与 SpecialObjectOutline）。")]
+	public LayerMask interactiveLayers = 0;
+	[Tooltip("兼容旧配置：单个或多个逗号分隔的 Layer 名称（如 Interactive, SpecialObjectOutline），会与上方的 Interactive Layers 合并生效。")]
 	public string interactiveLayerName = "Interactive";
 	public bool pauseCameraLookWhileUnlockedDrag = true;
 
@@ -136,6 +139,22 @@ public class DragRigidbody : MonoBehaviour
 		return Input.mousePosition;
 	}
 
+	private int GetEffectiveInteractiveLayerMask ()
+	{
+		int mask = interactiveLayers.value;
+		if (!string.IsNullOrWhiteSpace (interactiveLayerName))
+		{
+			string[] names = interactiveLayerName.Split (new[] { ',', ';', '|' }, System.StringSplitOptions.RemoveEmptyEntries);
+			for (int i = 0; i < names.Length; i++)
+			{
+				int layer = LayerMask.NameToLayer (names[i].Trim ());
+				if (layer >= 0)
+					mask |= (1 << layer);
+			}
+		}
+		return mask;
+	}
+
 	public void HandleInputBegin (Vector3 screenPosition)
 	{
 		ReleaseDrag ();
@@ -144,8 +163,8 @@ public class DragRigidbody : MonoBehaviour
 		if (camera == null)
 			return;
 
-		int interactiveLayer = LayerMask.NameToLayer (interactiveLayerName);
-		if (interactiveLayer < 0)
+		int interactiveMask = GetEffectiveInteractiveLayerMask ();
+		if (interactiveMask == 0)
 			return;
 
 		var ray = camera.ScreenPointToRay (screenPosition);
@@ -172,8 +191,8 @@ public class DragRigidbody : MonoBehaviour
 		if (!found || validHit.rigidbody == null)
 			return;
 
-		bool isInteractive = validHit.collider.gameObject.layer == interactiveLayer ||
-			validHit.rigidbody.gameObject.layer == interactiveLayer;
+		bool isInteractive = ((interactiveMask & (1 << validHit.collider.gameObject.layer)) != 0) ||
+			((interactiveMask & (1 << validHit.rigidbody.gameObject.layer)) != 0);
 		if (!isInteractive)
 			return;
 
