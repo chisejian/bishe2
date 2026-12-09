@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 10800896b48acf648903c22493e04a98
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Shaders/ProceduralSkybox.shader
+  uploadId: 930768

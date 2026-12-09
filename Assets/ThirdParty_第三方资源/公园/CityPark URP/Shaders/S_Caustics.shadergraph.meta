@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 806f7d6490775e44c9c4bb3c215b79b6
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Shaders/S_Caustics.shadergraph
+  uploadId: 930768

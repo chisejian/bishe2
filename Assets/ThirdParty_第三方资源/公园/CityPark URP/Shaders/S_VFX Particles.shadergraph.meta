@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e71387f4c5fb61544b2933f7c1ff0d4b
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Shaders/S_VFX Particles.shadergraph
+  uploadId: 930768

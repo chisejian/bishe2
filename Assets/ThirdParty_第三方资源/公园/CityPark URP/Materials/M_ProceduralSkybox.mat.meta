@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b2415f20d9706724fa598be657e47488
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Materials/M_ProceduralSkybox.mat
+  uploadId: 930768

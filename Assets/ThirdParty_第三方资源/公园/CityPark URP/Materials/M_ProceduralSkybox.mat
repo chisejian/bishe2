@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_ProceduralSkybox
+  m_Shader: {fileID: 4800000, guid: 10800896b48acf648903c22493e04a98, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MoonTexture:
+        m_Texture: {fileID: 2800000, guid: c0d31b456dee36b479fb99271854da24, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StarCubemap:
+        m_Texture: {fileID: 8900000, guid: 76768836a62d9774c9e59f659db1b449, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AtmoHeight: 0.7
+    - _AtmoIntensity: 2.4698327
+    - _AtmoPower: 6
+    - _Exposure: 0
+    - _FogHeightFalloff: 17.6
+    - _FogStrength: 1
+    - _GroundPower: 0.42
+    - _GroundWidth: 1
+    - _HorizonOffset: 0
+    - _HorizonPower: 0.5
+    - _MieG: 0.85
+    - _MieHorizonFalloff: 0.1
+    - _MieStrength: 0.15
+    - _MoonCoronaIntensity: 0.62
+    - _MoonCoronaSize: 0.381
+    - _MoonEdgeSoftness: 0.02
+    - _MoonIntensity: 4
+    - _MoonPhase: 0.61
+    - _MoonPhaseFlip: 0
+    - _MoonSize: 0.001
+    - _NightAmount: 0
+    - _RayleighStrength: 0.2
+    - _SkyPower: 0.3
+    - _SkyWidth: 1
+    - _StarBrightness: 2.5
+    - _StarDensity: 128
+    - _StarExposure: 3
+    - _StarHorizonFade: 2
+    - _StarSharpness: 16
+    - _StarSize: 2
+    - _StarTwinkle: 0
+    - _StarTwinkleSpeed: 0
+    - _SunEdgeSoftness: 0.00038
+    - _SunGlowIntensity: 0.28626293
+    - _SunGlowSize: 0.453
+    - _SunIntensity: 64
+    - _SunLimbDarkening: 0.6
+    - _SunSize: 0.001
+    m_Colors:
+    - _AtmoColor: {r: 0.27735847, g: 0.87530893, b: 1, a: 1}
+    - _BottomColor: {r: 0.068902545, g: 0.04815452, b: 0.055187006, a: 1}
+    - _HorizonColor: {r: 0.45789242, g: 0.66682005, b: 0.83396226, a: 1}
+    - _MieColor: {r: 1, g: 0.98800313, b: 0.91132075, a: 1}
+    - _MoonColor: {r: 0.82, g: 0.88, b: 1, a: 1}
+    - _MoonCoronaColor: {r: 0.5, g: 0.62, b: 0.88, a: 1}
+    - _MoonDirection: {r: 0.16695055, g: -0.8703228, b: -0.46332073, a: 0}
+    - _MoonRight: {r: 0.9655745, g: 0.0492469, b: 0.2554225, a: 0}
+    - _MoonUp: {r: -0.19948292, g: -0.4900136, b: 0.84858334, a: 0}
+    - _RayleighColor: {r: 1, g: 1, b: 1, a: 1}
+    - _StarColor: {r: 0.85, g: 0.9, b: 1, a: 1}
+    - _SunColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SunDirection: {r: -0.16695055, g: 0.8703228, b: 0.46332073, a: 0}
+    - _SunGlowColor: {r: 1, g: 0.96834266, b: 0.9009434, a: 1}
+    - _TopColor: {r: 0, g: 0.3636342, b: 0.7283019, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
