@@ -1,4 +1,4 @@
-﻿// Copyright © 2018 Procedural Worlds Pty Limited.  All Rights Reserved.
+// Copyright © 2018 Procedural Worlds Pty Limited.  All Rights Reserved.
 using UnityEditor;
 using UnityEngine;
 using PWCommon7;
@@ -20,7 +20,7 @@ namespace Gaia.Internal
                     return m_conf;
                 }
 
-                m_conf = AssetUtils.GetConfig(CONF_NAME);
+                m_conf = AssetUtils.GetConfig(CONF_NAME, true);
                 if (m_conf != null)
                 {
                     Prod.Checkin(m_conf);
@@ -79,11 +79,10 @@ namespace Gaia.Internal
         /// </summary>
         private static void OnPackageImport()
         {
-            if (m_conf == null)
+            if (m_conf != null)
             {
-                m_conf = AssetUtils.GetConfig(CONF_NAME);
+                Prod.Checkin(m_conf);
             }
-            Prod.Checkin(m_conf);
 
             // No need for these anymore
             AssetDatabase.importPackageCompleted -= OnImportPackageCompleted;
