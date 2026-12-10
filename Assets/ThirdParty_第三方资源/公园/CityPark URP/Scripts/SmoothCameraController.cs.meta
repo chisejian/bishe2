@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 02ea1eeddd252f8459076db6d534ff86
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Scripts/SmoothCameraController.cs
+  uploadId: 930768

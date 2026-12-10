@@ -1,0 +1,3724 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!181963792 &2655988077585873504
+Preset:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: URPWorldLightingController_CityPark
+  m_TargetType:
+    m_NativeTypeID: 114
+    m_ManagedTypePPtr: {fileID: 11500000, guid: ce7b0e4d0c6f6f44fa84805cb9bc84bb, type: 3}
+    m_ManagedTypeFallback: 
+  m_Properties:
+  - target: {fileID: 0}
+    propertyPath: m_Enabled
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorHideFlags
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: m_EditorClassIdentifier
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: sunLight
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: moonPivot
+    value: 
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key0.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key0.g
+    value: 0.22747287
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key0.b
+    value: 0.058490515
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key1.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key1.g
+    value: 0.432894
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key1.b
+    value: 0.19433957
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key2.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key2.g
+    value: 0.95
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key2.b
+    value: 0.8
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key3.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key3.g
+    value: 0.93725497
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key3.b
+    value: 0.8980393
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key4.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key4.g
+    value: 0.9131647
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key4.b
+    value: 0.8584906
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime0
+    value: 24681
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime1
+    value: 35389
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime2
+    value: 42629
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.m_NumColorKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.size
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].value
+    value: 0.001
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 34
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0.33333334
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].time
+    value: 0.35
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].value
+    value: 0.001
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].inSlope
+    value: -0.0059527066
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].outSlope
+    value: -0.0059527066
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0.23484628
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0.15848416
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].time
+    value: 0.4321723
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].value
+    value: 0.4520278
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].inSlope
+    value: 7.9594145
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].outSlope
+    value: 7.9594145
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].inWeight
+    value: 0.33333334
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[2].outWeight
+    value: 0.31766006
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].time
+    value: 0.5444055
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].value
+    value: 1.9223071
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].inSlope
+    value: 0.0009962033
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].outSlope
+    value: 0.0009962033
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].inWeight
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[3].outWeight
+    value: 0.12675306
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].value
+    value: 1.9223071
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].inSlope
+    value: -0.03933313
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].outSlope
+    value: -0.03933313
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].inWeight
+    value: 0.37489724
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_Curve.Array.data[4].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key0.r
+    value: 0.3214667
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key0.g
+    value: 0.41271752
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key0.b
+    value: 0.5283019
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key1.r
+    value: 0.28782484
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key1.g
+    value: 0.39797077
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key1.b
+    value: 0.554717
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key2.r
+    value: 0.86415094
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key2.g
+    value: 0.32319936
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key2.b
+    value: 0.28533277
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key2.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key3.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key3.g
+    value: 0.48510703
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key3.b
+    value: 0.3160377
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key3.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key4.r
+    value: 0.3049982
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key4.g
+    value: 0.4449462
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key4.b
+    value: 0.4943396
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key4.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key5.r
+    value: 0.43787825
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key5.g
+    value: 0.6151057
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key5.b
+    value: 0.754717
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key6.r
+    value: 0.5598932
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key6.g
+    value: 0.80320793
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key6.b
+    value: 0.9924528
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime1
+    value: 21533
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime2
+    value: 30205
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime3
+    value: 34194
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime4
+    value: 39898
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime5
+    value: 49256
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime6
+    value: 65486
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime1
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime2
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.m_NumColorKeys
+    value: 7
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogColorGradient.m_NumAlphaKeys
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.size
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].time
+    value: 0.001087144
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].value
+    value: 0.016929578
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].inSlope
+    value: 0.000594958
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].outSlope
+    value: 0.000594958
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0.17505027
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].time
+    value: 0.4254783
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].value
+    value: 0.01124447
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].inSlope
+    value: -0.030233132
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].outSlope
+    value: -0.030233132
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0.14975618
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0.40655902
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].time
+    value: 0.62347305
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].value
+    value: 0.0054647895
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].inSlope
+    value: -0.02874631
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].outSlope
+    value: -0.02874631
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].inWeight
+    value: 0.33333334
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[2].outWeight
+    value: 0.17666581
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].value
+    value: 0.0014400771
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].inSlope
+    value: -0.009725007
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].outSlope
+    value: -0.009725007
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].inWeight
+    value: 0.24211144
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_Curve.Array.data[3].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogDensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.size
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].value
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 34
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].value
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 34
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentIndirectIntensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.size
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].time
+    value: 0.26656723
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].value
+    value: 0.50164795
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].inSlope
+    value: 1.7738118
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].outSlope
+    value: 1.7738118
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0.07040143
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].time
+    value: 0.8286352
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].value
+    value: 0.9980401
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].inSlope
+    value: 0.043476883
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].outSlope
+    value: 0.043476883
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0.33333334
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0.35922766
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].value
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].inSlope
+    value: 0.020512732
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].outSlope
+    value: 0.020512732
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].inWeight
+    value: 0.5425595
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_Curve.Array.data[2].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.environmentReflectionIntensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key0.r
+    value: 0.3418654
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key0.g
+    value: 0.40665984
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key0.b
+    value: 0.6226415
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key1.r
+    value: 0.39283013
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key1.g
+    value: 0.45624942
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key1.b
+    value: 0.5999999
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key2.r
+    value: 0.79622644
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key2.g
+    value: 0.507234
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key2.b
+    value: 0.46721962
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key3.r
+    value: 0.7584905
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key3.g
+    value: 0.42024836
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key3.b
+    value: 0.39355636
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key4.r
+    value: 0.44449264
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key4.g
+    value: 0.534283
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key4.b
+    value: 0.6150943
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key5.r
+    value: 0.5099395
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key5.g
+    value: 0.59628695
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key5.b
+    value: 0.7056604
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime1
+    value: 20489
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime2
+    value: 26234
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime3
+    value: 32670
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime4
+    value: 38753
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime5
+    value: 48819
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime1
+    value: 25983
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime2
+    value: 34618
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.m_NumColorKeys
+    value: 6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.ambientColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key0.r
+    value: 0.22227661
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key0.g
+    value: 0.2805525
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key0.b
+    value: 0.4245283
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key1.r
+    value: 0.28284076
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key1.g
+    value: 0.69409287
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key1.b
+    value: 0.85660374
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key2.r
+    value: 0.095941514
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key2.g
+    value: 0.60784066
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key2.b
+    value: 0.9245283
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key3.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key3.g
+    value: 0.3636342
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key3.b
+    value: 0.7283019
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime0
+    value: 14964
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime1
+    value: 30772
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime2
+    value: 39098
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime3
+    value: 45708
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime2
+    value: 30926
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.m_NumColorKeys
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyTopColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key0.r
+    value: 0.4121395
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key0.g
+    value: 0.58606035
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key0.b
+    value: 0.85660374
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key1.r
+    value: 0.8490566
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key1.g
+    value: 0.40450338
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key1.b
+    value: 0.5090239
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key2.r
+    value: 0.74509805
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key2.g
+    value: 0.42352942
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key2.b
+    value: 0.53440845
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key3.r
+    value: 0.4438857
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key3.g
+    value: 0.7258241
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key3.b
+    value: 0.8962264
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key4.r
+    value: 0.45789242
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key4.g
+    value: 0.66682005
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key4.b
+    value: 0.83396226
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime0
+    value: 14811
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime1
+    value: 26628
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime2
+    value: 36803
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime3
+    value: 43829
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime4
+    value: 50717
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.m_NumColorKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyHorizonColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key0.r
+    value: 0.03
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key0.g
+    value: 0.03
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key0.b
+    value: 0.05
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key1.r
+    value: 0.2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key1.g
+    value: 0.12
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key1.b
+    value: 0.08
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key2.r
+    value: 0.25
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key2.g
+    value: 0.2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key2.b
+    value: 0.15
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key3.r
+    value: 0.18
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key3.g
+    value: 0.1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key3.b
+    value: 0.07
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key4.r
+    value: 0.03
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key4.g
+    value: 0.03
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key4.b
+    value: 0.05
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.m_NumColorKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyBottomColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.horizonOffset
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPower
+    value: 0.3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPower
+    value: 0.42
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.useHorizonPowerCurve
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.size
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].value
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[0].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].value
+    value: 0.2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_Curve.Array.data[1].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.skyPowerCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.size
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].value
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[0].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].value
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_Curve.Array.data[1].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.groundPowerCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.exposure
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key0.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key0.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key0.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key1.r
+    value: 0.88
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key1.g
+    value: 0.42
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key1.b
+    value: 0.08
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key2.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key2.g
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key2.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key3.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key3.g
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key3.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key4.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key4.g
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key4.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.m_NumColorKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.rayleighStrength
+    value: 0.2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key0.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key0.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key0.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key1.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key1.g
+    value: 0.36949313
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key1.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key2.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key2.g
+    value: 0.98800313
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key2.b
+    value: 0.91132075
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key3.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key3.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key3.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime1
+    value: 32907
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime2
+    value: 40142
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.m_NumColorKeys
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieStrength
+    value: 0.15
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieG
+    value: 0.85
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.mieHorizonFalloff
+    value: 0.1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key0.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key0.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key0.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key1.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key1.g
+    value: 0.32
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key1.b
+    value: 0.04
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key2.r
+    value: 0.27735847
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key2.g
+    value: 0.87530893
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key2.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key3.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key3.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key3.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime2
+    value: 31847
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.m_NumColorKeys
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoHeight
+    value: 0.7
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoPower
+    value: 6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.size
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].value
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].value
+    value: 2.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.atmoIntensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key0.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key0.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key0.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key1.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key1.g
+    value: 0.38895065
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key1.b
+    value: 0.10196078
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key2.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key2.g
+    value: 0.51721776
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key2.b
+    value: 0.20392156
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key3.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key3.g
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key3.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime1
+    value: 16523
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime2
+    value: 24141
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime3
+    value: 37498
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime2
+    value: 37498
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.m_NumColorKeys
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunDiscColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunIntensity
+    value: 64
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunSize
+    value: 0.001
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunEdgeSoftness
+    value: 0.00038
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunLimbDarkening
+    value: 0.6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key0.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key0.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key0.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key1.r
+    value: 0.9582854
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key1.g
+    value: 0.40247986
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key1.b
+    value: 0.07666283
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key2.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key2.g
+    value: 0.42
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key2.b
+    value: 0.08
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key2.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key3.r
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key3.g
+    value: 0.9683427
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key3.b
+    value: 0.9009434
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key3.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key4.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime1
+    value: 15201
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime2
+    value: 33359
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime3
+    value: 51377
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime1
+    value: 16384
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime2
+    value: 32768
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime3
+    value: 49151
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime4
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.m_NumColorKeys
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowColorGradient.m_NumAlphaKeys
+    value: 5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowSize
+    value: 0.453
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.size
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].time
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].value
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[0].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].time
+    value: 0.84062535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].value
+    value: 0.22177184
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].inSlope
+    value: 0.93123627
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].outSlope
+    value: 0.93123627
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].inWeight
+    value: 0.33333334
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[1].outWeight
+    value: 0.33941266
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].time
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].value
+    value: 0.3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].inSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].outSlope
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].tangentMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].weightedMode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].inWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_Curve.Array.data[2].outWeight
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_PreInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_PostInfinity
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.sunGlowIntensityCurve.m_RotationOrder
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.twilightDepth
+    value: 8
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.starExposure
+    value: 3
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.starBrightness
+    value: 2.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.starHorizonFade
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key0.r
+    value: 0.82
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key0.g
+    value: 0.88
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key0.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key1.r
+    value: 0.9
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key1.g
+    value: 0.94
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key1.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key2.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key2.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key2.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key2.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key3.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key3.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key3.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key3.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key4.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime1
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime2
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime1
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime2
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.m_NumColorKeys
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonColorGradient.m_NumAlphaKeys
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonIntensity
+    value: 4
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonSize
+    value: 0.001
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key0.r
+    value: 0.5
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key0.g
+    value: 0.62
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key0.b
+    value: 0.88
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key0.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key1.r
+    value: 0.62
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key1.g
+    value: 0.72
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key1.b
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key1.a
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key2.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key2.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key2.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key2.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key3.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key3.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key3.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key3.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key4.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key4.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key4.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key4.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key5.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key5.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key5.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key5.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key6.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key6.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key6.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key6.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key7.r
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key7.g
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key7.b
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.key7.a
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime1
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime2
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.ctime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime0
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime1
+    value: 65535
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime2
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime3
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime4
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime5
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime6
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.atime7
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.m_Mode
+    value: 0
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.m_ColorSpace
+    value: -1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.m_NumColorKeys
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaColorGradient.m_NumAlphaKeys
+    value: 2
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaSize
+    value: 0.381
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.moonCoronaIntensity
+    value: 0.62
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogStrength
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: timeSettings.fogScaleHeight
+    value: 17.6
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: ambientLightingMode
+    value: 1
+    objectReference: {fileID: 0}
+  - target: {fileID: 0}
+    propertyPath: skyboxMaterial
+    value: 
+    objectReference: {fileID: 2100000, guid: b2415f20d9706724fa598be657e47488, type: 2}
+  - target: {fileID: 0}
+    propertyPath: showDebugGUI
+    value: 0
+    objectReference: {fileID: 0}
+  m_ExcludedProperties: []
+  m_CoupledType:
+    m_NativeTypeID: 0
+    m_ManagedTypePPtr: {fileID: 0}
+    m_ManagedTypeFallback: 
+  m_CoupledProperties: []

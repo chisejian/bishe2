@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a4bb830c3e649344d88ab6c7f27f4f05
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 384492
+  packageName: Caribbean Islands
+  packageVersion: 1.0.1
+  assetPath: Assets/Caribbean Islands/Scripts/RotateAndMoveUVs.hlsl
+  uploadId: 930768

@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+Assets/B904_35_Selected_ASCII_Embedded.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty_第三方资源/美术馆资源/B904/B904/2.blend filter=lfs diff=lfs merge=lfs -text
+Assets/ThirdParty_第三方资源/JP_School*corridor_V2/Scenes/School_Corridor/LightingData.asset filter=lfs diff=lfs merge=lfs -text

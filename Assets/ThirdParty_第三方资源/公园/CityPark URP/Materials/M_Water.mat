@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Water
+  m_Shader: {fileID: -6465566751694194690, guid: 757459d58797a7d4194cd8edb4459b32, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - DepthOnly
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Foam:
+        m_Texture: {fileID: 2800000, guid: e5a80a732b9b1504bb7991cb3e02966c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Foam_Normal:
+        m_Texture: {fileID: 2800000, guid: 0423036e799f9704d93556f57259e610, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_A:
+        m_Texture: {fileID: 2800000, guid: 79ec33dec5debf34995c8bc3f8b1f311, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_B:
+        m_Texture: {fileID: 2800000, guid: 93a892e8323873d45b076653ca9ea000, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_C:
+        m_Texture: {fileID: 2800000, guid: 79ec33dec5debf34995c8bc3f8b1f311, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal_D:
+        m_Texture: {fileID: 2800000, guid: 93a892e8323873d45b076653ca9ea000, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Absorbtion_Coeficient: 0.3
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Ambient_Occlusion: 0.8
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 0
+    - _CastShadows: 1
+    - _Cull: 2
+    - _Depth: 2
+    - _Depth_Power: 0.2
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
+    - _EdgeAlpha: 0.5
+    - _Edge_Foam_Size: 1
+    - _Edge_Foam_Strength: 0
+    - _Float: 0
+    - _Foam_Normal_Strength: 5
+    - _Foam_Tiling: 100
+    - _Fresnel_Color_Power: 16
+    - _Fresnel_Strength: 0
+    - _IOR_Medium: 1.5
+    - _IOR_Source: 1
+    - _Noise_Scale: 90
+    - _Noise_Speed: 0.01
+    - _Normal_A_Speed: 0.1
+    - _Normal_A_Strength: 0.16
+    - _Normal_A_Tiling: 0.1
+    - _Normal_B_Speed: 0.1
+    - _Normal_B_Strength: 0.16
+    - _Normal_B_Tiling: 0.1
+    - _Normal_C_Speed: 0.1
+    - _Normal_C_Strength: 0.1
+    - _Normal_C_Tiling: 0.2
+    - _Normal_D_Speed: 0.1
+    - _Normal_D_Strength: 0.1
+    - _Normal_D_Tiling: 0.2
+    - _Normal_Strength: 0
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Refraction: 0.15
+    - _Smoothness: 1
+    - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
+    - _Surface: 1
+    - _Wave_Height: 0
+    - _WorkflowMode: 1
+    - _ZTest: 4
+    - _ZWrite: 0
+    - _ZWriteControl: 0
+    m_Colors:
+    - _Absorption_Color: {r: 1, g: 0.44474894, b: 0, a: 0}
+    - _Color_Deep: {r: 0.19215687, g: 0.34117648, b: 0.2993831, a: 0}
+    - _Foam_Color: {r: 1, g: 1, b: 1, a: 0}
+    - _Fresnel_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &2818201686723917290
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10

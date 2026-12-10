@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_Clover
+  m_Shader: {fileID: -6465566751694194690, guid: 73148a871e1f0b143a6522fc767b1557, type: 3}
+  m_Parent: {fileID: 2100000, guid: 4229b071f291ea74094c1b265a9d4cad, type: 2}
+  m_ModifiedSerializedProperties: 2
+  m_ValidKeywords:
+  - _ALPHATEST_ON
+  - _WIND_ENABLE_MATERIAL
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    RenderType: TransparentCutout
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Alpha_Clip: 0.1
+    - _Bend_Roll: 0.5
+    - _Bend_Roll_Variation: 1
+    - _Breakup_Seed: 171.08
+    - _Breakup_With_VC: 1
+    - _Brighten_Tip: 1
+    - _CastShadows: 1
+    - _HUE_Breakup: 0.01
+    - _Height_Gradient_AO: 0.4
+    - _Lightness_Breakup: 0.2
+    - _Strength: 15
+    - _TRANSLUCENSY_ENABLE: 0
+    - _UV2_Baked_Position_Data: 1
+    - _Vetex_AO: 0.55
+    m_Colors: []
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &4318639414642691924
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10

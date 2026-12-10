@@ -1,0 +1,685 @@
+fileFormatVersion: 2
+guid: 3c3cf132ef1d4e64ea0a75443d3d4171
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_101622
+    second: {fileID: 2100000, guid: 5a699bcf2e752e64ea4375257a06bd6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_103959
+    second: {fileID: 2100000, guid: 18ba3d0fcfbd8fd4cb41533353f16bee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_104911
+    second: {fileID: 2100000, guid: c758aee2924239d4192e5caa5ea3c17b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_116711
+    second: {fileID: 2100000, guid: 3796e2f5cf8d9094a86266d8ec970863, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_126935
+    second: {fileID: 2100000, guid: 379496f6aa0630e4bae69bc1e23db2ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_130880
+    second: {fileID: 2100000, guid: bac2cb24c15ade34c926c1505a50fa61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_134568
+    second: {fileID: 2100000, guid: c8cf8ff21ec4650418c13992f27b6e31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_139138
+    second: {fileID: 2100000, guid: 67524623234e6b144b8ac475131df50b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_140799
+    second: {fileID: 2100000, guid: 0152fd989d85a494bb6e4ece62416c56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_14999
+    second: {fileID: 2100000, guid: f971d5906a972dc4ca8442e0f608e7b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_152887
+    second: {fileID: 2100000, guid: 2a9e4becc7679944fb651269b633fd87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_176393
+    second: {fileID: 2100000, guid: 7463f0e1b317bba4b87382fd14f09dac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_18768
+    second: {fileID: 2100000, guid: 23fda2b1b0f91ec41ae65ab5d2a7a267, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_190492
+    second: {fileID: 2100000, guid: d0e3c810c22d6e944a7abda04dbd51e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_196159
+    second: {fileID: 2100000, guid: 80ef2af31d8c4a04eb65878e638d4081, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_199592
+    second: {fileID: 2100000, guid: 15269a650eb39344e98f9c877d3c2fdc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_20558
+    second: {fileID: 2100000, guid: 2237f2beae3c2c2468d284fb932cdbe6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_210551
+    second: {fileID: 2100000, guid: 20dfabb2becb517428f3563a5cf49c8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_211440
+    second: {fileID: 2100000, guid: a7ff04ca77ce0eb4d98f08875591fd34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_211755
+    second: {fileID: 2100000, guid: 9d383480f753213419d6728f1a0e90d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_218971
+    second: {fileID: 2100000, guid: 206cd2a422162074cb588dc34faa8d81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_251269
+    second: {fileID: 2100000, guid: 1f3eec7bbeea3db41b6fde6b35bc46d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_26369
+    second: {fileID: 2100000, guid: 84a8ee8d6f2a13444a9c85e36f4086aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_26775
+    second: {fileID: 2100000, guid: d39f7e73d7a924a479ef17a2dd0733b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_269557
+    second: {fileID: 2100000, guid: 5e6ff261122f34642b36657ebfb164aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_273364
+    second: {fileID: 2100000, guid: b6a785e2f41796840b157737e117ada7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_284881
+    second: {fileID: 2100000, guid: ff22ebf29171781408589bd8c1b72926, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_300416
+    second: {fileID: 2100000, guid: 944ec86c93ce6304fbf5889cf67082da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_301722
+    second: {fileID: 2100000, guid: 03a866beca1fe6d4cbcdca17f7fa46e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_31340
+    second: {fileID: 2100000, guid: bb67a2c59fbd0c243b323ab55299879b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_316594
+    second: {fileID: 2100000, guid: 39a008f2c6dc15546803b5158c1e0e56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_330224
+    second: {fileID: 2100000, guid: d91221f0fb4f11f4da48e34d3b2f09d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_347831
+    second: {fileID: 2100000, guid: 4e98bdb2f65efc9439e75ffb99144aef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_34789
+    second: {fileID: 2100000, guid: 7801a5a766a9183468815130e7e850bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_364860
+    second: {fileID: 2100000, guid: 6be5a0817a90e804ca63040827d0a6e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_372999
+    second: {fileID: 2100000, guid: e31f05bec4a15214cb7d179275e8c92e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_395738
+    second: {fileID: 2100000, guid: d844ad6684d7a784688cc1bd60076e3c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_39798
+    second: {fileID: 2100000, guid: af4d7710b176b734a9e89848f871b620, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_399404
+    second: {fileID: 2100000, guid: 7448cb0d122cbe54b930bcee9a576aa0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_407226
+    second: {fileID: 2100000, guid: 3a9aa123d0597354f817167223c633fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_407671
+    second: {fileID: 2100000, guid: 1fa8bae5d3569af449a3c1b0f122c546, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_415791
+    second: {fileID: 2100000, guid: 84f4617e6e29fca4683d25e5935b8bd2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_424928
+    second: {fileID: 2100000, guid: 083db3d5ae5541f42b59369a68fa0d92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_42722
+    second: {fileID: 2100000, guid: 448f0d743192f1d4cbff06f8f7feb996, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_440407
+    second: {fileID: 2100000, guid: 097b4ae5cec0cf7468b0720f8c6dcee5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_45387
+    second: {fileID: 2100000, guid: 2545962b3d8d9804bb7ac88323ab0e2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_47262
+    second: {fileID: 2100000, guid: 1720fc759c5cf354a8efc4325d7b3155, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_4763
+    second: {fileID: 2100000, guid: 35a3605b3cf972f42b10ad4361dad660, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_481385
+    second: {fileID: 2100000, guid: 197ce7f08ba4524418294bf3addcd93b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_498578
+    second: {fileID: 2100000, guid: 56c8e336b52c37048b258937c3fe2a99, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_499330
+    second: {fileID: 2100000, guid: 8579b3d728e731f4e983b564014228a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_50259
+    second: {fileID: 2100000, guid: f50e39f87f333944b9528cff163cee51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_50952
+    second: {fileID: 2100000, guid: 433eb3ffbfbb6064d9c285b1092f48ab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_511554
+    second: {fileID: 2100000, guid: f385c8586f72d6b498aaeb738694cda7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_52167
+    second: {fileID: 2100000, guid: 75adaae91a60e134aa01bb89b5bbc15b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_534245
+    second: {fileID: 2100000, guid: 7933aba3629058446a94b179d809e916, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_546116
+    second: {fileID: 2100000, guid: 2baa3e0c96a88484ead335430076ea4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_548962
+    second: {fileID: 2100000, guid: 9c523529b6e2b8040b0149c982ed905a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_557201
+    second: {fileID: 2100000, guid: b473899f985a86c46bb0f7bb0928967e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_559932
+    second: {fileID: 2100000, guid: 32f39675a9b73574598bea1e47d51711, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_566422
+    second: {fileID: 2100000, guid: f46b8069bbc636447bbe67a4710e111b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_57444
+    second: {fileID: 2100000, guid: bf06dd4d1c6ff4a4e8fece76a7599edb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_592353
+    second: {fileID: 2100000, guid: 7fdeea6d937a399408dcfaac3431564e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_59418
+    second: {fileID: 2100000, guid: e7f21c5f0c8a25542b064a206d912a39, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_596674
+    second: {fileID: 2100000, guid: e31e0ce0da90f8942b6dde05277c90de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_597734
+    second: {fileID: 2100000, guid: 9cfdd2c6926acc5498df4163efa7d4dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_615712
+    second: {fileID: 2100000, guid: f17ca8348209ad640abf19ac5e604484, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_625927
+    second: {fileID: 2100000, guid: 2ae26469f81ebef42b901e4c0609d736, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_632374
+    second: {fileID: 2100000, guid: da5cb03c7256faa48ab78b322b27a8b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_638512
+    second: {fileID: 2100000, guid: 60fcf071bac1ec94e87409a3bd65d885, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_64182
+    second: {fileID: 2100000, guid: 76e6606e63d99fc4ca84b4fb062b23ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_653589
+    second: {fileID: 2100000, guid: c8f4a038a23c1c742b1116119f1d44a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_669205
+    second: {fileID: 2100000, guid: 035638de41f053c41ab9f90fa1f3a31e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_699232
+    second: {fileID: 2100000, guid: e0ec7308c59a8854696d917014fcab11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_708543
+    second: {fileID: 2100000, guid: 2c77308e4a835cc47ac2fe7d35f374b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_716102
+    second: {fileID: 2100000, guid: 812e3e9734c78974c8a38e9c97b2fe9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_71831
+    second: {fileID: 2100000, guid: 1a9e81b4facf8be4c8b9cac8a80dbcba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_71849
+    second: {fileID: 2100000, guid: 1ea49396a2c0e3c4e8c2f208c87034d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_724749
+    second: {fileID: 2100000, guid: f055cba2536210043aac1402d28148e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_728322
+    second: {fileID: 2100000, guid: d74b39cf104e6dd43ab6e0d34cb98a14, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_73641
+    second: {fileID: 2100000, guid: 2d99b841b28b9eb449ee438cd16928e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_737802
+    second: {fileID: 2100000, guid: 2852b569e1bba4640894b2b983e19410, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_740716
+    second: {fileID: 2100000, guid: 59f75e8111e3b7f4dbe9ab8a56984eaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_74530
+    second: {fileID: 2100000, guid: 3c6791054953fe348b65fe9124bd712b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_750682
+    second: {fileID: 2100000, guid: f5922bde4e6e6744582900304a1d9b7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_75739
+    second: {fileID: 2100000, guid: 5068ea3474dd2a54d9c5afbe082d08d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_76136
+    second: {fileID: 2100000, guid: 63e810c03c3a21c45831ae1848dce28b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_7622
+    second: {fileID: 2100000, guid: cfbaef443e249cc4084189f19b111171, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_763425
+    second: {fileID: 2100000, guid: a91bf7b18ba7bb349a436baf27bde889, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_77665
+    second: {fileID: 2100000, guid: 7c784c97645a3984fa78b438dd996fb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_776994
+    second: {fileID: 2100000, guid: 0b901e9b266a24b41b7008457ebd187a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_778695
+    second: {fileID: 2100000, guid: cee713a9c1f4e3a4c88d2f84d835d19b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_780596
+    second: {fileID: 2100000, guid: 911f8ef8718a9764c872656b9bd92f96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_78841
+    second: {fileID: 2100000, guid: e1c966ffd5752484b87ba6c478383652, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_807982
+    second: {fileID: 2100000, guid: a17c93bc6c2ac764f936ccabb81d7f17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_823698
+    second: {fileID: 2100000, guid: 5f07ea63f120fd44187c3f729a266559, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_8262
+    second: {fileID: 2100000, guid: c08bff7c324fc0c4ea2f6dae2ed1086d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_827425
+    second: {fileID: 2100000, guid: c4175aa9ef15f194b936a962c7783561, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_827676
+    second: {fileID: 2100000, guid: f89db50e8fd22bf49bd9629eda3bb9f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_836534
+    second: {fileID: 2100000, guid: f6fb1e6fed535a1429dec1d45d8169d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_839890
+    second: {fileID: 2100000, guid: fa3215a654a7a1542b9383fde09798a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_863608
+    second: {fileID: 2100000, guid: fd030cd45e1fb5c438ed18a7c1347c17, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_868802
+    second: {fileID: 2100000, guid: 90133f1d7193c1e4fac79b59e2ca87fe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_884792
+    second: {fileID: 2100000, guid: 8f4f4476f751c4b469598588f83ace51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_885567
+    second: {fileID: 2100000, guid: 06a57724ebb7308408c599c8bd799eb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_903247
+    second: {fileID: 2100000, guid: b84836b49bd74e74dbeabf9e4fa7a8e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_92165
+    second: {fileID: 2100000, guid: 06359f5f89325de4b9c68a7d7348705b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_943479
+    second: {fileID: 2100000, guid: 7e396a643ac9e43479b583d7acb803e6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_945360
+    second: {fileID: 2100000, guid: c053623237511d3499eb38d3974cc9e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_95581
+    second: {fileID: 2100000, guid: 4c52486c38bd8de42a44a27a0d0b62bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_959910
+    second: {fileID: 2100000, guid: 902b7e4ccb9ee4446b6ce3df26d0c5a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_960266
+    second: {fileID: 2100000, guid: 243961571090140478ea2b5297c2dee6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_97996
+    second: {fileID: 2100000, guid: afb5a0a2c4170444da178bac800dc2cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_989715
+    second: {fileID: 2100000, guid: 89fce4b0015dc7f429bb52f6693aae64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: A_2026-04-20_9931
+    second: {fileID: 2100000, guid: a7c024a83ab68bd4697e17ae78e21f72, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
