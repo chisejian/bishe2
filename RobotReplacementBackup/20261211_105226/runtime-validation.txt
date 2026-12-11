@@ -1,0 +1,8 @@
+Avatar valid=True human=True
+Movement distance=4.114224
+Foot animation delta=0.507412
+Animator Speed=2
+Grounded=True
+Door opening angle=111
+Idle Speed=0
+Completed=True
