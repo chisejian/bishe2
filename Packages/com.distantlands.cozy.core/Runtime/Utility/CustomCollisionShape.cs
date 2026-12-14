@@ -183,15 +183,15 @@ namespace DistantLands.Cozy
             serializedObject.Update();
             EditorGUI.indentLevel++;
             EditorGUI.BeginChangeCheck();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("bounds"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("height"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("bounds"), CozyChineseText.Content(serializedObject.FindProperty("bounds")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("height"), CozyChineseText.Content(serializedObject.FindProperty("height")));
             if (EditorGUI.EndChangeCheck())
                 if (shape.trigger)
                     shape.trigger.sharedMesh = shape.BuildZoneCollider();
                 else
                     shape.CheckTrigger();
             EditorGUILayout.Space();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("displayColor"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("displayColor"), CozyChineseText.Content(serializedObject.FindProperty("displayColor")));
             EditorGUI.indentLevel--;
             serializedObject.ApplyModifiedProperties();
         }

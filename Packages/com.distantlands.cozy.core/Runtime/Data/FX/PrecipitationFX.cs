@@ -75,12 +75,12 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("rainAccumulationSpeed"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumRainAmount"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("snowAccumulationSpeed"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumSnowAmount"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("rainAccumulationSpeed"), CozyChineseText.Content(serializedObject.FindProperty("rainAccumulationSpeed")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumRainAmount"), CozyChineseText.Content(serializedObject.FindProperty("maximumRainAmount")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("snowAccumulationSpeed"), CozyChineseText.Content(serializedObject.FindProperty("snowAccumulationSpeed")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumSnowAmount"), CozyChineseText.Content(serializedObject.FindProperty("maximumSnowAmount")));
             EditorGUILayout.Space();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
 
@@ -98,11 +98,11 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("rainAccumulationSpeed"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("maximumRainAmount"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("snowAccumulationSpeed"));
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("maximumSnowAmount"));
-            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("rainAccumulationSpeed"), CozyChineseText.Content(serializedObject.FindProperty("rainAccumulationSpeed")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("maximumRainAmount"), CozyChineseText.Content(serializedObject.FindProperty("maximumRainAmount")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("snowAccumulationSpeed"), CozyChineseText.Content(serializedObject.FindProperty("snowAccumulationSpeed")));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("maximumSnowAmount"), CozyChineseText.Content(serializedObject.FindProperty("maximumSnowAmount")));
+            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

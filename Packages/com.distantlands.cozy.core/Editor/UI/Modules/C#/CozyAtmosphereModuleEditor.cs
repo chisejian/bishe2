@@ -12,9 +12,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyAtmosphereModule atmosphereModule;
         public override ModuleCategory Category => ModuleCategory.atmosphere;
-        public override string ModuleTitle => "Atmosphere";
-        public override string ModuleSubtitle => "Skydome Module";
-        public override string ModuleTooltip => "Manage skydome, fog, and lighting settings.";
+        public override string ModuleTitle => "大气（Atmosphere）";
+        public override string ModuleSubtitle => "天空穹顶模块";
+        public override string ModuleTooltip => "调整天空、雾与场景照明。";
 
 
         public VisualElement ProfileContainer => root.Q<VisualElement>("profile-container");
@@ -35,7 +35,7 @@ namespace DistantLands.Cozy.EditorScripts
             if (atmosphereModule.atmosphereProfile)
                 status.text = atmosphereModule.atmosphereProfile.name;
             else
-                status.text = "Please set an atmosphere";
+                status.text = "请选择大气配置";
             widget.Q<Label>("dynamic-status").style.fontSize = 8;
             return widget;
 

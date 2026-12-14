@@ -13,7 +13,7 @@ namespace DistantLands.Cozy
     public class CozyReflectionsModule : CozyModule
     {
 
-        public enum UpdateFrequency { everyFrame, onAwake, onHour, viaScripting }
+        public enum UpdateFrequency { [UnityEngine.InspectorName("每帧")] everyFrame, [UnityEngine.InspectorName("初始化时")] onAwake, [UnityEngine.InspectorName("开启小时")] onHour, viaScripting }
         [CozySearchable("Reflection")]
         public UpdateFrequency updateFrequency;
         [CozySearchable]

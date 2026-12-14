@@ -5,10 +5,10 @@
         <Graph name="distribution-map-key" style="flex-direction: row; flex-wrap: wrap;" />
         <Tooltip message="Shows the chances that each profile will play based on the current information. To edit these chances, use the &lt;a href=&quot;https://distant-lands.gitbook.io/cozy-stylized-weather-documentation/how-it-works/weighted-random-chance-wrc&quot;&gt;WRC system&lt;/a&gt; on the ambience profiles." />
     </Graph>
-    <ui:Label tabindex="-1" text="Profiles to Forecast" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="参与预报的天气" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="profiles-forecast-container" class="section-bg">
         <ui:ListView show-add-remove-footer="true" reorderable="true" selection-type="Multiple" reorder-mode="Animated" show-alternating-row-backgrounds="ContentOnly" show-border="true" binding-path="ambienceProfiles" name="ambience-profile-list" show-bound-collection-size="true" class="hide-element-title" />
     </ui:VisualElement>
-    <ui:Label tabindex="-1" text="Current Information" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="当前状态" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="current-information-container" class="section-bg" />
 </ui:UXML>

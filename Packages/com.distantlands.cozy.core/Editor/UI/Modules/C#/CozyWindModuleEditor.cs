@@ -11,9 +11,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyWindModule windModule;
         public override ModuleCategory Category => ModuleCategory.ecosystem;
-        public override string ModuleTitle => "Wind";
-        public override string ModuleSubtitle => "Wind Zone Module";
-        public override string ModuleTooltip => "Control wind within the COZY system.";
+        public override string ModuleTitle => "风（Wind）";
+        public override string ModuleSubtitle => "风场模块";
+        public override string ModuleTooltip => "控制 COZY 的风向、风速和阵风。";
 
         public VisualElement GraphContainer => root.Q<VisualElement>("graph-container");
         public VisualElement GraphInformationContainer => root.Q<VisualElement>("graph-information-container");
@@ -178,7 +178,7 @@ namespace DistantLands.Cozy.EditorScripts
             }
             else
             {
-                Direction.text = "No WindZone Detected";
+                Direction.text = "尚未找到风区（Wind Zone）";
                 MainWind.text = "--";
                 PulseMagnitude.text = "--";
                 PulseFrequency.text = "--";

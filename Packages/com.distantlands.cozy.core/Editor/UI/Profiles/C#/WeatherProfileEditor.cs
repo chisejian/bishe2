@@ -57,11 +57,11 @@ namespace DistantLands.Cozy.EditorScripts
                 {
                     case WeatherProfile.ForecastModifierMethod.forecastNext:
                         forecastNext.style.display = DisplayStyle.Flex;
-                        forecastNext.label = "Forecast Next";
+                        forecastNext.label = "允许接续的天气";
                         break;
                     case WeatherProfile.ForecastModifierMethod.DontForecastNext:
                         forecastNext.style.display = DisplayStyle.Flex;
-                        forecastNext.label = "Do Not Forecast Next";
+                        forecastNext.label = "不允许接续的天气";
                         break;
                     case WeatherProfile.ForecastModifierMethod.forecastAnyProfileNext:
                         forecastNext.style.display = DisplayStyle.None;
@@ -75,6 +75,7 @@ namespace DistantLands.Cozy.EditorScripts
             FXContainer.BindProperty(serializedObject.FindProperty("FX"));
 
 
+            CozyChineseTree.Attach(root);
             return root;
         }
     }

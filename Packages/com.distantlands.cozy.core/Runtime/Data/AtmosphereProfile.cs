@@ -14,56 +14,72 @@ namespace DistantLands.Cozy.Data
     [CreateAssetMenu(menuName = "Distant Lands/Cozy/Atmosphere Profile", order = 361)]
     public class AtmosphereProfile : CozyProfile
     {
+        // Optional spatial sky ramps; old profiles keep the original two-color sky.
+        public bool useSkyColorRamp = false;
+        [GradientUsage(true)] public Gradient skyRampNight = CozySkyGradientPresets.Create(0)[0];
+        [GradientUsage(true)] public Gradient skyRampDawn = CozySkyGradientPresets.Create(0)[1];
+        [GradientUsage(true)] public Gradient skyRampDay = CozySkyGradientPresets.Create(0)[2];
+        [GradientUsage(true)] public Gradient skyRampDusk = CozySkyGradientPresets.Create(0)[3];
+        [System.NonSerialized] int skyRampRevision;
+        public int SkyRampRevision => skyRampRevision;
+        public void MarkSkyRampDirty() { unchecked { skyRampRevision++; } }
+        void OnValidate() { MarkSkyRampDirty(); }
+        public Gradient GetSkyColorRamp(int row)
+        {
+            Gradient value = row == 0 ? skyRampNight : row == 1 ? skyRampDawn : row == 2 ? skyRampDay : skyRampDusk;
+            return value ?? CozySkyGradientPresets.Create(0)[Mathf.Clamp(row, 0, 3)];
+        }
 
 
-        [Tooltip("Sets the color of the zenith (or top) of the skybox at a certain time. Starts and ends at midnight.")]
+
+        [Tooltip("设置天顶色（Zenith）在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty skyZenithColor;
-        [Tooltip("Sets the color of the horizon (or middle) of the skybox at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置地平线色（Horizon）在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty skyHorizonColor;
 
-        [Tooltip("Sets the main color of the clouds at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置云主体色在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty cloudColor;
-        [Tooltip("Sets the highlight color of the clouds at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置云高光色在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty cloudHighlightColor;
-        [Tooltip("Sets the color of the high altitude clouds at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置高空云颜色在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty highAltitudeCloudColor;
-        [Tooltip("Sets the color of the sun light source at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置阳光色（Sunlight）在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty sunlightColor;
         public LightShadows sunlightShadows = LightShadows.Soft;
         public LightShadows moonlightShadows = LightShadows.Soft;
-        [Tooltip("Sets the color of the moon light source at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置月光色（Moonlight）在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty moonlightColor;
-        [Tooltip("Sets the color of the star particle FX and textures at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置星星颜色在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(true)]
         [CozySearchable]        
         public VariableProperty starColor;
-        [Tooltip("Sets the color of the zenith (or top) of the ambient scene lighting at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置环境光的地平线颜色，会影响模型侧面的环境照明。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty ambientLightHorizonColor;
-        [Tooltip("Sets the color of the horizon (or middle) of the ambient scene lighting at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置环境光的天顶颜色，会影响模型上方接受的环境照明。")]
         [CozyPropertyType(true)]
         [CozySearchable]
         public VariableProperty ambientLightZenithColor;
-        [Tooltip("Multiplies the ambient light intensity.")]
+        [Tooltip("整体调整环境光亮度，会影响使用环境光照明的模型。")]
         [CozyPropertyType(false, 0, 4)]
         [CozySearchable]
         public VariableProperty ambientLightMultiplier;
-        [Tooltip("Sets the intensity of the galaxy effects at a certain time. Starts and ends at midnight.")]
+        [Tooltip("设置银河强度在一天中的变化，渐变条两端对应午夜。")]
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
         public VariableProperty galaxyIntensity;
@@ -71,49 +87,49 @@ namespace DistantLands.Cozy.Data
 
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the fog color from 0m away from the camera to fog start 1.")]
+        [Tooltip("设置对应距离区间内的雾色。近处到远处按雾色 1～5 依次过渡。")]
         public VariableProperty fogColor1;
         [CozySearchable]
         [CozyPropertyType(true)]
-        [Tooltip("Sets the fog color from fog start 1 to fog start 2.")]
+        [Tooltip("设置对应距离区间内的雾色。近处到远处按雾色 1～5 依次过渡。")]
         public VariableProperty fogColor2;
         [CozySearchable]
-        [Tooltip("Sets the fog color from fog start 2 to fog start 3.")]
+        [Tooltip("设置对应距离区间内的雾色。近处到远处按雾色 1～5 依次过渡。")]
         [CozyPropertyType(true)]
         public VariableProperty fogColor3;
         [CozySearchable]
-        [Tooltip("Sets the fog color from fog start 3 to fog start 4.")]
+        [Tooltip("设置对应距离区间内的雾色。近处到远处按雾色 1～5 依次过渡。")]
         [CozyPropertyType(true)]
         public VariableProperty fogColor4;
         [CozySearchable]
-        [Tooltip("Sets the fog color from fog start 4 to fog start 5.")]
+        [Tooltip("设置对应距离区间内的雾色。近处到远处按雾色 1～5 依次过渡。")]
         [CozyPropertyType(true)]
         public VariableProperty fogColor5;
         [CozySearchable]
         [CozyPropertyType(true)]
-        [Tooltip("Sets the color of the fog flare.")]
+        [Tooltip("设置雾中阳光色。")]
         public VariableProperty fogFlareColor;
         [CozySearchable]
         [CozyPropertyType(true)]
-        [Tooltip("Sets the color of the moon flare for the fog.")]
+        [Tooltip("设置雾中月光色。")]
         public VariableProperty fogMoonFlareColor;
         [CozySearchable]
         [CozyPropertyType(false, 0, 1)]
-        [Tooltip("Sets the smoothness of the fog.")]
+        [Tooltip("设置雾的柔和度。")]
         public VariableProperty fogSmoothness;
 
         [CozySearchable]
         public Vector3 fogVariationDirection;
         [CozyPropertyType(false, 0, 30)]
-        [Tooltip("Sets the variation scale of the fog.")]
+        [Tooltip("设置雾的变化尺度。")]
         [CozySearchable]
         public VariableProperty fogVariationScale;
         [CozySearchable]
         [CozyPropertyType(false, 0, 1)]
-        [Tooltip("Sets the variation amount.")]
+        [Tooltip("设置雾的变化强度。")]
         public VariableProperty fogVariationAmount;
         [CozySearchable]
-        [Tooltip("Sets the variation distance of the fog.")]
+        [Tooltip("设置雾的变化距离。")]
         [CozyPropertyType(false, 0, 200)]
         public VariableProperty fogVariationDistance;
 
@@ -151,83 +167,83 @@ namespace DistantLands.Cozy.Data
 
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Controls the exponent used to modulate from the horizon color to the zenith color of the sky.")]
+        [Tooltip("调整天空颜色沿高度的分布。数值改变会让某些颜色占据更大的天空范围。")]
         public VariableProperty gradientExponent;
         [CozyPropertyType(false, 0, 5)]
         [CozySearchable]
-        [Tooltip("Sets the size of the visual sun in the sky.")]
+        [Tooltip("调整天空中太阳圆盘的大小，不改变场景照明强度。")]
         public VariableProperty sunSize;
-        [Tooltip("Sets the world space direction of the sun in degrees.")]
+        [Tooltip("调整太阳轨迹的水平朝向，单位为角度。")]
         [CozyPropertyType(false, 0, 360)]
         [CozySearchable]
         public VariableProperty sunDirection;
-        [Tooltip("Sets the roll value of the sun's rotation. Allows the sun to be slightly off from directly overhead at noon.")]
+        [Tooltip("调整太阳轨迹倾角，可让正午太阳偏离头顶。")]
         [CozyPropertyType(false, -90, 90)]
         [CozySearchable]
         public VariableProperty sunPitch;
         [CozySearchable]
-        [Tooltip("Sets the color of the visual sun in the sky.")]
+        [Tooltip("调整太阳圆盘的颜色。照在模型上的阳光颜色由“阳光色”控制。")]
         [CozyPropertyType(true)]
         public VariableProperty sunColor;
         [CozySearchable]
-        [Tooltip("Sets the color of the visual moon in the sky (only impacts the global shader variable for the stylized moon material).")]
+        [Tooltip("调整使用 COZY 风格化月亮材质的月亮外观颜色。")]
         [CozyPropertyType(true)]
         public VariableProperty moonColor;
 
 
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Sets the falloff of the halo around the visual sun.")]
+        [Tooltip("设置太阳光晕衰减。")]
         public VariableProperty sunFalloff;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the halo around the visual sun.")]
+        [Tooltip("设置太阳光晕色。")]
         public VariableProperty sunFlareColor;
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Sets the falloff of the halo around the main moon.")]
+        [Tooltip("设置月亮光晕衰减。")]
         public VariableProperty moonFalloff;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the halo around the main moon.")]
+        [Tooltip("设置月亮光晕色。")]
         public VariableProperty moonFlareColor;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the first galaxy algorithm.")]
+        [Tooltip("设置银河颜色 1。")]
         public VariableProperty galaxy1Color;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the second galaxy algorithm.")]
+        [Tooltip("设置银河颜色 2。")]
         public VariableProperty galaxy2Color;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the third galaxy algorithm.")]
+        [Tooltip("设置银河颜色 3。")]
         public VariableProperty galaxy3Color;
         [CozyPropertyType(true)]
         [CozySearchable]
-        [Tooltip("Sets the color of the light columns around the horizon.")]
+        [Tooltip("设置地平线光柱颜色。")]
         public VariableProperty lightScatteringColor;
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Sets the position of the light columns around the horizon.")]
+        [Tooltip("调整地平线光柱的位置或高度。")]
         public VariableProperty lightScatteringPosition;
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Sets the position of the light columns around the horizon.")]
+        [Tooltip("调整地平线光柱的位置或高度。")]
         public VariableProperty lightScatteringHeight;
         [CozyPropertyType(false, 0, 1)]
         [CozySearchable]
-        [Tooltip("Sets the brightness of constellation lines in the night sky.")]
+        [Tooltip("设置星座连线强度。")]
         public VariableProperty constellationIntensity;
-        [Tooltip("Should COZY use a rainbow?")]
+        [Tooltip("启用 COZY 的彩虹显示。")]
         [CozySearchable]
         public bool useRainbow = true;
         public Texture rainbowTexture;
-        [Tooltip("Sets the position of the rainbow in the sky.")]
+        [Tooltip("设置彩虹位置。")]
         [CozyPropertyType(false, 0, 100)]
         [CozySearchable]
         public VariableProperty rainbowPosition;
-        [Tooltip("Sets the width of the rainbow in the sky.")]
+        [Tooltip("设置彩虹宽度。")]
         [CozySearchable]
         [CozyPropertyType(false, 0, 50)]
         public VariableProperty rainbowWidth;
@@ -235,19 +251,19 @@ namespace DistantLands.Cozy.Data
 
         [CozyPropertyType(false, 0, 5)]
         [CozySearchable]
-        [Tooltip("Multiplies the world space distance before entering the fog algorithm. Use this for simple density changes.")]
+        [Tooltip("调整雾的整体浓度，增大后远景更快被雾覆盖。")]
         public VariableProperty fogDensityMultiplier;
 
-        [Tooltip("Sets the distance at which the first fog color fades into the second fog color.")]
+        [Tooltip("设置雾色分界距离 1。")]
         [CozySearchable]
         public VariableProperty fogStart1 = new VariableProperty() { floatVal = 5};
-        [Tooltip("Sets the distance at which the second fog color fades into the third fog color.")]
+        [Tooltip("设置雾色分界距离 2。")]
         [CozySearchable]
         public VariableProperty fogStart2  = new VariableProperty() { floatVal = 12};
-        [Tooltip("Sets the distance at which the third fog color fades into the fourth fog color.")]
+        [Tooltip("设置雾色分界距离 3。")]
         [CozySearchable]
         public VariableProperty fogStart3 = new VariableProperty() { floatVal = 20};
-        [Tooltip("Sets the distance at which the fourth fog color fades into the fifth fog color.")]
+        [Tooltip("设置雾色分界距离 4。")]
         [CozySearchable]
         public VariableProperty fogStart4 = new VariableProperty() { floatVal = 35};
         [CozyPropertyType(false, 0, 2)]
@@ -261,7 +277,7 @@ namespace DistantLands.Cozy.Data
         public VariableProperty fogLightFlareFalloff;
         [CozyPropertyType(false, 0, 10)]
         [CozySearchable]
-        [Tooltip("Sets the height divisor for the fog flare. High values sit the flare closer to the horizon, small values extend the flare into the sky.")]
+        [Tooltip("调整雾中光晕的高度。数值大时贴近地平线，小时向天空延伸。")]
         public VariableProperty fogLightFlareSquish;
 
         [CozyPropertyType(true)]

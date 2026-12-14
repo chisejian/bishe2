@@ -12,9 +12,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyInteractionsModule interactionsModule;
         public override ModuleCategory Category => ModuleCategory.ecosystem;
-        public override string ModuleTitle => "Interactions";
-        public override string ModuleSubtitle => "Global Modification Module";
-        public override string ModuleTooltip => "Modifies and transforms the world based on the COZY system.";
+        public override string ModuleTitle => "场景联动（Interactions）";
+        public override string ModuleSubtitle => "全局材质联动模块";
+        public override string ModuleTooltip => "让材质和场景属性跟随天气变化。";
 
         public VisualElement Container => root.Q<VisualElement>("profile-container");
         public VisualElement ProfileUIContainer => root.Q<VisualElement>("profile-ui");

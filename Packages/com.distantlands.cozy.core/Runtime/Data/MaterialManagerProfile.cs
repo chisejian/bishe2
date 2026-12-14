@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -25,8 +25,8 @@ namespace DistantLands.Cozy.Data
         [System.Serializable]
         public class ModulatedValue
         {
-            public enum ModulationSource { dayPercent, yearPercent, precipitation, temperature, snowAmount, rainAmount }
-            public enum ModulationTarget { terrainLayerColor, terrainLayerTint, materialColor, materialValue, globalColor, globalValue }
+            public enum ModulationSource { dayPercent, yearPercent, [UnityEngine.InspectorName("降水")] precipitation, [UnityEngine.InspectorName("温度")] temperature, [UnityEngine.InspectorName("积雪量")] snowAmount, [UnityEngine.InspectorName("雨数量")] rainAmount }
+            public enum ModulationTarget { terrainLayerColor, terrainLayerTint, materialColor, materialValue, [UnityEngine.InspectorName("全局颜色")] globalColor, [UnityEngine.InspectorName("全局明度")] globalValue }
             [Tooltip("The source that will modulate the target.")]
             public ModulationSource modulationSource;
             [Tooltip("The target type that will be modulated.")]

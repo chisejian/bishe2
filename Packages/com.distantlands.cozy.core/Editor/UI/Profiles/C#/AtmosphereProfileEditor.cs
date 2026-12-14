@@ -49,6 +49,7 @@ namespace DistantLands.Cozy.EditorScripts
             TabGroup.Q<Button>("celestials").RegisterCallback((ClickEvent evt) => { SelectTab(3); });
             TabGroup.Q<Button>("celestials").Add(new Image() { image = (Texture2D)Resources.Load("Icons/Celestials") });
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 
@@ -91,9 +92,10 @@ namespace DistantLands.Cozy.EditorScripts
         {
 
             ContentContainer.Clear();
-            ContentLabel.text = "Atmosphere & Lighting";
+            ContentLabel.text = "大气与照明";
+            CozySkyGradientGUI.Add(ContentContainer, serializedObject);
 
-            Label skydomeSettings = new Label("Skydome Settings");
+            Label skydomeSettings = new Label("天空设置");
             skydomeSettings.AddToClassList("h2");
             skydomeSettings.AddToClassList("mb-md");
             ContentContainer.Add(skydomeSettings);
@@ -108,7 +110,7 @@ namespace DistantLands.Cozy.EditorScripts
             gradientExponent.AddToClassList("mb-md");
             ContentContainer.Add(gradientExponent);
 
-            Label lightingSettings = new Label("Lighting Settings");
+            Label lightingSettings = new Label("场景照明设置");
             lightingSettings.AddToClassList("h2");
             lightingSettings.AddToClassList("mb-md");
             ContentContainer.Add(lightingSettings);
@@ -119,7 +121,7 @@ namespace DistantLands.Cozy.EditorScripts
 
             PropertyField sunShadowsField = new PropertyField();
             sunShadowsField.BindProperty(serializedObject.FindProperty("sunlightShadows"));
-            sunShadowsField.label = "Sun Shadow Type";
+            sunShadowsField.label = "太阳阴影类型";
             sunShadowsField.AddToClassList("unity-base-field__aligned");
             ContentContainer.Add(sunShadowsField);
 
@@ -128,7 +130,7 @@ namespace DistantLands.Cozy.EditorScripts
 
             PropertyField moonShadowsField = new PropertyField();
             moonShadowsField.BindProperty(serializedObject.FindProperty("moonlightShadows"));
-            moonShadowsField.label = "Moon Shadow Type";
+            moonShadowsField.label = "月光阴影类型";
             moonShadowsField.AddToClassList("unity-base-field__aligned");
             ContentContainer.Add(moonShadowsField);
 
@@ -146,9 +148,9 @@ namespace DistantLands.Cozy.EditorScripts
         public void RenderFogSettings()
         {
             ContentContainer.Clear();
-            ContentLabel.text = "Fog";
+            ContentLabel.text = "雾（Fog）";
 
-            Label baseFog = new Label("Fog Generation");
+            Label baseFog = new Label("雾的基本设置");
             baseFog.AddToClassList("h2");
             baseFog.AddToClassList("mb-md");
             ContentContainer.Add(baseFog);
@@ -189,7 +191,7 @@ namespace DistantLands.Cozy.EditorScripts
             fogSmoothnessField.AddToClassList("mb-md");
             ContentContainer.Add(fogSmoothnessField);
 
-            Label flaresSection = new Label("Fog Light Flares");
+            Label flaresSection = new Label("雾中光晕");
             flaresSection.AddToClassList("h2");
             flaresSection.AddToClassList("mb-md");
             ContentContainer.Add(flaresSection);
@@ -212,7 +214,7 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(fogLightFlareSquish);
 
 
-            Label variationSection = new Label("Fog Variation");
+            Label variationSection = new Label("雾的变化");
             variationSection.AddToClassList("h2");
             variationSection.AddToClassList("mb-md");
             ContentContainer.Add(variationSection);
@@ -234,7 +236,7 @@ namespace DistantLands.Cozy.EditorScripts
             VisualElement heightFogContainer = new VisualElement();
             SetVisible(heightFogContainer, WeatherSphere.fogStyle == CozyWeather.FogStyle.heightFog);
 
-            Label heightFog = new Label("Height Fog");
+            Label heightFog = new Label("高度雾（Height Fog）");
             heightFog.AddToClassList("h2");
             heightFog.AddToClassList("mb-md");
             heightFogContainer.Add(heightFog);
@@ -280,9 +282,9 @@ namespace DistantLands.Cozy.EditorScripts
         public void RenderCloudsSettings()
         {
             ContentContainer.Clear();
-            ContentLabel.text = "Clouds";
+            ContentLabel.text = "云（Clouds）";
 
-            Label cloudColorLabel = new Label("Color Settings");
+            Label cloudColorLabel = new Label("颜色设置");
             cloudColorLabel.AddToClassList("h2");
             cloudColorLabel.AddToClassList("mb-md");
             ContentContainer.Add(cloudColorLabel);
@@ -295,17 +297,17 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(highAltitudeCloudColorField);
 
             VariablePropertyField cloudHighlightColorField = new VariablePropertyField(serializedObject.FindProperty("cloudHighlightColor"), true);
-            cloudHighlightColorField.Label.text = "Sun Highlight Color";
+            cloudHighlightColorField.Label.text = "云的阳光高光色";
             SetVisible(cloudHighlightColorField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.luxury && WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture);
             ContentContainer.Add(cloudHighlightColorField);
 
             VariablePropertyField cloudSunHighlightFalloffField = new VariablePropertyField(serializedObject.FindProperty("cloudSunHighlightFalloff"), 0, 50);
-            cloudSunHighlightFalloffField.Label.text = "Sun Highlight Falloff";
+            cloudSunHighlightFalloffField.Label.text = "阳光高光衰减";
             SetVisible(cloudSunHighlightFalloffField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.luxury && WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture);
             ContentContainer.Add(cloudSunHighlightFalloffField);
 
             VariablePropertyField cloudMoonColorField = new VariablePropertyField(serializedObject.FindProperty("cloudMoonColor"), true);
-            cloudMoonColorField.Label.text = "Moon Highlight Color";
+            cloudMoonColorField.Label.text = "云的月光高光色";
             SetVisible(cloudMoonColorField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.luxury &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliMobile &&
@@ -313,7 +315,7 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(cloudMoonColorField);
 
             VariablePropertyField cloudMoonHighlightFalloffField = new VariablePropertyField(serializedObject.FindProperty("cloudMoonHighlightFalloff"), 0, 50);
-            cloudMoonHighlightFalloffField.Label.text = "Moon Highlight Falloff";
+            cloudMoonHighlightFalloffField.Label.text = "月光高光衰减";
             SetVisible(cloudMoonHighlightFalloffField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.luxury &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliMobile &&
@@ -321,7 +323,7 @@ namespace DistantLands.Cozy.EditorScripts
             cloudMoonHighlightFalloffField.AddToClassList("mb-md");
             ContentContainer.Add(cloudMoonHighlightFalloffField);
 
-            Label generationLabel = new Label("Generation Settings");
+            Label generationLabel = new Label("形态设置");
             generationLabel.AddToClassList("h2");
             generationLabel.AddToClassList("mb-md");
             ContentContainer.Add(generationLabel);
@@ -346,11 +348,11 @@ namespace DistantLands.Cozy.EditorScripts
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliMobile &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliDesktop);
-            acScaleField.Label.text = "Altocumulus Scale";
+            acScaleField.Label.text = "高积云尺度";
             ContentContainer.Add(acScaleField);
 
             VariablePropertyField cirroMoveSpeedField = new VariablePropertyField(serializedObject.FindProperty("cirroMoveSpeed"), 0, 3);
-            cirroMoveSpeedField.Label.text = "Cirrostratus Movement";
+            cirroMoveSpeedField.Label.text = "卷层云移动";
             SetVisible(cirroMoveSpeedField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.cozyMobile &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliMobile &&
@@ -358,7 +360,7 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(cirroMoveSpeedField);
 
             VariablePropertyField cirrusMoveSpeedField = new VariablePropertyField(serializedObject.FindProperty("cirrusMoveSpeed"), 0, 3);
-            cirroMoveSpeedField.Label.text = "Cirrus Movement";
+            cirroMoveSpeedField.Label.text = "卷云移动";
             SetVisible(cirrusMoveSpeedField, WeatherSphere.cloudStyle != CozyWeather.CloudStyle.cozyMobile &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.singleTexture &&
                                                       WeatherSphere.cloudStyle != CozyWeather.CloudStyle.ghibliMobile &&
@@ -502,7 +504,7 @@ namespace DistantLands.Cozy.EditorScripts
             SetVisible(luxuryVariationField, WeatherSphere.cloudStyle == CozyWeather.CloudStyle.luxury);
             ContentContainer.Add(luxuryVariationField);
 
-            Label currentCloudSettingsLabel = new Label("Current Settings");
+            Label currentCloudSettingsLabel = new Label("当前设置");
             currentCloudSettingsLabel.AddToClassList("h2");
             currentCloudSettingsLabel.AddToClassList("mb-md");
             currentSettings.Add(currentCloudSettingsLabel);
@@ -600,7 +602,7 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Clear();
             ContentLabel.text = "Celestials and VFX";
 
-            Label sunSettingsLabel = new Label("Sun Settings");
+            Label sunSettingsLabel = new Label("太阳设置");
             sunSettingsLabel.AddToClassList("h2");
             sunSettingsLabel.AddToClassList("mb-md");
             ContentContainer.Add(sunSettingsLabel);
@@ -618,11 +620,11 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(sunPitchField);
 
             VariablePropertyField sunFalloffField = new VariablePropertyField(serializedObject.FindProperty("sunFalloff"), 0, 1);
-            sunFalloffField.Label.text = "Sun Halo Falloff";
+            sunFalloffField.Label.text = "太阳光晕衰减";
             ContentContainer.Add(sunFalloffField);
 
             VariablePropertyField sunFlareColorField = new VariablePropertyField(serializedObject.FindProperty("sunFlareColor"), true);
-            sunFlareColorField.Label.text = "Sun Halo Color";
+            sunFlareColorField.Label.text = "太阳光晕色";
             ContentContainer.Add(sunFlareColorField);
 
 #if COZY_URP || COZY_HDRP
@@ -633,7 +635,7 @@ namespace DistantLands.Cozy.EditorScripts
             ContentContainer.Add(sunFlare);
 #endif
 
-            Label moonSettingsLabel = new Label("Moon Settings");
+            Label moonSettingsLabel = new Label("月亮设置");
             moonSettingsLabel.AddToClassList("h2");
             moonSettingsLabel.AddToClassList("mb-md");
             ContentContainer.Add(moonSettingsLabel);
@@ -656,7 +658,7 @@ namespace DistantLands.Cozy.EditorScripts
 #endif
 
 
-            Label celestialSettingsLabel = new Label("Sky Effects");
+            Label celestialSettingsLabel = new Label("天空效果");
             celestialSettingsLabel.AddToClassList("h2");
             celestialSettingsLabel.AddToClassList("mb-md");
             ContentContainer.Add(celestialSettingsLabel);

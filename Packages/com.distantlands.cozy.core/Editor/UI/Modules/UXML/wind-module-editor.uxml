@@ -7,18 +7,18 @@
                 <ui:VisualElement class="section-bg" style="flex-grow: 1;">
                     <ui:VisualElement style="flex-grow: 0; flex-direction: row; align-items: center; justify-content: flex-start;">
                         <ui:VisualElement style="flex-grow: 0; width: 20px; height: 20px; margin-top: 3px; margin-right: 3px; margin-bottom: 3px; margin-left: 3px; background-image: resource(&apos;Icons/Modules/Wind&apos;); flex-shrink: 0;" />
-                        <ui:Label tabindex="-1" text="Wind Zone" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h2" />
+                        <ui:Label tabindex="-1" text="风区（Wind Zone）" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h2" />
                     </ui:VisualElement>
-                    <ui:Label tabindex="-1" text="Direction" parse-escape-sequences="true" display-tooltip-when-elided="true" name="direction" class="p" style="height: 15px;" />
-                    <ui:Label tabindex="-1" text="Main Wind" parse-escape-sequences="true" display-tooltip-when-elided="true" name="main-wind" class="p" />
-                    <ui:Label tabindex="-1" text="Pulse Magnitude" parse-escape-sequences="true" display-tooltip-when-elided="true" name="pulse-magnitude" class="p" />
-                    <ui:Label tabindex="-1" text="Pulse Frequency" parse-escape-sequences="true" display-tooltip-when-elided="true" name="pulse-frequency" class="p" />
+                    <ui:Label tabindex="-1" text="方向" parse-escape-sequences="true" display-tooltip-when-elided="true" name="direction" class="p" style="height: 15px;" />
+                    <ui:Label tabindex="-1" text="主体风" parse-escape-sequences="true" display-tooltip-when-elided="true" name="main-wind" class="p" />
+                    <ui:Label tabindex="-1" text="脉动幅度" parse-escape-sequences="true" display-tooltip-when-elided="true" name="pulse-magnitude" class="p" />
+                    <ui:Label tabindex="-1" text="脉动频率" parse-escape-sequences="true" display-tooltip-when-elided="true" name="pulse-frequency" class="p" />
                 </ui:VisualElement>
             </ui:VisualElement>
         </ui:VisualElement>
     </Graph>
-    <ui:Label tabindex="-1" text="Selection" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="选择" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="selection-container" class="section-bg" />
-    <ui:Label tabindex="-1" text="Global Settings" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="全局设置" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="global-settings-container" class="section-bg" />
 </ui:UXML>

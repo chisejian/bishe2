@@ -21,7 +21,7 @@ namespace DistantLands.Cozy.ShaderUtility
         }
         public enum UnityVersion
         {
-            Min = 0,
+            [UnityEngine.InspectorName("最小")] Min = 0,
             Unity2021_2 = 20212,
             Unity2021_3 = 20213,
             Unity2022_1 = 20221,
@@ -29,7 +29,7 @@ namespace DistantLands.Cozy.ShaderUtility
             Unity2022_3 = 20223,
             Unity2023_2 = 20232,
             Unity2023_3 = 20233,
-            Max = 30000
+            [UnityEngine.InspectorName("最大")] Max = 30000
         }
         [System.Serializable]
         public class Entry

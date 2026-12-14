@@ -11,9 +11,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyEventModule eventModule;
         public override ModuleCategory Category => ModuleCategory.utility;
-        public override string ModuleTitle => "Events";
-        public override string ModuleSubtitle => "Correlation Module";
-        public override string ModuleTooltip => "Setup Unity events that directly integrate into the COZY system.";
+        public override string ModuleTitle => "事件（Events）";
+        public override string ModuleSubtitle => "事件关联模块";
+        public override string ModuleTooltip => "将 Unity 事件连接到 COZY 的时间与天气变化。";
 
         public VisualElement Container => root.Q<VisualElement>("current-settings-container");
         Button widget;

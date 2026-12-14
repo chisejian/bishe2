@@ -87,11 +87,11 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("thunderPrefab"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("timeBetweenStrikes"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("minimumDistance"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumDistance"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("spawnInFrustumPercentage"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("thunderPrefab"), CozyChineseText.Content(serializedObject.FindProperty("thunderPrefab")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("timeBetweenStrikes"), CozyChineseText.Content(serializedObject.FindProperty("timeBetweenStrikes")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("minimumDistance"), CozyChineseText.Content(serializedObject.FindProperty("minimumDistance")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumDistance"), CozyChineseText.Content(serializedObject.FindProperty("maximumDistance")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("spawnInFrustumPercentage"), CozyChineseText.Content(serializedObject.FindProperty("spawnInFrustumPercentage")));
 
             float min = serializedObject.FindProperty("minScreenXmultiplier").floatValue;
             float max = serializedObject.FindProperty("maxScreenXmultiplier").floatValue;
@@ -128,11 +128,11 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("thunderPrefab"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("timeBetweenStrikes"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("minimumDistance"));
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("maximumDistance"));
-            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("spawnInFrustumPercentage"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("thunderPrefab"), CozyChineseText.Content(serializedObject.FindProperty("thunderPrefab")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("timeBetweenStrikes"), CozyChineseText.Content(serializedObject.FindProperty("timeBetweenStrikes")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("minimumDistance"), CozyChineseText.Content(serializedObject.FindProperty("minimumDistance")));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("maximumDistance"), CozyChineseText.Content(serializedObject.FindProperty("maximumDistance")));
+            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("spawnInFrustumPercentage"), CozyChineseText.Content(serializedObject.FindProperty("spawnInFrustumPercentage")));
 
             float min = serializedObject.FindProperty("minScreenXmultiplier").floatValue;
             float max = serializedObject.FindProperty("maxScreenXmultiplier").floatValue;

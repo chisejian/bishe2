@@ -24,7 +24,7 @@ namespace DistantLands.Cozy.Data
         [Tooltip("The local humidity during the day. the x-axis is the current ticks over 360 and the y axis is the humidity change from the global precipitation.")]
         public AnimationCurve humidityOverDay;
 
-        [Tooltip("Adds an offset to the global temperature. Useful for adding biomes or climate change by location or elevation")]
+        [Tooltip("设置温度滤色。")]
         public float temperatureFilter;
         [Tooltip("Adds an offset to the global precipitation. Useful for adding biomes or climate change by location or elevation")]
         public float humidityFilter;

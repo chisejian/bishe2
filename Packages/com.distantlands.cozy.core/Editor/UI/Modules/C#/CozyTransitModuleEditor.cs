@@ -11,9 +11,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyTransitModule transitModule;
         public override ModuleCategory Category => ModuleCategory.time;
-        public override string ModuleTitle => "Transit";
-        public override string ModuleSubtitle => "Sun Movement Module";
-        public override string ModuleTooltip => "Control the sun movement through the sky";
+        public override string ModuleTitle => "太阳轨迹（Transit）";
+        public override string ModuleSubtitle => "太阳轨迹模块";
+        public override string ModuleTooltip => "控制太阳在天空中的运行轨迹。";
 
 
         public VisualElement Graph => root.Q<VisualElement>("current-curve-graph");
@@ -65,25 +65,25 @@ namespace DistantLands.Cozy.EditorScripts
             switch (transitModule.GetTimeBlock())
             {
                 case CozyTransitModule.TimeBlockName.dawn:
-                    status.text = "Dawn";
+                    status.text = "黎明（Dawn）";
                     break;
                 case CozyTransitModule.TimeBlockName.morning:
-                    status.text = "Morning";
+                    status.text = "清晨（Morning）";
                     break;
                 case CozyTransitModule.TimeBlockName.day:
-                    status.text = "Day";
+                    status.text = "白天（Day）";
                     break;
                 case CozyTransitModule.TimeBlockName.afternoon:
-                    status.text = "Afternoon";
+                    status.text = "午后（Afternoon）";
                     break;
                 case CozyTransitModule.TimeBlockName.evening:
-                    status.text = "Evening";
+                    status.text = "傍晚（Evening）";
                     break;
                 case CozyTransitModule.TimeBlockName.twilight:
-                    status.text = "Twilight";
+                    status.text = "暮色（Twilight）";
                     break;
                 case CozyTransitModule.TimeBlockName.night:
-                    status.text = "Night";
+                    status.text = "夜晚（Night）";
                     break;
             }
 
@@ -171,7 +171,7 @@ namespace DistantLands.Cozy.EditorScripts
             TransitGraphInfo.Clear();
 
             Label infoLabel = new Label();
-            infoLabel.text = "Sun Angle";
+            infoLabel.text = "太阳角度";
             infoLabel.AddToClassList("h1");
             TransitGraphInfo.Add(infoLabel);
 

@@ -91,11 +91,11 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("clip"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("audioMixer"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumVolume"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("clip"), CozyChineseText.Content(serializedObject.FindProperty("clip")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("audioMixer"), CozyChineseText.Content(serializedObject.FindProperty("audioMixer")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("maximumVolume"), CozyChineseText.Content(serializedObject.FindProperty("maximumVolume")));
             EditorGUILayout.Space();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
 
@@ -113,10 +113,10 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("clip"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("audioMixer"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("maximumVolume"));
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("clip"), CozyChineseText.Content(serializedObject.FindProperty("clip")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("audioMixer"), CozyChineseText.Content(serializedObject.FindProperty("audioMixer")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("maximumVolume"), CozyChineseText.Content(serializedObject.FindProperty("maximumVolume")));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

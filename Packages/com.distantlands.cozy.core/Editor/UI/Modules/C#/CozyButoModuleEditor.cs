@@ -32,9 +32,9 @@ namespace DistantLands.Cozy.EditorScripts
             widget = SmallWidget();
             Label status = widget.Q<Label>("dynamic-status");
 #if BUTO
-            status.text = "Buto recognized";
+            status.text = "已检测到 Buto";
 #else
-            status.text = "Buto not installed";
+            status.text = "尚未安装 Buto";
 #endif
 
             return widget;

@@ -31,7 +31,7 @@ namespace DistantLands.Cozy.EditorScripts
         {
             widget = SmallWidget();
             Label status = widget.Q<Label>("dynamic-status");
-            status.text = "Integrated";
+            status.text = "已集成";
 
             return widget;
 

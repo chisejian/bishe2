@@ -42,14 +42,14 @@ namespace DistantLands.Cozy
         public float maxWeight = 1;
         public enum BiomeMode
         {
-            Global,
-            Local
+            [UnityEngine.InspectorName("全局")] Global,
+            [UnityEngine.InspectorName("局部")] Local
         }
         public BiomeMode mode;
         public enum TransitionMode
         {
-            Distance,
-            Time
+            [UnityEngine.InspectorName("距离")] Distance,
+            [UnityEngine.InspectorName("时间（Time）")] Time
         }
         public TransitionMode transitionMode;
 

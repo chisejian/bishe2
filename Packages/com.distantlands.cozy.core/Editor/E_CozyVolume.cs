@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -56,7 +56,7 @@ namespace DistantLands.Cozy.EditorScripts
                     EditorGUILayout.Space(10);
                     EditorGUILayout.PropertyField(setType);
                     if (setType.intValue == 1)
-                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"));
+                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"), CozyChineseText.Content(serializedObject.FindProperty("m_TransitionTime")));
                     break;
                 case (int)CozyVolume.TriggerType.triggerEvent:
                     EditorGUILayout.Space(10);
@@ -67,28 +67,28 @@ namespace DistantLands.Cozy.EditorScripts
                     EditorGUILayout.Space(10);
                     EditorGUILayout.PropertyField(setType);
                     if (setType.intValue == 1)
-                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"));
+                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"), CozyChineseText.Content(serializedObject.FindProperty("m_TransitionTime")));
                     break;
                 case (int)CozyVolume.TriggerType.setTime:
                     EditorGUILayout.PropertyField(time);
                     EditorGUILayout.Space(10);
                     EditorGUILayout.PropertyField(setType);
                     if (setType.intValue == 1)
-                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"));
+                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"), CozyChineseText.Content(serializedObject.FindProperty("m_TransitionTime")));
                     break;
                 case (int)CozyVolume.TriggerType.setDay:
                     EditorGUILayout.PropertyField(day);
                     EditorGUILayout.Space(10);
                     EditorGUILayout.PropertyField(setType);
                     if (setType.intValue == 1)
-                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"));
+                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"), CozyChineseText.Content(serializedObject.FindProperty("m_TransitionTime")));
                     break;
                 case (int)CozyVolume.TriggerType.setAmbience:
-                    EditorGUILayout.PropertyField(serializedObject.FindProperty("m_AmbienceProfile"));
+                    EditorGUILayout.PropertyField(serializedObject.FindProperty("m_AmbienceProfile"), CozyChineseText.Content(serializedObject.FindProperty("m_AmbienceProfile")));
                     EditorGUILayout.Space(10);
                     EditorGUILayout.PropertyField(setType);
                     if (setType.intValue == 1)
-                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"));
+                        EditorGUILayout.PropertyField(serializedObject.FindProperty("m_TransitionTime"), CozyChineseText.Content(serializedObject.FindProperty("m_TransitionTime")));
                     break;
             }
 

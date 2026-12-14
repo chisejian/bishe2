@@ -29,29 +29,29 @@ namespace DistantLands.Cozy
         [Tooltip("Specifies the default weight of the sunrise.")]
         [CozySearchable]
         public TimeWeightRelation sunriseWeight = new TimeWeightRelation(0.25f, 90, 0.2f);
-        [Tooltip("Specifies the default weight of the day.")]
+        [Tooltip("设置天权重。")]
         [CozySearchable]
         public TimeWeightRelation dayWeight = new TimeWeightRelation(0.5f, 180, 0.2f);
         [Tooltip("Specifies the default weight of the sunset.")]
         [CozySearchable]
         public TimeWeightRelation sunsetWeight = new TimeWeightRelation(0.75f, 270, 0.2f);
-        [Tooltip("Specifies the default weight of the night.")]
+        [Tooltip("设置夜晚权重。")]
         [CozySearchable]
         public TimeWeightRelation nightWeight = new TimeWeightRelation(1, 360, 0.2f);
 
-        [Tooltip("Specifies the day length multiplier in the spring.")]
+        [Tooltip("设置春季天长度偏移。")]
         [Range(-1, 1)]
         [CozySearchable]
         public float springDayLengthOffset = 0;
-        [Tooltip("Specifies the day length multiplier in the summer.")]
+        [Tooltip("设置夏季天长度偏移。")]
         [Range(-1, 1)]
         [CozySearchable]
         public float summerDayLengthOffset = 0.4f;
-        [Tooltip("Specifies the day length multiplier in the fall.")]
+        [Tooltip("设置秋季天长度偏移。")]
         [Range(-1, 1)]
         [CozySearchable]
         public float fallDayLengthOffset = 0;
-        [Tooltip("Specifies the day length multiplier in the winter.")]
+        [Tooltip("设置冬季天长度偏移。")]
         [Range(-1, 1)]
         [CozySearchable]
         public float winterDayLengthOffset = -0.3f;
@@ -61,7 +61,7 @@ namespace DistantLands.Cozy
         public AnimationCurve dayWeightsDisplayCurve;
         [HideTitle(4)]
         public AnimationCurve yearWeightsCurve;
-        public enum TimeCurveSettings { linearDay, simpleCurve, advancedCurve }
+        public enum TimeCurveSettings { linearDay, [UnityEngine.InspectorName("简单曲线")] simpleCurve, [UnityEngine.InspectorName("高级曲线")] advancedCurve }
         public TimeCurveSettings timeCurveSettings;
 
         [System.Serializable]
@@ -92,7 +92,7 @@ namespace DistantLands.Cozy
         [CozySearchable]
         public TimeBlock nightBlock = new TimeBlock(21f / 24f, 22f / 24f);
 
-        public enum TimeBlockName { dawn, morning, day, afternoon, evening, twilight, night }
+        public enum TimeBlockName { [UnityEngine.InspectorName("黎明（Dawn）")] dawn, [UnityEngine.InspectorName("清晨（Morning）")] morning, [UnityEngine.InspectorName("白天（Day）")] day, [UnityEngine.InspectorName("午后（Afternoon）")] afternoon, [UnityEngine.InspectorName("傍晚（Evening）")] evening, [UnityEngine.InspectorName("暮色（Twilight）")] twilight, [UnityEngine.InspectorName("夜晚（Night）")] night }
 
         public void GetModifiedDayPercent()
         {

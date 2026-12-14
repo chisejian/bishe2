@@ -20,41 +20,41 @@ namespace DistantLands.Cozy.Data
     {
 
 
-        [Tooltip("Multiplier for cumulus clouds.")]
+        [Tooltip("设置积云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> cumulusCoverage = 1;
-        [Tooltip("Multiplier for altocumulus clouds.")]
+        [Tooltip("设置高积云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> altocumulusCoverage = 0;
-        [Tooltip("Multiplier for chemtrails.")]
+        [Tooltip("设置尾迹云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> chemtrailCoverage = 0;
-        [Tooltip("Multiplier for cirrostratus clouds.")]
+        [Tooltip("设置卷层云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> cirrostratusCoverage = 0;
-        [Tooltip("Multiplier for cirrus clouds.")]
+        [Tooltip("设置卷云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> cirrusCoverage = 0;
-        [Tooltip("Multiplier for nimbus clouds.")]
+        [Tooltip("设置雨云覆盖率。")]
         [OverrideRange(0, 2)]
         public Overridable<float> nimbusCoverage = 0;
-        [Tooltip("Variation for nimbus clouds.")]
+        [Tooltip("设置雨云变化。")]
         [OverrideRange(0, 1)]
         public Overridable<float> nimbusVariation = 0.9f;
-        [Tooltip("Height mask effect for nimbus clouds.")]
+        [Tooltip("设置雨云高度效果。")]
         [OverrideRange(0, 1)]
         public Overridable<float> nimbusHeightEffect = 1;
 
-        [Tooltip("Starting height for cloud border.")]
+        [Tooltip("设置边缘高度。")]
         [OverrideRange(0, 1)]
         public Overridable<float> borderHeight = 0.5f;
-        [Tooltip("Variation for cloud border.")]
+        [Tooltip("设置边缘变化。")]
         [OverrideRange(0, 1)]
         public Overridable<float> borderVariation = 0.9f;
-        [Tooltip("Multiplier for the border. Values below zero clip the clouds whereas values above zero add clouds.")]
+        [Tooltip("设置边缘效果。")]
         [OverrideRange(-1, 1)]
         public Overridable<float> borderEffect = 1;
-        [Tooltip("Controls the average density of the fog.")]
+        [Tooltip("设置雾密度。")]
         [OverrideRange(0, 5)]
         public Overridable<float> fogDensity = 1;
 

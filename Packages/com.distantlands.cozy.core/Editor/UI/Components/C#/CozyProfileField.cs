@@ -25,7 +25,7 @@ namespace DistantLands.Cozy.EditorScripts
             Button cloneProfile = new Button
             {
                 name = "clone-profile",
-                tooltip = "Clone Profile"
+                tooltip = "复制配置"
             };
             cloneProfile.RegisterCallback<ClickEvent>((ClickEvent) =>
             {
@@ -74,7 +74,7 @@ namespace DistantLands.Cozy.EditorScripts
             Button newProfile = new Button
             {
                 name = "new-profile",
-                tooltip = "New Profile"
+                tooltip = "新建配置"
             };
             newProfile.RegisterCallback<ClickEvent>((ClickEvent) =>
             {

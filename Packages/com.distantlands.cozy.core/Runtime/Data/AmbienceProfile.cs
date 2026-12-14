@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -13,10 +13,10 @@ namespace DistantLands.Cozy.Data
     public class AmbienceProfile : CozyProfile
     {
 
-        [Tooltip("Specifies the minimum length for this ambience profile.")]
+        [Tooltip("设置最短持续时间。")]
         [MeridiemTimeAttribute]
         public float minTime = new MeridiemTime(0, 30);
-        [Tooltip("Specifies the maximum length for this ambience profile.")]
+        [Tooltip("设置最长持续时间。")]
         [MeridiemTimeAttribute]
         public float maxTime = new MeridiemTime(2, 30);
         [Tooltip("Multiplier for the computational chance that this ambience profile will play; 0 being never, and 2 being twice as likely as the average.")]

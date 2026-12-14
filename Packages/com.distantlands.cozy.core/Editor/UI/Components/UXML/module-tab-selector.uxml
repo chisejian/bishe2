@@ -3,8 +3,8 @@
     <ui:Button parse-escape-sequences="true" display-tooltip-when-elided="true" class="module-widget">
         <ui:Image name="icon" style="width: 40px; background-image: none; height: 41px;" />
         <ui:VisualElement name="info">
-            <ui:Label name="module-name" tabindex="-1" text="Weather" parse-escape-sequences="true" display-tooltip-when-elided="true" />
-            <ui:Label name="dynamic-status" tabindex="-1" text="Partly Cloudy" parse-escape-sequences="true" display-tooltip-when-elided="true" style="width: auto; height: 50%; -unity-font-style: bold; font-size: 10px; -unity-text-align: middle-left; color: rgba(238, 238, 238, 0.46); margin-left: 2px;" />
+            <ui:Label name="module-name" tabindex="-1" text="天气（Weather）" parse-escape-sequences="true" display-tooltip-when-elided="true" />
+            <ui:Label name="dynamic-status" tabindex="-1" text="少云（Partly Cloudy）" parse-escape-sequences="true" display-tooltip-when-elided="true" style="width: auto; height: 50%; -unity-font-style: bold; font-size: 10px; -unity-text-align: middle-left; color: rgba(238, 238, 238, 0.46); margin-left: 2px;" />
         </ui:VisualElement>
     </ui:Button>
 </ui:UXML>

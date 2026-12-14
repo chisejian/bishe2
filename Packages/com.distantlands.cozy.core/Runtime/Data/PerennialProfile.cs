@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -22,13 +22,13 @@ namespace DistantLands.Cozy.Data
 
         [Tooltip("Should this system reset the time when it loads?")]
         public bool resetTimeOnStart = false;
-        [Tooltip("The time that this system should start at when the scene is loaded.")]
+        [Tooltip("设置起始时间。")]
         public MeridiemTime startTime = new MeridiemTime(9, 00);
-        [Tooltip("Specifies the amount of in-game minutes that pass in a real-world second.")]
+        [Tooltip("设置时间流速。")]
         public float timeMovementSpeed = 1;
         [Tooltip("Change the rate at which time moves based on the current time.")]
         public bool modulateTimeSpeed = true;
-        [Tooltip("Changes the time speed based on the day percentage.")]
+        [Tooltip("设置时间速度倍率。")]
         public AnimationCurve timeSpeedMultiplier;
         [Tooltip("Will the day move to the next day at 12:00 midnight")]
         public bool progressDay = true;

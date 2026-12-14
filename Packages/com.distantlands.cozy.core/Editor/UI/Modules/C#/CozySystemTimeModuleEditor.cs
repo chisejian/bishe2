@@ -12,9 +12,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         SystemTimeModule timeModule;
         public override ModuleCategory Category => ModuleCategory.time;
-        public override string ModuleTitle => "System Time";
-        public override string ModuleSubtitle => "Time Management Module";
-        public override string ModuleTooltip => "Manage your in-game time in terms of the users system time.";
+        public override string ModuleTitle => "系统时间";
+        public override string ModuleSubtitle => "时间管理模块";
+        public override string ModuleTooltip => "根据电脑的系统时间驱动游戏时间。";
         public VisualElement ProfileContainer => root.Q<VisualElement>("profile-container");
         public VisualElement Container => root.Q<VisualElement>("current-settings-container");
         VisualElement root;
@@ -70,8 +70,8 @@ namespace DistantLands.Cozy.EditorScripts
 
         public override void AddContextMenuItems(GenericMenu menu)
         {
-            menu.AddItem(new GUIContent("Pause Time"), false, PauseTime, true);
-            menu.AddItem(new GUIContent("Unpause Time"), false, PauseTime, false);
+            menu.AddItem(new GUIContent("暂停时间"), false, PauseTime, true);
+            menu.AddItem(new GUIContent("继续时间"), false, PauseTime, false);
             menu.AddSeparator("");
         }
 

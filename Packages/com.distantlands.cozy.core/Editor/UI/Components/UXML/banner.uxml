@@ -7,8 +7,8 @@
         <ui:VisualElement name="banner-content" style="flex-grow: 1; margin-left: 15px;">
             <ui:VisualElement name="logo" style="width: 48px; height: 48px; flex-shrink: 0;" />
             <ui:VisualElement name="banner-text-container">
-                <ui:Label tabindex="-1" text="Transit" parse-escape-sequences="true" display-tooltip-when-elided="true" name="title" />
-                <ui:Label tabindex="-1" text="Sun Movement Module" parse-escape-sequences="true" display-tooltip-when-elided="true" name="desc" />
+                <ui:Label tabindex="-1" text="太阳轨迹（Transit）" parse-escape-sequences="true" display-tooltip-when-elided="true" name="title" />
+                <ui:Label tabindex="-1" text="太阳轨迹模块" parse-escape-sequences="true" display-tooltip-when-elided="true" name="desc" />
             </ui:VisualElement>
         </ui:VisualElement>
         <ui:VisualElement name="status-report" class="status-button" style="flex-grow: 1; position: absolute; right: 5px; bottom: 5px; flex-direction: row;">

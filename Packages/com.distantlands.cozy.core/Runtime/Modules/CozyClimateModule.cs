@@ -18,10 +18,10 @@ namespace DistantLands.Cozy
 
 
         [CozySearchable]
-        [Tooltip("Adds an offset to the local temperature. Useful for adding biomes or climate change by location or elevation")]
+        [Tooltip("设置局部温度滤色。")]
         public float localTemperatureFilter;
         [CozySearchable]
-        [Tooltip("Adds an offset to the local precipitation. Useful for adding biomes or climate change by location or elevation")]
+        [Tooltip("设置局部降水滤色。")]
         public float localPrecipitationFilter;
         internal float temperatureOffset;
         internal float precipitationOffset;

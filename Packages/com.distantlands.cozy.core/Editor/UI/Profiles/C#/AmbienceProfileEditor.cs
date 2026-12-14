@@ -52,6 +52,7 @@ namespace DistantLands.Cozy.EditorScripts
             FXContainer.BindProperty(serializedObject.FindProperty("FX"));
 
 
+            CozyChineseTree.Attach(root);
             return root;
         }
     }

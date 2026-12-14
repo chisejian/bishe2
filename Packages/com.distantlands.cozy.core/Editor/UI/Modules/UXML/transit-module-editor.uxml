@@ -5,15 +5,15 @@
             <ui:VisualElement name="transit-wheel-graph" style="height: 250px; margin-top: 0; margin-bottom: 0; margin-right: 0; margin-left: 0; flex-grow: 1; width: 50%;" />
             <ui:VisualElement name="transit-wheel-graph-info" style="height: auto; margin-top: 0; margin-bottom: 0; margin-right: 0; margin-left: 0; flex-grow: 1; width: 50%; justify-content: center; align-items: center;" />
         </ui:VisualElement>
-        <Tooltip message="Relates the sun angle to a specific time. The left chart shows where in the circle of time we are currently, and the right chart shows what time of day each sun position is." style="flex-shrink: 0;" />
+        <Tooltip message="设置太阳角度与时间的关系。左图显示当前时间位置，右图显示太阳位置对应的时刻。" style="flex-shrink: 0;" />
     </Graph>
-    <ui:Label tabindex="-1" text="Sun Transit" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="太阳太阳轨迹" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="sun-transit-container" class="section-bg" />
     <Graph>
         <ui:VisualElement name="current-curve-graph" style="height: 150px; margin-top: 15px; margin-bottom: 15px;" />
-        <Tooltip message="Shows the sun&apos;s transit throughout the year. The white line is the current path and the colored paths are the solstices and equinoxes." style="flex-shrink: 0;" />
+        <Tooltip message="显示一年中的太阳轨迹。白线为当前轨迹，彩线为至日和分日的轨迹。" style="flex-shrink: 0;" />
     </Graph>
-    <ui:Label tabindex="-1" text="Seasonal Variation" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="季节变化" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="seasonal-variation-container" class="section-bg" />
     <Graph>
         <ui:VisualElement name="time-blocks-graph-context" style="flex-grow: 0; height: 10px; margin-right: 15px; margin-left: 15px; margin-top: 15px; margin-bottom: 5px; flex-shrink: 1;" />
@@ -27,8 +27,8 @@
             <ui:VisualElement name="twilight" style="flex-grow: 1; margin-top: 1px; margin-right: 1px; margin-bottom: 1px; margin-left: 1px;" />
             <ui:VisualElement name="night2" style="flex-grow: 1; margin-top: 1px; margin-right: 1px; margin-bottom: 1px; margin-left: 1px;" />
         </ui:VisualElement>
-        <Tooltip message="Showcases the time blocks. Each colored band represents a different time block. The darker lines are the end point of the transition into each block." style="flex-shrink: 0;" />
+        <Tooltip message="彩色区域代表不同时间段，深色线标记进入该时间段的过渡终点。" style="flex-shrink: 0;" />
     </Graph>
-    <ui:Label tabindex="-1" text="Time Blocks" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="时间分段" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="time-blocks-container" class="section-bg" />
 </ui:UXML>

@@ -93,9 +93,9 @@
 //             serializedObject.Update();
 
 //             //Add your custom properties as property fields here:
-//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty1"));
-//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty2"));
-//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty3"));
+//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty1"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty1")));
+//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty2"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty2")));
+//             //EditorGUILayout.PropertyField(serializedObject.FindProperty("myCustomProperty3"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty3")));
 
 //             serializedObject.ApplyModifiedProperties();
 
@@ -113,9 +113,9 @@
 
 //             // serializedObject.Update();
 
-//             // EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("myCustomProperty1"));
-//             // EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("myCustomProperty2"));
-//             // EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("myCustomProperty3"));
+//             // EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("myCustomProperty1"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty1")));
+//             // EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("myCustomProperty2"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty2")));
+//             // EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("myCustomProperty3"), CozyChineseText.Content(serializedObject.FindProperty("myCustomProperty3")));
 
 //             // serializedObject.ApplyModifiedProperties();
 //         }

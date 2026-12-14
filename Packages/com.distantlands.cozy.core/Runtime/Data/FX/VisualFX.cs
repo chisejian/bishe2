@@ -103,7 +103,7 @@ namespace DistantLands.Cozy.Data
 
             EditorGUILayout.LayerField(new GUIContent("Volume Layer"), serializedObject.FindProperty("layer").intValue);
             EditorGUILayout.PropertyField(serializedObject.FindProperty("priority"), new GUIContent("Priority"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
             EditorGUILayout.PropertyField(serializedObject.FindProperty("effectSettings"), new GUIContent("Post Processing Profile"));
             EditorGUILayout.Space();
             if (serializedObject.FindProperty("effectSettings").objectReferenceValue)
@@ -127,10 +127,10 @@ namespace DistantLands.Cozy.Data
             serializedObject.Update();
 
             EditorGUI.LayerField(propPosA, new GUIContent("Volume Layer"), serializedObject.FindProperty("layer").intValue);
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("priority"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("effectSettings"));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("priority"), CozyChineseText.Content(serializedObject.FindProperty("priority")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("effectSettings"), CozyChineseText.Content(serializedObject.FindProperty("effectSettings")));
 
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

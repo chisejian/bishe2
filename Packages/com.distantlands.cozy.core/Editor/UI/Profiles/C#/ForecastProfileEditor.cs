@@ -93,6 +93,7 @@ namespace DistantLands.Cozy.EditorScripts
                 RefreshChanceGraph();
             });
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

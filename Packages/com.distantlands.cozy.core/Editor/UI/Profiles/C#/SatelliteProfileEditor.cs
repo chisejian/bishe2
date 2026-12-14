@@ -35,6 +35,7 @@ namespace DistantLands.Cozy.EditorScripts
             LinkToDay.RegisterValueChangedCallback((evt) => { ToggleContainers(serializedObject.FindProperty("linkToDay").boolValue); });
             ToggleContainers(serializedObject.FindProperty("linkToDay").boolValue);
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

@@ -13,8 +13,8 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozySatelliteModule satelliteModule;
         public override ModuleCategory Category => ModuleCategory.atmosphere;
-        public override string ModuleTitle => "Satellite";
-        public override string ModuleSubtitle => "Moon Module";
+        public override string ModuleTitle => "月亮与天体（Satellite）";
+        public override string ModuleSubtitle => "月亮模块";
         public override string ModuleTooltip => "Manage satellites and moons within the COZY system.";
 
         public VisualElement CurrentSatellitesContainer => root.Q<VisualElement>("current-satellites-container");

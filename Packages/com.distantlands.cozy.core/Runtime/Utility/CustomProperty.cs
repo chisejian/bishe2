@@ -15,7 +15,7 @@ namespace DistantLands.Cozy
     {
 
         public bool overrideValue = true;
-        public enum Mode { interpolate, constant }
+        public enum Mode { [UnityEngine.InspectorName("随时间变化（Interpolate）")] interpolate, [UnityEngine.InspectorName("固定值（Constant）")] constant }
         public Mode mode = Mode.constant;
 
         [ColorUsage(true, true)]

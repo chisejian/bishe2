@@ -62,6 +62,7 @@ namespace DistantLands.Cozy.EditorScripts
             puddleScale.BindProperty(serializedObject.FindProperty("puddleScale"));
             GlobalSettingsContainer.Add(puddleScale);
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

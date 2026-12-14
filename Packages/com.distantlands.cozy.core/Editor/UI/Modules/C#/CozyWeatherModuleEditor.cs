@@ -14,9 +14,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyWeatherModule weatherModule;
         public override ModuleCategory Category => ModuleCategory.ecosystem;
-        public override string ModuleTitle => "Weather";
-        public override string ModuleSubtitle => "Forecast Module";
-        public override string ModuleTooltip => "Manage weather, forecast and playback options.";
+        public override string ModuleTitle => "天气（Weather）";
+        public override string ModuleSubtitle => "天气预报模块";
+        public override string ModuleTooltip => "管理天气类型、预报和切换方式。";
 
         public VisualElement SelectionContainer => root.Q<VisualElement>("selection-container");
         public VisualElement DynamicSettings => root.Q<VisualElement>("dynamic-settings");
@@ -133,7 +133,7 @@ namespace DistantLands.Cozy.EditorScripts
                     break;
                 default:
                     PropertyField previewWeather = new PropertyField();
-                    previewWeather.label = "Preview Weather";
+                    previewWeather.label = "预览天气";
                     previewWeather.BindProperty(serializedObject.FindProperty("ecosystem").FindPropertyRelative("currentWeather"));
                     DynamicSettings.Add(previewWeather);
                     PropertyField forecastProfile = new PropertyField();

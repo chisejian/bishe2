@@ -94,7 +94,7 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("multiFX"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("multiFX"), CozyChineseText.Content(serializedObject.FindProperty("multiFX")));
 
             serializedObject.ApplyModifiedProperties();
 

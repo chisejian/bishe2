@@ -17,7 +17,7 @@ namespace DistantLands.Cozy
     public class CozyEcosystem
     {
         public ForecastProfile forecastProfile;
-        public enum EcosystemStyle { manual, forecast, dailyForecast, automatic, random }
+        public enum EcosystemStyle { [UnityEngine.InspectorName("手动")] manual, [UnityEngine.InspectorName("自动预报")] forecast, dailyForecast, [UnityEngine.InspectorName("自动")] automatic, [UnityEngine.InspectorName("随机（Random）")] random }
         [Tooltip("How should this ecosystem manage weather selection? \n\n" +
         "[Manual] allows you to manually select the weather profiles and weights for this ecosystem,\n\n" +
         "[Automatic] allows you to manually select a weather profile and COZY will determine the weights automatically,\n\n" +

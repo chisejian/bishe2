@@ -13,9 +13,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyReflectionsModule module;
         public override ModuleCategory Category => ModuleCategory.atmosphere;
-        public override string ModuleTitle => "Reflection";
-        public override string ModuleSubtitle => "Probe Management Module";
-        public override string ModuleTooltip => "Sets up a cubemap for reflections with COZY.";
+        public override string ModuleTitle => "反射（Reflection）";
+        public override string ModuleSubtitle => "反射探针模块";
+        public override string ModuleTooltip => "为 COZY 天空更新反射立方体贴图。";
 
 
         public VisualElement UpdateContainer => root.Q<VisualElement>("update");
@@ -38,16 +38,16 @@ namespace DistantLands.Cozy.EditorScripts
             switch (module.updateFrequency)
             {
                 case CozyReflectionsModule.UpdateFrequency.everyFrame:
-                    status.text = "Every Frame";
+                    status.text = "每帧";
                     break;
                 case CozyReflectionsModule.UpdateFrequency.onAwake:
-                    status.text = "On Awake";
+                    status.text = "初始化时";
                     break;
                 case CozyReflectionsModule.UpdateFrequency.onHour:
-                    status.text = "Every Hour";
+                    status.text = "每个游戏小时";
                     break;
                 case CozyReflectionsModule.UpdateFrequency.viaScripting:
-                    status.text = "Stand by";
+                    status.text = "等待中";
                     break;
             }
 

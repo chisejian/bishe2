@@ -283,6 +283,9 @@ Shader "Distant Lands/Cozy/URP/Stylized Sky Legacy"
 			float4 CZY_HorizonColor;
 			float CZY_FilterSaturation;
 			float CZY_FilterValue;
+			float CZY_SkyRampEnabled;
+			sampler2D CZY_SkyRampTexture;
+			float4 CZY_SkyRampRows;
 			float4 CZY_FilterColor;
 			float4 CZY_ZenithColor;
 			float CZY_Power;
@@ -574,6 +577,17 @@ Shader "Distant Lands/Cozy/URP/Stylized Sky Legacy"
 				float GradientPos132_g139 = ( 1.0 - saturate( pow( saturate( (0.0 + (SimpleGradient137_g139 - 0.0) * (2.0 - 0.0) / (1.0 - 0.0)) ) , CZY_Power ) ) );
 				float4 lerpResult110_g139 = lerp( HorizonColor140_g139 , ZenithColor139_g139 , GradientPos132_g139);
 				float4 SimpleSkyGradient127_g139 = lerpResult110_g139;
+                // Spatial palette is filtered exactly like COZY's original sky colors.
+                if (CZY_SkyRampEnabled > 0.5)
+                {
+                    float skyRampU = saturate(GradientPos132_g139) * (255.0 / 256.0) + (0.5 / 256.0);
+                    float3 skyRampA = tex2D(CZY_SkyRampTexture, float2(skyRampU, CZY_SkyRampRows.x)).rgb;
+                    float3 skyRampB = tex2D(CZY_SkyRampTexture, float2(skyRampU, CZY_SkyRampRows.y)).rgb;
+                    float3 skyRampHSV = RGBToHSV(lerp(skyRampA, skyRampB, CZY_SkyRampRows.z));
+                    skyRampHSV.y = saturate(skyRampHSV.y + CZY_FilterSaturation);
+                    skyRampHSV.z = max(0.0, skyRampHSV.z + CZY_FilterValue);
+                    SimpleSkyGradient127_g139 = float4(HSVToRGB(skyRampHSV) * CZY_FilterColor.rgb, 0.0);
+                }
 				float3 normalizeResult62_g139 = normalize( ( WorldPosition - _WorldSpaceCameraPos ) );
 				float dotResult66_g139 = dot( normalizeResult62_g139 , CZY_SunDirection );
 				float SunDot72_g139 = dotResult66_g139;

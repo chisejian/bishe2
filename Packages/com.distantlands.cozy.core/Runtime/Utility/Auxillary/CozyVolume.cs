@@ -1,4 +1,4 @@
-﻿// Distant Lands 2025.
+// Distant Lands 2025.
 
 
 
@@ -15,7 +15,7 @@ namespace DistantLands.Cozy
 
 
         public enum TriggerType { setWeather, triggerEvent, setTime, setDay, setAtmosphere, setAmbience }
-        public enum SetType { setInstantly, transition }
+        public enum SetType { setInstantly, [UnityEngine.InspectorName("过渡")] transition }
         public enum TriggerState { onEnter, onStay, onExit }
 
         [SerializeField]

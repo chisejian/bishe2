@@ -16,18 +16,18 @@ namespace DistantLands.Cozy
         [SerializeField]
         [CozySearchable]
         public bool pauseTime;
-        [Tooltip("How many times should the COZY day complete per real world day.")]
+        [Tooltip("设置时间倍率。")]
         [CozySearchable]
         public float timeMultiplier = 1;
         [Tooltip("How many times should the COZY year complete per real world year.")]
         [CozySearchable]
         public float dateMultiplier = 1;
 
-        public enum TimeGatherMode { Local, UTC }
+        public enum TimeGatherMode { [UnityEngine.InspectorName("局部")] Local, UTC }
 
         [CozySearchable]
         public TimeGatherMode timeGatherMode;
-        [Tooltip("Adds an offset to the gathered time in hours.")]
+        [Tooltip("设置小时偏移。")]
         [CozySearchable]
         public float hourOffset;
 

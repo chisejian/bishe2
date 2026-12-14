@@ -5,12 +5,12 @@
         <ui:Instance template="moon-phase-graph" name="moon-phase-graph" />
         <ui:VisualElement name="satellite-graph-key" style="flex-grow: 0; height: auto;" />
     </Graph>
-    <ui:Label tabindex="-1" text="Satellite Settings" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="天体设置" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="current-satellites-container" class="section-bg" />
     <Graph>
         <ui:VisualElement name="orbit-graph" style="flex-grow: 0; height: 250px;" />
         <ui:VisualElement name="orbit-graph-key" style="flex-grow: 0; height: auto;" />
     </Graph>
-    <ui:Label tabindex="-1" text="Satellites" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
+    <ui:Label tabindex="-1" text="天体列表" parse-escape-sequences="true" display-tooltip-when-elided="true" class="h1" />
     <ui:VisualElement name="satellite-inspector-container" />
 </ui:UXML>

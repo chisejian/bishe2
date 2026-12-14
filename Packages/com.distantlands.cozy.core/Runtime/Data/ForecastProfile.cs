@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -14,18 +14,18 @@ namespace DistantLands.Cozy.Data
     {
 
 
-        [Tooltip("The weather profiles that this profile will forecast.")]
+        [Tooltip("只有此列表中的天气会参与自动预报。")]
         public List<WeatherProfile> profilesToForecast;
 
-        [Tooltip("The weather profile that this profile will forecast initially.")]
+        [Tooltip("指定开始时使用的天气配置。")]
         public WeatherProfile initialProfile;
-        [Tooltip("The weather profiles that this profile will forecast initially.")]
+        [Tooltip("指定开始时使用的一组天气预报。")]
         public List<CozyEcosystem.WeatherPattern> initialForecast;
 
-        public enum StartWeatherWith { Random, InitialProfile, InitialForecast }
+        public enum StartWeatherWith { [UnityEngine.InspectorName("随机（Random）")] Random, [UnityEngine.InspectorName("初始天气")] InitialProfile, [UnityEngine.InspectorName("初始预报")] InitialForecast }
         public StartWeatherWith startWeatherWith;
 
-        [Tooltip("The amount of weather profiles to forecast ahead.")]
+        [Tooltip("预先生成的天气预报数量。")]
         public int forecastLength;
 
     }

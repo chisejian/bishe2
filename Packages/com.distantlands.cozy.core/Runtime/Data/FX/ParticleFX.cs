@@ -88,9 +88,9 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("particleSystem"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("autoScale"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("particleSystem"), CozyChineseText.Content(serializedObject.FindProperty("particleSystem")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("autoScale"), CozyChineseText.Content(serializedObject.FindProperty("autoScale")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
 
@@ -106,9 +106,9 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("particleSystem"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("autoScale"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("particleSystem"), CozyChineseText.Content(serializedObject.FindProperty("particleSystem")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("autoScale"), CozyChineseText.Content(serializedObject.FindProperty("autoScale")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

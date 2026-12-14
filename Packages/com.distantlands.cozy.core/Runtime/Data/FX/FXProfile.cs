@@ -16,7 +16,7 @@ namespace DistantLands.Cozy.Data
     {
 
         [TransitionTime]
-        [Tooltip("A curve modifier that is used to impact the speed of the transition for this effect.")]
+        [Tooltip("设置过渡曲线。")]
         public AnimationCurve transitionTimeModifier = new AnimationCurve(new Keyframe(0, 0), new Keyframe(1, 1));
         protected CozyWeather weatherSphere;
         

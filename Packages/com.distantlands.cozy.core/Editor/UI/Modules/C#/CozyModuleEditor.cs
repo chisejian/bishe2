@@ -10,7 +10,7 @@ namespace DistantLands.Cozy.EditorScripts
     public class CozyModuleEditor : Editor
     {
 
-        public virtual string ModuleTitle => "Custom Control";
+        public virtual string ModuleTitle => "自定义控制";
         public virtual string ModuleTooltip => "Extend this class to create your own custom modules";
         public virtual string ModuleSubtitle => "User Generated COZY Module";
         public Texture2D ModuleIcon => Resources.Load<Texture2D>($"Icons/Modules/{ModuleTitle}");
@@ -20,13 +20,13 @@ namespace DistantLands.Cozy.EditorScripts
 
         public enum ModuleCategory
         {
-            atmosphere,
-            time,
-            ecosystem,
-            utility,
+            [UnityEngine.InspectorName("大气（Atmosphere）")] atmosphere,
+            [UnityEngine.InspectorName("时间（Time）")] time,
+            [UnityEngine.InspectorName("天气生态")] ecosystem,
+            [UnityEngine.InspectorName("工具")] utility,
             survival,
-            integration,
-            other
+            [UnityEngine.InspectorName("插件集成")] integration,
+            [UnityEngine.InspectorName("其他")] other
         }
 
         public virtual ModuleCategory Category => ModuleCategory.other;
@@ -90,11 +90,11 @@ namespace DistantLands.Cozy.EditorScripts
 
             GenericMenu menu = new GenericMenu();
             AddContextMenuItems(menu);
-            menu.AddItem(new GUIContent("Documentation"), false, OpenDocumentationURL);
+            menu.AddItem(new GUIContent("文档"), false, OpenDocumentationURL);
             menu.AddSeparator("");
-            menu.AddItem(new GUIContent("Reset"), false, ResetModule);
-            menu.AddItem(new GUIContent("Remove Module"), false, RemoveModule);
-            menu.AddItem(new GUIContent("Edit Script"), false, EditScript);
+            menu.AddItem(new GUIContent("重置"), false, ResetModule);
+            menu.AddItem(new GUIContent("移除模块"), false, RemoveModule);
+            menu.AddItem(new GUIContent("编辑脚本"), false, EditScript);
 
             menu.ShowAsContext();
 

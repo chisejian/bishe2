@@ -43,7 +43,7 @@ namespace DistantLands.Cozy
 
         #region Atmosphere    
 
-        [Tooltip("Should the atmosphere be set using the physical sun height or the time of day")]
+        [Tooltip("选择按太阳高度或固定时刻驱动大气颜色。")]
         public bool usePhysicalSunHeight;
         public float sunDirection;
         public float sunPitch;
@@ -181,9 +181,9 @@ namespace DistantLands.Cozy
 
         private float adjustedScale;
 
-        public enum LockToCameraStyle { useMainCamera, useCustomCamera, DontLockToCamera }
+        public enum LockToCameraStyle { [UnityEngine.InspectorName("使用主体相机")] useMainCamera, [UnityEngine.InspectorName("使用自定义相机")] useCustomCamera, DontLockToCamera }
 
-        [Tooltip("Should the weather sphere always follow the camera and automatically rescale to the scene size?")]
+        [Tooltip("让天气球跟随相机，并根据场景尺寸调整大小。")]
         public LockToCameraStyle lockToCamera;
         public static bool FreezeUpdateInEditMode = false;
         public static bool DisplayGizmos = true;
@@ -233,9 +233,9 @@ namespace DistantLands.Cozy
 
 
         [SerializeField]
-        [Tooltip("Set the color of these particle systems to the star color of the weather system.")]
+        [Tooltip("让这些粒子系统使用当前天气的星星颜色。")]
         private List<ParticleSystem> m_Stars = new List<ParticleSystem>();
-        [Tooltip("Set the color of these particle systems to the cloud color of the weather system.")]
+        [Tooltip("让这些粒子系统使用当前天气的云颜色。")]
         [SerializeField]
         private List<ParticleSystem> m_CloudParticles = new List<ParticleSystem>();
 
@@ -327,7 +327,7 @@ namespace DistantLands.Cozy
         #endregion
 
         #region Triggers   
-        [Tooltip("The tag that contains all triggers that stop weather FX from playing.")]
+        [Tooltip("使用此标签识别停止天气特效的触发区域。")]
         public string cozyTriggerTag = "FX Block Zone";
 
         [HideInInspector]
@@ -374,33 +374,33 @@ namespace DistantLands.Cozy
 
         #endregion
 
-        public enum ControlMethod { native, profile }
+        public enum ControlMethod { [UnityEngine.InspectorName("内置")] native, [UnityEngine.InspectorName("配置（Profile）")] profile }
 
-        public enum SkyStyle { desktop, mobile, off }
+        public enum SkyStyle { [UnityEngine.InspectorName("桌面端（Desktop）")] desktop, [UnityEngine.InspectorName("移动端（Mobile）")] mobile, [UnityEngine.InspectorName("关闭（Off）")] off }
         public SkyStyle skyStyle;
 
         public enum CloudStyle
         {
-            cozyDesktop,
-            cozyMobile,
-            soft,
-            paintedSkies,
-            luxury,
-            ghibliDesktop,
-            ghibliMobile,
-            singleTexture,
-            off
+            [UnityEngine.InspectorName("COZY 桌面样式")] cozyDesktop,
+            [UnityEngine.InspectorName("COZY 移动样式")] cozyMobile,
+            [UnityEngine.InspectorName("柔和（Soft）")] soft,
+            [UnityEngine.InspectorName("手绘天空（Painted Skies）")] paintedSkies,
+            [UnityEngine.InspectorName("细节云（Luxury）")] luxury,
+            [UnityEngine.InspectorName("吉卜力风格 · 桌面")] ghibliDesktop,
+            [UnityEngine.InspectorName("吉卜力风格 · 移动")] ghibliMobile,
+            [UnityEngine.InspectorName("单贴图（Single Texture）")] singleTexture,
+            [UnityEngine.InspectorName("关闭（Off）")] off
         }
         public CloudStyle cloudStyle;
 
         public enum FogStyle
         {
-            unity,
-            stylized,
-            heightFog,
-            steppedFog,
+            [UnityEngine.InspectorName("Unity 内置")] unity,
+            [UnityEngine.InspectorName("风格化（Stylized）")] stylized,
+            [UnityEngine.InspectorName("高度雾（Height Fog）")] heightFog,
+            [UnityEngine.InspectorName("分层雾")] steppedFog,
             // volumetric,
-            off
+            [UnityEngine.InspectorName("关闭（Off）")] off
         }
 
         public FogStyle fogStyle = FogStyle.stylized;
@@ -456,6 +456,7 @@ namespace DistantLands.Cozy
 
         private void OnDisable()
         {
+            if (skyColorRampRuntime != null) { skyColorRampRuntime.Dispose(); skyColorRampRuntime = null; }
             SceneManager.sceneLoaded -= UpdateOnSceneLoaded;
             SceneManager.sceneUnloaded -= UpdateOnSceneUnLoaded;
 #if UNITY_EDITOR
@@ -715,6 +716,8 @@ namespace DistantLands.Cozy
         /// <summary>
         /// Sets the actual global shader variables of the sky dome, fog dome, and cloud dome.
         /// </summary> 
+        CozySkyGradientRuntime skyColorRampRuntime;
+
         public void UpdateShaderVariables()
         {
             if (CozyShaderIDs.CZY_FogColor1ID == 0)
@@ -723,6 +726,9 @@ namespace DistantLands.Cozy
             }
             if (FreezeUpdateInEditMode && !Application.isPlaying)
                 return;
+
+            if (skyColorRampRuntime == null) skyColorRampRuntime = new CozySkyGradientRuntime();
+            skyColorRampRuntime.Apply(this);
 
             if (fogStyle is FogStyle.stylized or FogStyle.heightFog or FogStyle.steppedFog/** or FogStyle.volumetric*/)
             {

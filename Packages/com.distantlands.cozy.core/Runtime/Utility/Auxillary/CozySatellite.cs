@@ -1,4 +1,4 @@
-﻿// Distant Lands 2025.
+// Distant Lands 2025.
 
 
 
@@ -76,9 +76,9 @@ namespace DistantLands.Cozy
 
             EditorGUILayout.HelpBox("NOTICE: This component is now deprecated and will be removed in a future version of COZY. Please use the new satellite profile system instead!", MessageType.Warning);
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("orbitOffset"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("satelliteRotateSpeed"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("satelliteDirection"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("orbitOffset"), CozyChineseText.Content(serializedObject.FindProperty("orbitOffset")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("satelliteRotateSpeed"), CozyChineseText.Content(serializedObject.FindProperty("satelliteRotateSpeed")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("satelliteDirection"), CozyChineseText.Content(serializedObject.FindProperty("satelliteDirection")));
 
 
             serializedObject.ApplyModifiedProperties();

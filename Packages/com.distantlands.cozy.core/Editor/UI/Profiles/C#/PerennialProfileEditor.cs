@@ -136,6 +136,7 @@ namespace DistantLands.Cozy.EditorScripts
 
             YearContainer.Add(realisticYearVarsElement);
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

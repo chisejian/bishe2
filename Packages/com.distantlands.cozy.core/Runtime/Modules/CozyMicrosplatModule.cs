@@ -12,7 +12,7 @@ namespace DistantLands.Cozy
     public class CozyMicrosplatModule : CozyModule
     {
 
-        public enum UpdateFrequency { everyFrame, onAwake, viaScripting }
+        public enum UpdateFrequency { [UnityEngine.InspectorName("每帧")] everyFrame, [UnityEngine.InspectorName("初始化时")] onAwake, viaScripting }
         [CozySearchable("Microsplat")]
         public UpdateFrequency updateFrequency;
 

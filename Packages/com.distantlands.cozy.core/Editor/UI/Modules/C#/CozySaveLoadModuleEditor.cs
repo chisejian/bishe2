@@ -12,9 +12,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozySaveLoadModule saveLoadModule;
         public override ModuleCategory Category => ModuleCategory.utility;
-        public override string ModuleTitle => "Save & Load";
-        public override string ModuleSubtitle => "Data Management Module";
-        public override string ModuleTooltip => "Manage save and load commands within the COZY system.";
+        public override string ModuleTitle => "保存与读取";
+        public override string ModuleSubtitle => "存档管理模块";
+        public override string ModuleTooltip => "保存和读取 COZY 的天气状态。";
 
         public VisualElement Container => root.Q<VisualElement>("current-settings-container");
         Button widget;
@@ -40,8 +40,8 @@ namespace DistantLands.Cozy.EditorScripts
 
         public override void AddContextMenuItems(GenericMenu menu)
         {
-            menu.AddItem(new GUIContent("Save"), false, saveLoadModule.Save);
-            menu.AddItem(new GUIContent("Load"), false, saveLoadModule.Load);
+            menu.AddItem(new GUIContent("保存"), false, saveLoadModule.Save);
+            menu.AddItem(new GUIContent("读取"), false, saveLoadModule.Load);
             menu.AddSeparator("");
         }
 
@@ -49,7 +49,7 @@ namespace DistantLands.Cozy.EditorScripts
         {
             root = new VisualElement();
 
-            Label label = new Label("Commands");
+            Label label = new Label("操作");
             label.AddToClassList("h1");
             root.Add(label);
 
@@ -61,12 +61,12 @@ namespace DistantLands.Cozy.EditorScripts
             VisualElement buttonHolder = new VisualElement();
             // buttonHolder.AddToClassList("flex-row");
             Button saveButton = new Button();
-            saveButton.text = "Save";
+            saveButton.text = "保存";
             saveButton.RegisterCallback<ClickEvent>((ClickEvent) => { 
                 saveLoadModule.Save(popup.value);
              });
             Button loadButton = new Button();
-            loadButton.text = "Load";
+            loadButton.text = "读取";
             loadButton.RegisterCallback<ClickEvent>((ClickEvent) => { 
                 saveLoadModule.Load(popup.value);
              });

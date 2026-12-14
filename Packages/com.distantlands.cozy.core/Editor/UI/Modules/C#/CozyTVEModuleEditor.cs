@@ -35,7 +35,7 @@ namespace DistantLands.Cozy.EditorScripts
 #elif THE_VEGETATION_ENGINE
             status.text = "The Vegetation Engine";
 #else
-            status.text = "TVE not installed";
+            status.text = "尚未安装 TVE";
 #endif
             return widget;
         }
@@ -140,7 +140,7 @@ namespace DistantLands.Cozy.EditorScripts
 
         private Label CreateControlsHeader()
         {
-            Label header = new Label("Control Settings");
+            Label header = new Label("控制设置");
             header.style.unityFontStyleAndWeight = FontStyle.Bold;
             header.style.marginTop = 10;
             header.style.marginBottom = 5;
@@ -149,7 +149,7 @@ namespace DistantLands.Cozy.EditorScripts
 
         private Label CreateReferencesHeader()
         {
-            Label header = new Label("TVE References");
+            Label header = new Label("TVE 引用");
             header.style.unityFontStyleAndWeight = FontStyle.Bold;
             header.style.marginTop = 10;
             header.style.marginBottom = 5;

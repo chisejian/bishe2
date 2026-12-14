@@ -9,7 +9,7 @@ namespace DistantLands.Cozy
     public class CozyForecastManagement
     {
         public ForecastProfile forecastProfile;
-        public enum EcosystemStyle { manual, forecast, dailyForecast, automatic }
+        public enum EcosystemStyle { [UnityEngine.InspectorName("手动")] manual, [UnityEngine.InspectorName("自动预报")] forecast, dailyForecast, [UnityEngine.InspectorName("自动")] automatic }
         [Tooltip("How should this ecosystem manage weather selection? " +
         "Manual allows you to manually select the weather profile that this ecosystem will use and the weights will adjust accordingly," +
             " Forecast allows for dynamically changing weather based on a predetermined forecast that runs entirely on it's own.")]

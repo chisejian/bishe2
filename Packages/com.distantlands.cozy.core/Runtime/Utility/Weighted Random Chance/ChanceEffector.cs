@@ -11,7 +11,7 @@ namespace DistantLands.Cozy
     public class ChanceEffector
     {
 
-        public enum LimitType { Temperature, Precipitation, YearPercentage, Time, AccumulatedWetness, AccumulatedSnow, Custom };
+        public enum LimitType { [UnityEngine.InspectorName("温度")] Temperature, [UnityEngine.InspectorName("降水")] Precipitation, YearPercentage, [UnityEngine.InspectorName("时间（Time）")] Time, AccumulatedWetness, AccumulatedSnow, [UnityEngine.InspectorName("自定义")] Custom };
         public LimitType limitType;
         public AnimationCurve curve;
         public CustomCozyChanceEffector customChanceEffector;

@@ -14,11 +14,12 @@ public class CozyHub : EditorWindow
     public static void ShowExample()
     {
         CozyHub wnd = GetWindow<CozyHub>();
-        wnd.titleContent = new GUIContent("Cozy Hub");
+        wnd.titleContent = new GUIContent("COZY 工具中心");
     }
 
     public void CreateGUI()
     {
+        DistantLands.Cozy.EditorScripts.CozyChineseTree.Attach(rootVisualElement);
         if (CozyWeather.instance)
         {
             ScrollView scrollView = new ScrollView();
@@ -33,7 +34,7 @@ public class CozyHub : EditorWindow
             rootVisualElement.Add(tooltip);
 
             Button setupButton = new Button(() => { CozySceneTools.SetupScene(); });
-            setupButton.text = "Setup Scene";
+            setupButton.text = "配置场景";
             rootVisualElement.Add(setupButton);
         }
     }

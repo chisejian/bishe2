@@ -125,6 +125,7 @@ namespace DistantLands.Cozy.EditorScripts
 
             });
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

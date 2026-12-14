@@ -78,12 +78,12 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("windAmount"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("windSpeed"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("windGusting"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("windChangeSpeed"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("windAmount"), CozyChineseText.Content(serializedObject.FindProperty("windAmount")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("windSpeed"), CozyChineseText.Content(serializedObject.FindProperty("windSpeed")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("windGusting"), CozyChineseText.Content(serializedObject.FindProperty("windGusting")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("windChangeSpeed"), CozyChineseText.Content(serializedObject.FindProperty("windChangeSpeed")));
             EditorGUILayout.Space();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
 
@@ -99,11 +99,11 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("windAmount"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("windSpeed"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("windGusting"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("windAmount"), CozyChineseText.Content(serializedObject.FindProperty("windAmount")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("windSpeed"), CozyChineseText.Content(serializedObject.FindProperty("windSpeed")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("windGusting"), CozyChineseText.Content(serializedObject.FindProperty("windGusting")));
 
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

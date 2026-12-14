@@ -23,7 +23,7 @@ namespace DistantLands.Cozy
         public float windGusting;
         private Vector3 m_WindDirection;
         private float m_Seed;
-        [Tooltip("Multiplies the total wind power by a coefficient.")]
+        [Tooltip("设置风强度倍率。")]
         [Range(0, 2)]
         [CozySearchable]
         public float windMultiplier = 1;

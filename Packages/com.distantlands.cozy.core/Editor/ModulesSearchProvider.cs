@@ -20,13 +20,13 @@ namespace DistantLands.Cozy.EditorScripts
         {
             List<SearchTreeEntry> entries = new List<SearchTreeEntry>
             {
-                new SearchTreeGroupEntry(new GUIContent("Select a Module"), 0),
-                new SearchTreeGroupEntry(new GUIContent("Atmosphere", CozyModuleEditor.ModuleCategory.atmosphere.ToString()), 1),
-                new SearchTreeGroupEntry(new GUIContent("Time", CozyModuleEditor.ModuleCategory.time.ToString()), 1),
-                new SearchTreeGroupEntry(new GUIContent("Ecosystem", CozyModuleEditor.ModuleCategory.ecosystem.ToString()), 1),
-                new SearchTreeGroupEntry(new GUIContent("Integration", CozyModuleEditor.ModuleCategory.integration.ToString()), 1),
-                new SearchTreeGroupEntry(new GUIContent("Utility", CozyModuleEditor.ModuleCategory.utility.ToString()), 1),
-                new SearchTreeGroupEntry(new GUIContent("Other", CozyModuleEditor.ModuleCategory.other.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("选择模块"), 0),
+                new SearchTreeGroupEntry(new GUIContent("大气（Atmosphere）", CozyModuleEditor.ModuleCategory.atmosphere.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("时间（Time）", CozyModuleEditor.ModuleCategory.time.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("天气生态", CozyModuleEditor.ModuleCategory.ecosystem.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("插件集成", CozyModuleEditor.ModuleCategory.integration.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("工具", CozyModuleEditor.ModuleCategory.utility.ToString()), 1),
+                new SearchTreeGroupEntry(new GUIContent("其他", CozyModuleEditor.ModuleCategory.other.ToString()), 1),
             };
             for (int index = modules.Count - 1; index >= 0; index--)
             {
@@ -34,10 +34,10 @@ namespace DistantLands.Cozy.EditorScripts
                 Type i = modules[index];
 
                 SearchTreeEntry entry = GetSearchTreeEntry(i.Name, i, out level);
-                entries.Insert(entries.FindIndex(x => x.content.text == level) + 1, entry);
+                entries.Insert(entries.FindIndex(x => x.content.text == CozyChineseText.T(level)) + 1, entry);
 
             }
-            // SearchTreeEntry customModuleEntry = new SearchTreeEntry(new GUIContent("Create New Module", EditorGUIUtility.IconContent("Toolbar Plus").image));
+            // SearchTreeEntry customModuleEntry = new SearchTreeEntry(new GUIContent("创建新模块", EditorGUIUtility.IconContent("Toolbar Plus").image));
             // customModuleEntry.level = 1;
             // customModuleEntry.userData = typeof(CreateCozyModule);
             // entries.Add(customModuleEntry);
@@ -53,11 +53,11 @@ namespace DistantLands.Cozy.EditorScripts
             switch (name)
             {
                 case "CozyAmbienceModule":
-                    content = new GUIContent(" Ambience Module", (Texture)Resources.Load("Icons/Modules/Ambience"));
+                    content = new GUIContent("环境氛围模块", (Texture)Resources.Load("Icons/Modules/Ambience"));
                     category = "Ecosystem";
                     break;
                 case "CozyEventModule":
-                    content = new GUIContent(" Events Module", (Texture)Resources.Load("Icons/Modules/Events"));
+                    content = new GUIContent("事件模块", (Texture)Resources.Load("Icons/Modules/Events"));
                     category = "Utility";
                     break;
                 case "CozyInteractionsModule":
@@ -69,7 +69,7 @@ namespace DistantLands.Cozy.EditorScripts
                     category = "Integration";
                     break;
                 case "CozyReflectionsModule":
-                    content = new GUIContent(" Reflection Module", (Texture)Resources.Load("Icons/Modules/Reflection"));
+                    content = new GUIContent("反射模块", (Texture)Resources.Load("Icons/Modules/Reflection"));
                     category = "Atmosphere";
                     break;
                 case "CozyReportsModule":
@@ -81,7 +81,7 @@ namespace DistantLands.Cozy.EditorScripts
                     category = "Utility";
                     break;
                 case "CozySatelliteModule":
-                    content = new GUIContent(" Satellite Module", (Texture)Resources.Load("Icons/Modules/Satellite"));
+                    content = new GUIContent("天体模块", (Texture)Resources.Load("Icons/Modules/Satellite"));
                     category = "Atmosphere";
                     break;
                 case "CozySaveLoadModule":
@@ -121,23 +121,23 @@ namespace DistantLands.Cozy.EditorScripts
                     category = "Time";
                     break;
                 case "CozyTransitModule":
-                    content = new GUIContent(" Transit Module", (Texture)Resources.Load("Icons/Modules/Transit"));
+                    content = new GUIContent("太阳轨迹模块", (Texture)Resources.Load("Icons/Modules/Transit"));
                     category = "Time";
                     break;
                 case "CozyClimateModule":
-                    content = new GUIContent(" Climate Module", (Texture)Resources.Load("Icons/Modules/Climate"));
+                    content = new GUIContent("气候模块", (Texture)Resources.Load("Icons/Modules/Climate"));
                     category = "Ecosystem";
                     break;
                 case "CozyWeatherModule":
-                    content = new GUIContent(" Weather Module", (Texture)Resources.Load("Icons/Modules/Weather"));
+                    content = new GUIContent("天气模块", (Texture)Resources.Load("Icons/Modules/Weather"));
                     category = "Ecosystem";
                     break;
                 case "CozyTimeModule":
-                    content = new GUIContent(" Time Module", (Texture)Resources.Load("Icons/Modules/Time"));
+                    content = new GUIContent("时间模块", (Texture)Resources.Load("Icons/Modules/Time"));
                     category = "Time";
                     break;
                 case "SystemTimeModule":
-                    content = new GUIContent(" System Time Module", (Texture)Resources.Load("Icons/Modules/System Time"));
+                    content = new GUIContent("系统时间模块", (Texture)Resources.Load("Icons/Modules/System Time"));
                     category = "Time";
                     break;
                 case "CozyAtmosphereModule":
@@ -157,7 +157,7 @@ namespace DistantLands.Cozy.EditorScripts
                     category = "Utility";
                     break;
                 case "CozyWindModule":
-                    content = new GUIContent(" Wind Module", (Texture)Resources.Load("Icons/Modules/Wind"));
+                    content = new GUIContent("风模块", (Texture)Resources.Load("Icons/Modules/Wind"));
                     category = "Ecosystem";
                     break;
                 case "CozyMLSModule":
@@ -173,7 +173,7 @@ namespace DistantLands.Cozy.EditorScripts
                     category = "Utility";
                     break;
                 case "CozyHorizonModule":
-                    content = new GUIContent(" Horizon Module", (Texture)Resources.Load("Icons/Modules/Horizon"));
+                    content = new GUIContent("地平线模块", (Texture)Resources.Load("Icons/Modules/Horizon"));
                     category = "Atmosphere";
                     break;
                 default:
@@ -215,7 +215,7 @@ namespace DistantLands.Cozy.EditorScripts
         public List<SearchTreeEntry> CreateSearchTree(SearchWindowContext context)
         {
             List<SearchTreeEntry> entries = new List<SearchTreeEntry>();
-            entries.Add(new SearchTreeGroupEntry(new GUIContent("Select a Module"), 0));
+            entries.Add(new SearchTreeGroupEntry(new GUIContent("选择模块"), 0));
             foreach (Type i in modules)
             {
 
@@ -236,13 +236,13 @@ namespace DistantLands.Cozy.EditorScripts
                     content = new GUIContent(" Blocks Extension", (Texture)Resources.Load("Blocks"));
                     break;
                 case "CozyAmbienceModule":
-                    content = new GUIContent(" Ambience Extension", (Texture)Resources.Load("Ambience Profile"));
+                    content = new GUIContent("环境氛围扩展", (Texture)Resources.Load("Ambience Profile"));
                     break;
                 case "CozyWeatherModule":
-                    content = new GUIContent(" Weather Extension", (Texture)Resources.Load("Weather Profile-01"));
+                    content = new GUIContent("天气扩展", (Texture)Resources.Load("Weather Profile-01"));
                     break;
                 case "CozyClimateModule":
-                    content = new GUIContent(" Climate Extension", (Texture)Resources.Load("Climate"));
+                    content = new GUIContent("气候扩展", (Texture)Resources.Load("Climate"));
                     break;
                 case "CozyAtmosphereModule":
                     content = new GUIContent(" Atmosphere Extension", (Texture)Resources.Load("Atmosphere"));
@@ -251,10 +251,10 @@ namespace DistantLands.Cozy.EditorScripts
                     content = new GUIContent(" ReSound Extension", (Texture)Resources.Load("ReSound Icon"));
                     break;
                 case "CozyEventModule":
-                    content = new GUIContent(" Events Extension", (Texture)Resources.Load("Events"));
+                    content = new GUIContent("事件扩展", (Texture)Resources.Load("Events"));
                     break;
                 case "CozyTimeModule":
-                    content = new GUIContent(" Time Extension", (Texture)Resources.Load("CozyCalendar"));
+                    content = new GUIContent("时间扩展", (Texture)Resources.Load("CozyCalendar"));
                     break;
                 default:
                     content = new GUIContent(name);

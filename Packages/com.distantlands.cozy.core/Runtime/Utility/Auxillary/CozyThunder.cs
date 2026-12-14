@@ -1,4 +1,4 @@
-﻿// Distant Lands 2025.
+// Distant Lands 2025.
 
 
 
@@ -85,9 +85,9 @@ namespace DistantLands.Cozy
                     return;
 
             serializedObject.Update();
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_ThunderSounds"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_ThunderDelayRange"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_LightIntensity"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_ThunderSounds"), CozyChineseText.Content(serializedObject.FindProperty("m_ThunderSounds")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_ThunderDelayRange"), CozyChineseText.Content(serializedObject.FindProperty("m_ThunderDelayRange")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("m_LightIntensity"), CozyChineseText.Content(serializedObject.FindProperty("m_LightIntensity")));
             EditorGUILayout.Space();
             serializedObject.ApplyModifiedProperties();
 

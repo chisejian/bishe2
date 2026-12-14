@@ -24,11 +24,12 @@ namespace DistantLands.Cozy.EditorScripts
         {
             CozySetupWizard wnd = GetWindow<CozySetupWizard>();
             wnd.editorWindow = _editorWindow;
-            wnd.titleContent = new GUIContent("Project Setup Wizard");
+            wnd.titleContent = new GUIContent("项目配置向导");
         }
 
         public void CreateGUI()
         {
+        DistantLands.Cozy.EditorScripts.CozyChineseTree.Attach(rootVisualElement);
             // Each editor window contains a root VisualElement object
             VisualElement root = rootVisualElement;
 

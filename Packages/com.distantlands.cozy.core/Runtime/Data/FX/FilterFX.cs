@@ -81,12 +81,12 @@ namespace DistantLands.Cozy.Data
         {
             serializedObject.Update();
 
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterSaturation"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterValue"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterColor"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("sunFilter"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("cloudFilter"));
-            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterSaturation"), CozyChineseText.Content(serializedObject.FindProperty("filterSaturation")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterValue"), CozyChineseText.Content(serializedObject.FindProperty("filterValue")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("filterColor"), CozyChineseText.Content(serializedObject.FindProperty("filterColor")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("sunFilter"), CozyChineseText.Content(serializedObject.FindProperty("sunFilter")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("cloudFilter"), CozyChineseText.Content(serializedObject.FindProperty("cloudFilter")));
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
 
@@ -105,12 +105,12 @@ namespace DistantLands.Cozy.Data
 
             serializedObject.Update();
 
-            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("filterSaturation"));
-            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("filterValue"));
-            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("filterColor"));
-            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("sunFilter"));
-            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("cloudFilter"));
-            EditorGUI.PropertyField(propPosF, serializedObject.FindProperty("transitionTimeModifier"));
+            EditorGUI.PropertyField(propPosA, serializedObject.FindProperty("filterSaturation"), CozyChineseText.Content(serializedObject.FindProperty("filterSaturation")));
+            EditorGUI.PropertyField(propPosB, serializedObject.FindProperty("filterValue"), CozyChineseText.Content(serializedObject.FindProperty("filterValue")));
+            EditorGUI.PropertyField(propPosC, serializedObject.FindProperty("filterColor"), CozyChineseText.Content(serializedObject.FindProperty("filterColor")));
+            EditorGUI.PropertyField(propPosD, serializedObject.FindProperty("sunFilter"), CozyChineseText.Content(serializedObject.FindProperty("sunFilter")));
+            EditorGUI.PropertyField(propPosE, serializedObject.FindProperty("cloudFilter"), CozyChineseText.Content(serializedObject.FindProperty("cloudFilter")));
+            EditorGUI.PropertyField(propPosF, serializedObject.FindProperty("transitionTimeModifier"), CozyChineseText.Content(serializedObject.FindProperty("transitionTimeModifier")));
 
             serializedObject.ApplyModifiedProperties();
         }

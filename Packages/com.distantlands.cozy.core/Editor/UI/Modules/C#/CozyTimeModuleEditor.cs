@@ -12,9 +12,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyTimeModule timeModule;
         public override ModuleCategory Category => ModuleCategory.time;
-        public override string ModuleTitle => "Time";
-        public override string ModuleSubtitle => "Time Management Module";
-        public override string ModuleTooltip => "Setup time settings, simple calendars, and manage current settings.";
+        public override string ModuleTitle => "时间（Time）";
+        public override string ModuleSubtitle => "时间管理模块";
+        public override string ModuleTooltip => "设置时间流速、日期和当前时刻。";
         public VisualElement ProfileContainer => root.Q<VisualElement>("profile-container");
         public VisualElement Container => root.Q<VisualElement>("current-settings-container");
         VisualElement root;
@@ -63,7 +63,7 @@ namespace DistantLands.Cozy.EditorScripts
 
             PropertyField dayPercentage = new PropertyField();
             dayPercentage.BindProperty(serializedObject.FindProperty("currentTime"));
-            dayPercentage.label = "Time";
+            dayPercentage.label = "时间（Time）";
             Container.Add(dayPercentage);
 
             SliderInt currentDay = new SliderInt("Day", 0, timeModule.DaysPerYear, SliderDirection.Horizontal, 0);
@@ -95,10 +95,10 @@ namespace DistantLands.Cozy.EditorScripts
 
         public override void AddContextMenuItems(GenericMenu menu)
         {
-            menu.AddItem(new GUIContent("Set Time to Morning"), false, SetTime, 0.25f);
-            menu.AddItem(new GUIContent("Set Time to Day"), false, SetTime, 0.5f);
-            menu.AddItem(new GUIContent("Set Time to Evening"), false, SetTime, 0.75f);
-            menu.AddItem(new GUIContent("Set Time to Night"), false, SetTime, 0f);
+            menu.AddItem(new GUIContent("切换到清晨"), false, SetTime, 0.25f);
+            menu.AddItem(new GUIContent("切换到白天"), false, SetTime, 0.5f);
+            menu.AddItem(new GUIContent("切换到傍晚"), false, SetTime, 0.75f);
+            menu.AddItem(new GUIContent("切换到夜晚"), false, SetTime, 0f);
             menu.AddSeparator("");
         }
 

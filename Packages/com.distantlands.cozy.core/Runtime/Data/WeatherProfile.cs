@@ -16,21 +16,21 @@ namespace DistantLands.Cozy.Data
     public class WeatherProfile : ScriptableObject
     {
 
-        [Tooltip("Specifies the minimum length for this weather profile in in-game hours and minutes.")]
+        [Tooltip("设置此天气最短持续多久，使用游戏内时间。")]
         [FormerlySerializedAs("minWeatherTime")]
         [MeridiemTime]
         public float minTime = 0.25f;
         public float minWeatherTime => minTime;
-        [Tooltip("Specifies the maximum length for this weather profile in in-game hours and minutes.")]
+        [Tooltip("设置此天气最长持续多久，使用游戏内时间。")]
         [FormerlySerializedAs("maxWeatherTime")]
         [MeridiemTime]
         public float maxTime = 0.35f;
         public float maxWeatherTime => maxTime;
         public WeightedRandomChance chance;
         [HideTitle]
-        [Tooltip("Allow only these weather profiles to immediately follow this weather profile in a forecast.")]
+        [Tooltip("限制此天气结束后能够接续出现的天气类型。")]
         public WeatherProfile[] forecastNext;
-        public enum ForecastModifierMethod { forecastNext, DontForecastNext, forecastAnyProfileNext }
+        public enum ForecastModifierMethod { [UnityEngine.InspectorName("允许接续的天气")] forecastNext, DontForecastNext, forecastAnyProfileNext }
         public ForecastModifierMethod forecastModifierMethod = ForecastModifierMethod.forecastAnyProfileNext;
 
         [FX]

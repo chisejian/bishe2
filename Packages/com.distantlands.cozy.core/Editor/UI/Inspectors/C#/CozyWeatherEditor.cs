@@ -127,19 +127,20 @@ namespace DistantLands.Cozy.EditorScripts
                     Search(evt.newValue);
                 }
             });
-            AddModuleButton.Add(new Image() { image = EditorGUIUtility.IconContent("Toolbar Plus More").image, tooltip = "Add Module" });
+            AddModuleButton.Add(new Image() { image = EditorGUIUtility.IconContent("Toolbar Plus More").image, tooltip = "添加模块" });
             AddModuleButton.RegisterCallback<ClickEvent>(AddModule);
-            SettingsButton.Add(new Image() { image = EditorGUIUtility.IconContent("_Popup").image, tooltip = "Settings" });
+            SettingsButton.Add(new Image() { image = EditorGUIUtility.IconContent("_Popup").image, tooltip = "设置（Settings）" });
             SettingsButton.RegisterCallback((ClickEvent evt) => { OpenSettings(); });
-            SceneButton.Add(new Image() { image = EditorGUIUtility.IconContent("d_SceneViewTools@2x").image, tooltip = "Scene Tools" });
+            SceneButton.Add(new Image() { image = EditorGUIUtility.IconContent("d_SceneViewTools@2x").image, tooltip = "场景工具" });
             SceneButton.RegisterCallback((ClickEvent evt) => { OpenSceneTools(); });
-            StylesButton.Add(new Image() { image = EditorGUIUtility.IconContent("d_Grid.PaintTool@2x").image, tooltip = "Styles" });
+            StylesButton.Add(new Image() { image = EditorGUIUtility.IconContent("d_Grid.PaintTool@2x").image, tooltip = "样式" });
             StylesButton.RegisterCallback((ClickEvent evt) => { OpenStyles(); });
 
 
 
             UpdateWidgets();
 
+            CozyChineseTree.Attach(root);
             return root;
         }
 

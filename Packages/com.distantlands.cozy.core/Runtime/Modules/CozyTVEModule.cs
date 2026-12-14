@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 #if THE_VISUAL_ENGINE
 using TheVisualEngine;
 #elif THE_VEGETATION_ENGINE
@@ -10,7 +10,7 @@ namespace DistantLands.Cozy
     [ExecuteAlways]
     public class CozyTVEModule : CozyModule
     {
-        public enum UpdateFrequency { everyFrame, onAwake, viaScripting }
+        public enum UpdateFrequency { [UnityEngine.InspectorName("每帧")] everyFrame, [UnityEngine.InspectorName("初始化时")] onAwake, viaScripting }
         public UpdateFrequency updateFrequency;
 
         [Header("Control Settings")]
@@ -20,7 +20,7 @@ namespace DistantLands.Cozy
         public bool enableSeasonControl = true;
         [Tooltip("Enable wetness integration with TVE")]
         public bool enableWetnessControl = true;
-        [Tooltip("Enable snow integration with TVE")]
+        [Tooltip("设置启用雪控制。")]
         public bool enableSnowControl = true;
 
 #if THE_VISUAL_ENGINE

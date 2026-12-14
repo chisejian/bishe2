@@ -12,7 +12,7 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyClimateModule climateModule;
         public override ModuleCategory Category => ModuleCategory.ecosystem;
-        public override string ModuleTitle => "Climate";
+        public override string ModuleTitle => "气候（Climate）";
         public override string ModuleSubtitle => "Ecosystem Control Module";
         public override string ModuleTooltip => "Control temperature and humidity.";
 

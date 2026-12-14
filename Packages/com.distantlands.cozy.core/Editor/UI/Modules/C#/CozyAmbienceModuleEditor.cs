@@ -14,9 +14,9 @@ namespace DistantLands.Cozy.EditorScripts
 
         CozyAmbienceModule ambienceModule;
         public override ModuleCategory Category => ModuleCategory.ecosystem;
-        public override string ModuleTitle => "Ambience";
-        public override string ModuleSubtitle => "Secondary Weather Module";
-        public override string ModuleTooltip => "Controls a secondary weather system that runs parallel to the main system allowing for ambient noises and FX.";
+        public override string ModuleTitle => "环境氛围（Ambience）";
+        public override string ModuleSubtitle => "环境氛围模块";
+        public override string ModuleTooltip => "在主要天气之外控制环境音和氛围特效。";
 
         public VisualElement CurrentInfoContainer => root.Q<VisualElement>("current-information-container");
         public VisualElement DistributionMap => root.Q<VisualElement>("distribution-map");
@@ -58,7 +58,7 @@ namespace DistantLands.Cozy.EditorScripts
             if (ambienceModule.currentAmbienceProfile)
                 status.text = ambienceModule.currentAmbienceProfile.name;
             else
-                status.text = "No ambience playing";
+                status.text = "当前没有播放环境氛围";
 
             return widget;
 

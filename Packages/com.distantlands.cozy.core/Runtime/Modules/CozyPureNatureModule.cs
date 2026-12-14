@@ -1,4 +1,4 @@
-﻿//  Distant Lands 2025
+//  Distant Lands 2025
 //  COZY: Stylized Weather 3
 //  All code included in this file is protected under the Unity Asset Store Eula
 
@@ -17,16 +17,16 @@ namespace DistantLands.Cozy
     public class CozyPureNatureModule : CozyModule
     {
 
-        public enum UpdateFrequency { everyFrame, onAwake, viaScripting }
+        public enum UpdateFrequency { [UnityEngine.InspectorName("每帧")] everyFrame, [UnityEngine.InspectorName("初始化时")] onAwake, viaScripting }
         public UpdateFrequency updateFrequency;
 
         private CozyWindModule wind;
 
 
-        [Tooltip("Base wind animate the trunks")]
+        [Tooltip("设置基准风速度。")]
         [Range(0f, 5f)]
         public float baseWindPower = 3f;
-        [Tooltip("Base wind animate the trunks")]
+        [Tooltip("设置基准风速度。")]
         public float baseWindSpeed = 1f;
 
         [Tooltip("Bursts are managed by a moving World-Space noise that multiply the base wind speed and power")]
