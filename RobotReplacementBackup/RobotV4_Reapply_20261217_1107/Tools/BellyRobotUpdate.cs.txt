@@ -1,0 +1,131 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Text;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
+
+[InitializeOnLoad]
+public static class BellyRobotUpdate
+{
+    public const string Review="RobotReplacementBackup/RobotV4_Reapply_20261217_1107";
+    const string Stable="Assets/BellyRobot/BellyRobot.prefab";
+    const string Source="Assets/BellyRobot/RobotV4/Prefabs/RobotV4.prefab";
+    const string ScenePath="Assets/Scenes_场景/Main_正式场景/正式场景.unity";
+    static BellyRobotUpdate(){EditorApplication.update+=Poll;}
+    static void Poll()
+    {
+        const string request="Temp/BellyRobotUpdate.request";
+        if(!File.Exists(request)||EditorApplication.isCompiling||EditorApplication.isUpdating||EditorApplication.isPlayingOrWillChangePlaymode)return;
+        string command=File.ReadAllText(request).Trim();File.Delete(request);
+        try {if(command=="Inspect")Inspect();if(command=="Replace")Replace();}
+        catch(Exception e){Directory.CreateDirectory(Review);File.WriteAllText(Review+"/failure.txt",e.ToString());Debug.LogException(e);}
+    }
+    static Animator Player()=>UnityEngine.Object.FindObjectsByType<Animator>(FindObjectsSortMode.None).Single(a=>a.name=="PlayerArmature");
+    static string Full(Transform t)=>t.parent?Full(t.parent)+"/"+t.name:t.name;
+    public static void Inspect()
+    {
+        Directory.CreateDirectory(Review);
+        var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+        var report=new StringBuilder("Active scene="+scene.path+" dirty="+scene.isDirty+"\n");
+        foreach(var a in UnityEngine.Object.FindObjectsByType<Animator>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+        {
+            if(!a.gameObject.activeInHierarchy)continue;
+            report.AppendLine("ANIMATOR "+Full(a.transform)+" controller="+AssetDatabase.GetAssetPath(a.runtimeAnimatorController)+" human="+a.isHuman);
+            if(a.name=="PlayerArmature")foreach(var t in a.GetComponentsInChildren<Transform>(true).Where(t=>t.parent==a.transform))report.AppendLine("CHILD "+t.name+" position="+t.localPosition+" rotation="+t.localEulerAngles+" scale="+t.localScale);
+        }
+        File.WriteAllText(Review+"/inspection.txt",report.ToString());
+        Debug.Log("BELLY_ROBOT_INSPECTED\n"+report);
+    }
+    public static void Replace()
+    {
+        Directory.CreateDirectory(Review);
+        var scene=UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+        if(scene.path!=ScenePath)throw new Exception("Open the updated main scene before replacement: "+ScenePath);
+        EditorSceneManager.SaveScene(scene,Review+"/before-replacement-live.unity",true);
+        var player=Player();var old=player.transform.Find("BellyRobot");
+        if(!old)throw new Exception("Current player visual is missing");
+        var controller=player.runtimeAnimatorController;
+        var description=player.avatar.humanDescription;
+        var scale=old.localScale;var position=old.localPosition;var rotation=old.localRotation;
+        string stableGuid=AssetDatabase.AssetPathToGUID(Stable);
+        var newRobot=(GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(Source),player.transform);
+        PrefabUtility.UnpackPrefabInstance(newRobot,PrefabUnpackMode.Completely,InteractionMode.AutomatedAction);
+        newRobot.name="BellyRobot";
+        newRobot.transform.localPosition=position;newRobot.transform.localRotation=rotation;newRobot.transform.localScale=scale;
+        Remap(old,newRobot.transform);
+        UnityEngine.Object.DestroyImmediate(old.gameObject);
+        // Keep the existing asset GUID so scenes referencing BellyRobot receive the updated model.
+        newRobot.transform.SetParent(null,false);newRobot.transform.SetPositionAndRotation(Vector3.zero,Quaternion.identity);newRobot.transform.localScale=Vector3.one;
+        PrefabUtility.SaveAsPrefabAssetAndConnect(newRobot,Stable,InteractionMode.AutomatedAction);
+        newRobot.transform.SetParent(player.transform,false);
+        newRobot.transform.localPosition=position;newRobot.transform.localRotation=rotation;newRobot.transform.localScale=scale;
+        foreach(var a in newRobot.GetComponentsInChildren<Animator>(true))UnityEngine.Object.DestroyImmediate(a);
+        var transforms=newRobot.GetComponentsInChildren<Transform>(true);
+        var originalRotations=transforms.Select(t=>t.localRotation).ToArray();
+        var rest=description.skeleton.GroupBy(b=>b.name).ToDictionary(g=>g.Key,g=>g.First());
+        foreach(var t in transforms)if((t.name.StartsWith("mixamorig:")||t.name=="Robot_GameRig"||t.name=="Root")&&rest.TryGetValue(t.name,out var b))t.localRotation=b.rotation;
+        var clone=UnityEngine.Object.Instantiate(player.gameObject);clone.name=player.name;
+        clone.transform.SetParent(null);clone.transform.SetPositionAndRotation(Vector3.zero,Quaternion.identity);clone.transform.localScale=Vector3.one;
+        var cloneRobot=clone.transform.Find("BellyRobot");
+        description.skeleton=clone.GetComponentsInChildren<Transform>(true).Where(t=>t==clone.transform||t==cloneRobot||t.IsChildOf(cloneRobot))
+            .Select(t=>new SkeletonBone{name=t.name,position=t.localPosition,rotation=t.localRotation,scale=t.localScale}).ToArray();
+        var avatar=AvatarBuilder.BuildHumanAvatar(clone,description);UnityEngine.Object.DestroyImmediate(clone);
+        if(!avatar.isValid||!avatar.isHuman)throw new Exception("New avatar is invalid");
+        avatar.name="BellyRobotPlayerAvatar";
+        EditorUtility.CopySerialized(avatar,player.avatar);UnityEngine.Object.DestroyImmediate(avatar);EditorUtility.SetDirty(player.avatar);
+        for(int i=0;i<transforms.Length;i++)transforms[i].localRotation=originalRotations[i];
+        player.runtimeAnimatorController=controller;player.applyRootMotion=false;player.cullingMode=AnimatorCullingMode.AlwaysAnimate;
+        player.GetComponent<RobotArmPoseGuard>()?.SetStandingArms();
+        ConfigureRendering();
+        foreach(var camera in UnityEngine.Object.FindObjectsByType<Camera>(FindObjectsSortMode.None))if(camera.CompareTag("MainCamera"))camera.GetUniversalAdditionalCameraData().renderPostProcessing=true;
+        var report=new StringBuilder("Scene="+scene.path+"\nPlayer="+Full(player.transform)+"\nVisual="+Stable+"\n");
+        report.AppendLine("Stable prefab GUID preserved="+(stableGuid==AssetDatabase.AssetPathToGUID(Stable)));
+        report.AppendLine("Controller preserved="+(controller==player.runtimeAnimatorController));
+        report.AppendLine("Humanoid avatar="+player.avatar.isHuman+" valid="+player.avatar.isValid);
+        report.AppendLine("Particle systems="+newRobot.GetComponentsInChildren<ParticleSystem>(true).Length);
+        report.AppendLine("Flower sway="+(newRobot.GetComponent<RobotV4Runtime.RobotFlowerSway>()!=null));
+        report.AppendLine("Missing scripts="+transforms.Sum(t=>GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject)));
+        EditorUtility.SetDirty(player);EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene);AssetDatabase.SaveAssets();
+        Selection.activeGameObject=newRobot;
+        File.WriteAllText(Review+"/replacement-result.txt",report.ToString());
+        Debug.Log("BELLY_ROBOT_REPLACED\n"+report);
+    }
+    static void Remap(Transform old,Transform replacement)
+    {
+        var named=replacement.GetComponentsInChildren<Transform>(true).GroupBy(t=>t.name).ToDictionary(g=>g.Key,g=>g.First());
+        foreach(var component in UnityEngine.Object.FindObjectsByType<MonoBehaviour>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+        {
+            if(!component||component.transform.IsChildOf(old))continue;
+            var so=new SerializedObject(component);var p=so.GetIterator();bool changed=false;
+            while(p.Next(true))
+            {
+                if(p.propertyType!=SerializedPropertyType.ObjectReference)continue;
+                var reference=p.objectReferenceValue;
+                var t=reference is GameObject go?go.transform:(reference as Component)?.transform;
+                if(!t||!(t==old||t.IsChildOf(old)))continue;
+                var mapped=t==old?replacement:replacement.Find(AnimationUtility.CalculateTransformPath(t,old));
+                if(!mapped)named.TryGetValue(t.name,out mapped);
+                if(!mapped)throw new Exception("Cannot remap referenced node: "+Full(t));
+                p.objectReferenceValue=reference is GameObject?mapped.gameObject:mapped.GetComponent(reference.GetType());changed=true;
+            }
+            if(changed)so.ApplyModifiedPropertiesWithoutUndo();
+        }
+    }
+    static void ConfigureRendering()
+    {
+        var materials=AssetDatabase.FindAssets("t:Material",new[]{"Assets/BellyRobot/RobotV4/Materials"}).Select(id=>AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(id)))
+            .Where(m=>m.HasProperty("_OutlineEnabled")&&m.GetFloat("_OutlineEnabled")>.5f).ToList();
+        foreach(var m in materials){m.SetShaderPassEnabled("Outline",true);EditorUtility.SetDirty(m);}
+        foreach(var id in AssetDatabase.FindAssets("t:UniversalRendererData",new[]{"Assets/Settings","Assets/Settings_from_bishe"}))
+        {
+            var data=AssetDatabase.LoadAssetAtPath<UniversalRendererData>(AssetDatabase.GUIDToAssetPath(id));
+            var feature=data.rendererFeatures.OfType<FlatKit.ObjectOutlineRendererFeature>().FirstOrDefault();
+            if(!feature){feature=ScriptableObject.CreateInstance<FlatKit.ObjectOutlineRendererFeature>();feature.name="RobotV4 Stylized Outline";AssetDatabase.AddObjectToAsset(feature,data);data.rendererFeatures.Add(feature);}
+            feature.materials=materials.ToList();feature.autoReferenceMaterials=true;feature.SetActive(true);feature.Create();data.SetDirty();EditorUtility.SetDirty(feature);EditorUtility.SetDirty(data);
+        }
+    }
+}

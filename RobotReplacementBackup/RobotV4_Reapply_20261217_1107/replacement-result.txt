@@ -1,0 +1,9 @@
+Scene=Assets/Scenes_场景/Main_正式场景/正式场景.unity
+Player=j机器人玩家/PlayerArmature
+Visual=Assets/BellyRobot/BellyRobot.prefab
+Stable prefab GUID preserved=True
+Controller preserved=True
+Humanoid avatar=True valid=True
+Particle systems=3
+Flower sway=True
+Missing scripts=0

@@ -1,0 +1,515 @@
+fileFormatVersion: 2
+guid: 60bd72d9fb3218e4687ca3adbfc9ca3f
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_000
+    second: {fileID: 2100000, guid: 1e473a6fc05cf0c4c83d4d964d1e80b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_001
+    second: {fileID: 2100000, guid: ae62f28cc77a67c40ba3a58856d1b0b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_002
+    second: {fileID: 2100000, guid: c45380ce1feae924ea985b5d721551e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_003
+    second: {fileID: 2100000, guid: 9a7e241d6674d3e479b3aff16ad22e40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_004
+    second: {fileID: 2100000, guid: dd68591f8f8a6734e8b33659c1084e67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_005
+    second: {fileID: 2100000, guid: 4f5c5c88402617944b5ba3bc321026c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_006
+    second: {fileID: 2100000, guid: fc4a0c217ac9c8b46a90b0197d6ec808, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_007
+    second: {fileID: 2100000, guid: 6a50a20dd38d1854d8f00cac4bdebade, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_008
+    second: {fileID: 2100000, guid: 8a150babe0831de4d898f79a9e7ceaff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_009
+    second: {fileID: 2100000, guid: 22182067fdeb50342ae58af2bbbcc379, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_010
+    second: {fileID: 2100000, guid: a0e12dc3e653ff44293fe233fb33cd73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_011
+    second: {fileID: 2100000, guid: 9f2f79850dbdd07489f4bc9052f18c25, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_012
+    second: {fileID: 2100000, guid: 42134345cc866cb429369fc57835f06a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_013
+    second: {fileID: 2100000, guid: e3abca88e84012c4fbd5c634a938141c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_014
+    second: {fileID: 2100000, guid: 9dba3e791d3df1942aab9598a4a56be3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_015
+    second: {fileID: 2100000, guid: dce979700ba988540912f36ce8ab1325, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_016
+    second: {fileID: 2100000, guid: 3432a38b28e3d524cb78bf8f602790fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_017
+    second: {fileID: 2100000, guid: 04dd7a84327b89640b2e37ea555384e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_018
+    second: {fileID: 2100000, guid: e3b66bfb4f0761f41a867f56d99a3650, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_019
+    second: {fileID: 2100000, guid: 6b85fc94cf49a2e4e8d80c32b1719c56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_020
+    second: {fileID: 2100000, guid: e571de7432bc02b43ab93fad8db3c79a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_021
+    second: {fileID: 2100000, guid: 5773bdae9bed90c4a88cb97e1ca02875, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_022
+    second: {fileID: 2100000, guid: 9bd022dd280c40144b0749fd8166091c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_023
+    second: {fileID: 2100000, guid: 24c1cc960ece05547a2c38dfb7fc567a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_024
+    second: {fileID: 2100000, guid: f57657674a5cfd542a3a4d1f29cc9819, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_025
+    second: {fileID: 2100000, guid: 7bae00530fef96940bfc712c852dfdde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_026
+    second: {fileID: 2100000, guid: ed7c4b8a5a7bfbc4e8ddb1d25dde4e66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_027
+    second: {fileID: 2100000, guid: b4d598fb687beb140a1ad9f8d2d6b144, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_028
+    second: {fileID: 2100000, guid: 1c6b3dddbd7dcf5438fb16085a2b8b6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_029
+    second: {fileID: 2100000, guid: 4e5ee059ed327a34dabb057499db519e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_030
+    second: {fileID: 2100000, guid: 2c6b8a1e5d5a8dd4f9f0aec92cec8d89, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_031
+    second: {fileID: 2100000, guid: 362263718b5e0a74eabc540c13dae5d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_032
+    second: {fileID: 2100000, guid: a1d361ed094440f45b5c9e4f51bcd3df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_033
+    second: {fileID: 2100000, guid: becf8b29af143e14996ab043cb1ded8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_034
+    second: {fileID: 2100000, guid: 530ae97149559e94090c1888dd758345, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_035
+    second: {fileID: 2100000, guid: 2ddcebc31ee2f034ea595e25f1debc33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_036
+    second: {fileID: 2100000, guid: f1faaa760a8d99d4fa97d478cedf60f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_037
+    second: {fileID: 2100000, guid: a616510740dbdc5498da8321b2e37b43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_038
+    second: {fileID: 2100000, guid: 74e36e4bc8e460b4c9657298b70abb53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_039
+    second: {fileID: 2100000, guid: 7252b8e8e201bff4380588ee2f889511, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_040
+    second: {fileID: 2100000, guid: cb34addf7e0a2084eb84c5d0db761126, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_041
+    second: {fileID: 2100000, guid: 1ced677188f58904db982ba894dc4527, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_042
+    second: {fileID: 2100000, guid: a94a937e53099ac4e952ecb309faf9bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_043
+    second: {fileID: 2100000, guid: 0ed58c41165c04849898e4af62e4bce6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_044
+    second: {fileID: 2100000, guid: e3ada03d4bf355f408e25d524b49a7a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_045
+    second: {fileID: 2100000, guid: 823d5c5ae26f7df4cb7570695580d09c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_046
+    second: {fileID: 2100000, guid: 6e8ae843eecd913498f62b0db74cb29b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_047
+    second: {fileID: 2100000, guid: 862685ccb68665a4188f5b7964a1a65b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_048
+    second: {fileID: 2100000, guid: d4c59992a5d34d74fbc2f5ca61201da1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_049
+    second: {fileID: 2100000, guid: 0baad00cefe92e14b8d207b1f2b0eb05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_050
+    second: {fileID: 2100000, guid: 9f13699209e8ffd42a30fc0b13050c42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_051
+    second: {fileID: 2100000, guid: db1b0d19a68352447a638a14165fb05e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_052
+    second: {fileID: 2100000, guid: 6c18e37cbcc0e994da19c2e32a01beba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_053
+    second: {fileID: 2100000, guid: 977d36a7fe3d94243b87db19bc2a33b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_054
+    second: {fileID: 2100000, guid: df555ef29b2c7bc41b820e870c06dfb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_055
+    second: {fileID: 2100000, guid: a2320c94f8e105348a7e1330875e0576, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_056
+    second: {fileID: 2100000, guid: 5187e98befdb6d140b597daa6525120c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_057
+    second: {fileID: 2100000, guid: 1a256c85ada827c4892a04580e80a97d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_058
+    second: {fileID: 2100000, guid: 7b9a2e44bc027544fa33a7fa4b09d5ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_059
+    second: {fileID: 2100000, guid: 81c98da0806d62a47ad57e558f9c4e0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_060
+    second: {fileID: 2100000, guid: 6686ffec92a5ca84cb372d17d577ef8e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_061
+    second: {fileID: 2100000, guid: 01c692f7b58cdd7478730129011cc334, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_062
+    second: {fileID: 2100000, guid: 3384b474c6c64e4499b8bff4645ab676, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_063
+    second: {fileID: 2100000, guid: a53f708ff2edf604d88905c27edb0edf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_064
+    second: {fileID: 2100000, guid: c77f352ea74f28a42a8db591de1dc118, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_065
+    second: {fileID: 2100000, guid: 6a228a868c558394496be7028733b878, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_066
+    second: {fileID: 2100000, guid: 37aa0a15ed646414ebeee5e97f1db169, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_067
+    second: {fileID: 2100000, guid: f6a4812c5a4854c4ea58b51d79e1fc54, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_068
+    second: {fileID: 2100000, guid: 01f2456fb4820f8438319d74817d0fe0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_069
+    second: {fileID: 2100000, guid: 5058a44f417e7d048988c791f071f942, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_070
+    second: {fileID: 2100000, guid: 0c10e0f08a8f0bf46917b9f101e8d4e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_071
+    second: {fileID: 2100000, guid: 1ce13b07d9b69b44b9587b599b08a116, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_072
+    second: {fileID: 2100000, guid: 08f5ec0989303414da08c160e6df40b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_073
+    second: {fileID: 2100000, guid: 8e1c0117c276a374798319fd8989943a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_074
+    second: {fileID: 2100000, guid: 3f237271626387242adeec9baa7d6e8d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_075
+    second: {fileID: 2100000, guid: b757573caef0907468dc5d79d776399c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_076
+    second: {fileID: 2100000, guid: 7ad749df1f714b74fa7e16b144edbd35, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_077
+    second: {fileID: 2100000, guid: b87e04a0ca342684ba8ea3a9b7357c3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_078
+    second: {fileID: 2100000, guid: 84dcbb9a00ca9054c868f201a8d28ad3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_079
+    second: {fileID: 2100000, guid: 9be7081d9ab56ff458082147805408e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RobotMat_080
+    second: {fileID: 2100000, guid: 20390e69461211748b95a4140a0a045e, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

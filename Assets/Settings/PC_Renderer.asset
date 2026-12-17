@@ -108,6 +108,7 @@ MonoBehaviour:
   - {fileID: -6858714249809873237}
   - {fileID: -5148800798457392467}
   - {fileID: 7566924395292797401}
+  - {fileID: 2573580173791136900}
   m_RendererFeatureMap: ad6b866f10d7b46ccb0e429a1746aedb01bd6751c964ee4cab362c94baf3d0a0ad12b30cf4c88bb8d929aa6fa51d0369
   m_UseNativeRenderPass: 1
   xrSystemData: {fileID: 0}
@@ -137,6 +138,61 @@ MonoBehaviour:
   m_DepthTextureFormat: 0
   m_AccurateGbufferNormals: 0
   m_IntermediateTextureMode: 0
+--- !u!114 &2573580173791136900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 576f949be0794f548b825c9ce6f556db, type: 3}
+  m_Name: RobotV4 Stylized Outline
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::FlatKit.ObjectOutlineRendererFeature
+  m_Active: 1
+  settings:
+    passTag: RenderObjectsFeature
+    Event: 300
+    filterSettings:
+      RenderQueueType: 0
+      LayerMask:
+        serializedVersion: 2
+        m_Bits: 4294967295
+      PassNames:
+      - Outline
+    overrideMaterial: {fileID: 0}
+    overrideMaterialPassIndex: 0
+    overrideShader: {fileID: 0}
+    overrideShaderPassIndex: 0
+    overrideMode: 0
+    overrideDepthState: 0
+    depthCompareFunction: 4
+    enableWrite: 1
+    stencilSettings:
+      overrideStencilState: 0
+      stencilReference: 0
+      stencilCompareFunction: 8
+      passOperation: 0
+      failOperation: 0
+      zFailOperation: 0
+    cameraSettings:
+      overrideCamera: 0
+      restoreCamera: 1
+      offset: {x: 0, y: 0, z: 0, w: 0}
+      cameraFieldOfView: 60
+  materials:
+  - {fileID: 2100000, guid: 42134345cc866cb429369fc57835f06a, type: 2}
+  - {fileID: 2100000, guid: e3abca88e84012c4fbd5c634a938141c, type: 2}
+  - {fileID: 2100000, guid: 08f5ec0989303414da08c160e6df40b5, type: 2}
+  - {fileID: 2100000, guid: 8e1c0117c276a374798319fd8989943a, type: 2}
+  - {fileID: 2100000, guid: 3f237271626387242adeec9baa7d6e8d, type: 2}
+  - {fileID: 2100000, guid: b757573caef0907468dc5d79d776399c, type: 2}
+  - {fileID: 2100000, guid: 7ad749df1f714b74fa7e16b144edbd35, type: 2}
+  - {fileID: 2100000, guid: b87e04a0ca342684ba8ea3a9b7357c3e, type: 2}
+  - {fileID: 2100000, guid: 84dcbb9a00ca9054c868f201a8d28ad3, type: 2}
+  - {fileID: 2100000, guid: 9be7081d9ab56ff458082147805408e4, type: 2}
+  autoReferenceMaterials: 1
 --- !u!114 &5543479007156616449
 MonoBehaviour:
   m_ObjectHideFlags: 0
