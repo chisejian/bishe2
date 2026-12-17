@@ -1,7 +1,0 @@
-Active scene=Assets/Scenes_场景/Main_正式场景/正式场景.unity dirty=True
-ANIMATOR j机器人玩家/PlayerArmature controller=Assets/BellyRobot/Animations/BellyRobotPlayer.controller human=True
-CHILD PlayerCameraRoot position=(0.00, 1.38, 0.00) rotation=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
-CHILD Geometry position=(0.00, 0.00, 0.00) rotation=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
-CHILD Skeleton position=(0.00, 0.00, 0.00) rotation=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
-CHILD BellyRobot position=(0.00, 0.00, 0.00) rotation=(0.00, 0.00, 0.00) scale=(0.99, 0.99, 0.99)
-ANIMATOR 小女孩和机器/小女孩瘫坐动画 controller=Assets/Characters_角色/Girl_女孩/New Animator Controller.controller human=False

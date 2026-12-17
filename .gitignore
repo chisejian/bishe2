@@ -73,3 +73,17 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Local repair backups and cleanup archives (keep on this PC only)
+/RobotReplacementBackup/
+/COZY_SkyPatch_Backups/
+/.local-cleanup/
+
+# Unity-generated solution and local IDE state
+/*.slnx
+/.vscode/
+/.vsconfig
+
+# Emergency scene recovery copies
+/Assets/_Recovery/
+/Assets/_Recovery.meta

@@ -192,6 +192,7 @@ MonoBehaviour:
   - {fileID: 2100000, guid: b87e04a0ca342684ba8ea3a9b7357c3e, type: 2}
   - {fileID: 2100000, guid: 84dcbb9a00ca9054c868f201a8d28ad3, type: 2}
   - {fileID: 2100000, guid: 9be7081d9ab56ff458082147805408e4, type: 2}
+  - {fileID: 2100000, guid: 7625c31ab06072040b33b8d1366359b3, type: 2}
   autoReferenceMaterials: 1
 --- !u!114 &5543479007156616449
 MonoBehaviour:

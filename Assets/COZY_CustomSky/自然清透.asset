@@ -253,8 +253,8 @@ MonoBehaviour:
       m_RotationOrder: 4
   cloudColor:
     overrideValue: 1
-    mode: 0
-    colorVal: {r: 1, g: 0, b: 0, a: 1}
+    mode: 1
+    colorVal: {r: 4.594432, g: 4.594432, b: 4.594432, a: 1}
     gradientVal:
       serializedVersion: 2
       key0: {r: 0.76108533, g: 0.8930817, b: 0.8499032, a: 1}
@@ -312,8 +312,8 @@ MonoBehaviour:
       m_RotationOrder: 4
   cloudHighlightColor:
     overrideValue: 1
-    mode: 0
-    colorVal: {r: 0.33579564, g: 0.9245283, b: 0.39831075, a: 1}
+    mode: 1
+    colorVal: {r: 0.6884419, g: 0.7735849, b: 0.753797, a: 1}
     gradientVal:
       serializedVersion: 2
       key0: {r: 0.042052343, g: 0.065127224, b: 0.084905684, a: 1}
@@ -371,8 +371,8 @@ MonoBehaviour:
       m_RotationOrder: 4
   highAltitudeCloudColor:
     overrideValue: 1
-    mode: 0
-    colorVal: {r: 0.33579564, g: 0.9245283, b: 0.39831075, a: 1}
+    mode: 1
+    colorVal: {r: 0.59297496, g: 0.69087464, b: 0.7169812, a: 1}
     gradientVal:
       serializedVersion: 2
       key0: {r: 0.042052343, g: 0.065127224, b: 0.084905684, a: 1}
@@ -3887,7 +3887,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 25.7
+    floatVal: 25.2
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4000,7 +4000,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 36
+    floatVal: 38.3
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4118,7 +4118,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 0.597
+    floatVal: 0.28
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4177,7 +4177,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 22.1
+    floatVal: 17.1
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4236,7 +4236,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 1.81
+    floatVal: 1.52
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4295,7 +4295,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 20
+    floatVal: 20.4
     curveVal:
       serializedVersion: 2
       m_Curve:
@@ -4472,7 +4472,7 @@ MonoBehaviour:
       m_ColorSpace: -1
       m_NumColorKeys: 2
       m_NumAlphaKeys: 2
-    floatVal: 0.297
+    floatVal: 0.7
     curveVal:
       serializedVersion: 2
       m_Curve:
