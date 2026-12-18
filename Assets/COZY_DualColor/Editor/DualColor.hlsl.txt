@@ -1,0 +1,153 @@
+// GAFA_COZY_DUAL_V3. Direct and indirect light have independent chroma gains.
+// Keep the original guard name so all version-2 custom include guards remain valid.
+#ifndef GAFA_COZY_DUAL_V2
+#define GAFA_COZY_DUAL_V2 1
+#define GAFA_COZY_DUAL_V3 1
+#define GAFA_COZY_DUAL_V6 1
+float4 _GafaCzDuoV2;
+// The controller publishes the live weather ambient color per camera.
+// w=0 falls back to URP's own ambient settings.
+float4 _GafaCzDuoAmbientV3;
+
+float CzDuoY(float3 c)
+{
+    return dot(c, float3(0.2126, 0.7152, 0.0722));
+}
+
+float3 CzDuoChroma(float3 c)
+{
+    c = max(c, 0.0);
+    return (c - CzDuoY(c)) / max(max(c.r, max(c.g, c.b)), 0.0001);
+}
+
+// Color adjustment acts on incident light before BRDF/albedo.
+// Neither camera distance, N dot L, nor the shadow map chooses the slider.
+float3 CzDuoAdjust(float3 src, float delta, float3 guide, float guideWeight)
+{
+    if (delta == 0.0) return src;
+    float3 baseLight = max(0.0, src);
+    float y = CzDuoY(baseLight);
+    float3 chroma = baseLight - y;
+    float3 added = lerp(chroma, guide * y, guideWeight);
+    float3 adjusted = max(0.0, baseLight + min(delta, 0.0) * chroma + max(delta, 0.0) * added);
+    return adjusted * (y / max(CzDuoY(adjusted), 1e-10));
+}
+
+float3 CzDuoAmbientGuide()
+{
+    float3 live = unity_AmbientSky.rgb * 0.65 + unity_AmbientEquator.rgb * 0.35;
+    if (_GafaCzDuoAmbientV3.w > 0.5) live = _GafaCzDuoAmbientV3.rgb;
+    return CzDuoChroma(live);
+}
+
+// Keep the existing attenuation and BRDF; change only the light's spectrum.
+float3 CzDuoDirect(float3 incoming)
+{
+    if (_GafaCzDuoV2.x == 0.0) return incoming;
+    return CzDuoAdjust(incoming, _GafaCzDuoV2.x, CzDuoChroma(incoming), 0.25);
+}
+
+// The ambient slider adjusts indirect illumination in both sun and shade.
+// Its contribution is most visible where direct light is weak.
+float3 CzDuoAmbient(float3 incoming)
+{
+    if (_GafaCzDuoV2.y == 0.0) return incoming;
+    return CzDuoAdjust(incoming, _GafaCzDuoV2.y, CzDuoAmbientGuide(), 0.90);
+}
+
+float3 CzDuoReflect(float3 incoming)
+{
+    if (_GafaCzDuoV2.y == 0.0) return incoming;
+    return CzDuoAdjust(incoming, _GafaCzDuoV2.y * 0.45, CzDuoAmbientGuide(), 0.90);
+}
+
+float4 _CzShade5, _CzGlow5, _CzShape5;
+float3 CzShade6(float3 gi, Light sun, float facing)
+{
+    float3 a = CzDuoAmbient(gi);
+    float3 sky6 = a;
+    float mask = saturate(1.0 - sun.shadowAttenuation);
+    // Carry weather hue into occluded indirect light without restoring direct energy.
+    a = CzDuoAdjust(a, max(_GafaCzDuoV2.y,0.0)*mask*0.65, CzDuoChroma(sun.color), 1.0);
+    float3 tint = _CzShade5.rgb;
+    float3 shaded6 = lerp(a, tint * (max(0.0,CzDuoY(a))/max(0.08,CzDuoY(tint))), mask*_CzShade5.w);
+    float visibility6 = 1.0 - mask;
+    float blend6 = saturate(_CzShape5.z) * smoothstep(0.0,0.25,visibility6);
+    if (blend6 <= 0.0 || mask <= 0.0 || facing <= 0.0 || sun.distanceAttenuation <= 0.0)
+        return shaded6;
+    // Match incident diffuse chromaticity without altering URP shadow visibility.
+    float3 key6 = CzDuoDirect(sun.color) * (saturate(facing) * sun.distanceAttenuation);
+    float3 ref6 = max(sky6,0.0) + key6;
+    float3 direct6 = key6 * visibility6;
+    float energy6 = max(0.0,CzDuoY(shaded6));
+    float3 needed6 = max(0.0,ref6 * ((energy6+CzDuoY(direct6))/max(CzDuoY(ref6),1e-8)) - direct6);
+    float y6 = CzDuoY(needed6);
+    if (y6 <= 1e-8 || energy6 <= 1e-8 || CzDuoY(key6) <= 1e-8) return shaded6;
+    return lerp(shaded6, needed6 * (energy6/y6), blend6);
+}
+#if defined(SHADER_STAGE_FRAGMENT) && defined(MAIN_LIGHT_CALCULATE_SHADOWS)
+float CzTap5(float3 p)
+{
+    float4 sc=TransformWorldToShadowCoord(p);
+#if defined(_MAIN_LIGHT_SHADOWS_SCREEN) && !defined(_SURFACE_TYPE_TRANSPARENT)
+    return SampleScreenSpaceShadowmap(sc);
+#else
+    float v=SAMPLE_TEXTURE2D_SHADOW(_MainLightShadowmapTexture,sampler_LinearClampCompare,sc.xyz);
+    return BEYOND_SHADOW_FAR(sc) ? 1.0 : v;
+#endif
+}
+float CzBand5(float3 p,float3 x,float3 y)
+{
+    float4 v=float4(CzTap5(p+x),CzTap5(p-x),CzTap5(p+y),CzTap5(p-y));
+    return max(max(v.x,v.y),max(v.z,v.w))-min(min(v.x,v.y),min(v.z,v.w));
+}
+#endif
+float3 CzGlow5(float3 p,float3 n,Light sun)
+{
+#if defined(SHADER_STAGE_FRAGMENT) && defined(MAIN_LIGHT_CALCULATE_SHADOWS)
+    if (_CzGlow5.w>0.0)
+    {
+        float3 x=ddx(p)*_CzShape5.x, y=ddy(p)*_CzShape5.x;
+        float outer=CzBand5(p,x,y);
+        float inner=CzBand5(p,(x+y)*0.32,(x-y)*0.32);
+        float band=lerp(outer,0.22*outer+0.78*inner,_CzShape5.y);
+        float visibility=(1.0-GetMainLightShadowFade(p))*saturate(dot(n,sun.direction)*3.0);
+#if !defined(_MAIN_LIGHT_SHADOWS_SCREEN) || defined(_SURFACE_TYPE_TRANSPARENT)
+        visibility*=GetMainLightShadowParams().x;
+#endif
+        return _CzGlow5.rgb*(_CzGlow5.w*band*visibility*saturate(CzDuoY(sun.color))*sun.distanceAttenuation*0.45);
+    }
+#endif
+    return 0.0;
+}
+// Retain an ABI-compatible overload for V2 custom source files copied from
+// another project. Fresh installs use the explicit functions above.
+struct CzDuoMix
+{
+    float unused;
+};
+CzDuoMix CzDuoWeights(Light key, float visibility)
+{
+    CzDuoMix m;
+    m.unused = 0.0;
+    return m;
+}
+CzDuoMix CzDuoSurface(Light key, float3 normalWS)
+{
+    return CzDuoWeights(key, 0.0);
+}
+float3 CzDuoLight(float3 incoming, CzDuoMix unused, float guideWeight)
+{
+    // V2 used 0.25/0.30 for direct and 0.78/0.85 for indirect contributions.
+    return guideWeight < 0.5 ? CzDuoDirect(incoming) : CzDuoAmbient(incoming);
+}
+float3 CzDuoReflect(float3 incoming, CzDuoMix unused)
+{
+    return CzDuoReflect(incoming);
+}
+Light CzDuoTransmitted(Light key, float3 normalWS)
+{
+    key.color = CzDuoDirect(key.color);
+    return key;
+}
+#endif

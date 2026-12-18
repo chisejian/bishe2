@@ -16,6 +16,10 @@ void MainLightURP_half(float3 i_worldPos, out half3 i_lightDir, out half3 i_colo
 	#endif
 
 	Light mainLight = GetMainLight(shadowCoord);
+#if defined(GAFA_COZY_DUAL_V6)
+    mainLight.color = CzDuoDirect(mainLight.color);
+#endif
+
 	i_lightDir 		= mainLight.direction;
 	i_color 		= mainLight.color * mainLight.distanceAttenuation * mainLight.shadowAttenuation;
 #endif

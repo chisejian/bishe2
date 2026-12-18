@@ -39,7 +39,12 @@ half4 Frag(V i,FRONT_FACE_TYPE face:FRONT_FACE_SEMANTIC):SV_Target
  float4 shadowCoord=TransformWorldToShadowCoord(i.world);
  #endif
  Light light=GetMainLight(shadowCoord);float diffuse=saturate(dot(n,light.direction)*.5+.5);diffuse=floor(diffuse*3)/3;
- float3 ambient=max(SampleSH(n)*.5,float3(.22,.22,.22));return half4(MixFog(c.rgb*(ambient+light.color*(.35+.65*diffuse)*light.shadowAttenuation),i.fog),1);
+ float3 ambient=max(SampleSH(n)*.5,float3(.22,.22,.22));
+#if defined(GAFA_COZY_DUAL_V6)
+    ambient = CzShade6(ambient,light,dot(n,light.direction))+CzGlow5(i.world,n,light);
+    light.color = CzDuoDirect(light.color);
+#endif
+    return half4(MixFog(c.rgb*(ambient+light.color*(.35+.65*diffuse)*light.shadowAttenuation),i.fog),1);
 }
 half4 NormalsFrag(V i,FRONT_FACE_TYPE face:FRONT_FACE_SEMANTIC):SV_Target
 {

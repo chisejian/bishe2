@@ -1,0 +1,3 @@
+已修改未保存、只读或被锁定 Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/BK/Pure_Common/Shaders/BK_VegetationLeaves.shader
+已修改未保存、只读或被锁定 Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/BK/Pure_Common/Shaders/BK_Impostor.shader
+已修改未保存、只读或被锁定 Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/Polytope Studio/Lowpoly_Environments/Sources/Shaders/PT_Vegetation_Foliage_Shader.shader

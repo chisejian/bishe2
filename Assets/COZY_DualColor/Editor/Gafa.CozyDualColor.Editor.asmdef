@@ -1,0 +1,9 @@
+{
+    "name": "Gafa.CozyDualColor.Editor",
+    "references": [
+        "Gafa.CozyDualColor.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

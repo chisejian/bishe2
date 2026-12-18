@@ -38,6 +38,11 @@ float3 GafaToonLighting(float3 albedo, float3 N, float3 positionWS, float3 siteP
 
     float3 hemi = lerp(_GroundAmbient.rgb, _SkyAmbient.rgb, smoothstep(-0.6, 0.8, N.y));
     float3 amb = lerp(hemi, SampleSH(N), _AmbientFromScene);
+    
+#if defined(GAFA_COZY_DUAL_V6)
+    Lc = CzDuoDirect(Lc);
+    amb = CzShade6(amb,light,dot(N,light.direction))+CzGlow5(positionWS,N,light);
+#endif
     float fres = pow(1.0 - saturate(dot(N, V)), 4.0);
 
 #ifdef GAFA_TOON_FOLIAGE
