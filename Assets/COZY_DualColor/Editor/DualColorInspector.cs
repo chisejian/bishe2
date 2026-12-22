@@ -15,6 +15,11 @@ namespace Gafa.CozyDualColor.Editor
         public override bool RequiresConstantRepaint()=>true;
         public override void OnInspectorGUI()
         {
+            DualColorWindow.DrawEntry(null);
+            DrawSettings();
+        }
+        internal void DrawSettings()
+        {
             var c=(Controller)target;
             if(!c) return;
             bool active=EditorGUILayout.ToggleLeft("启用色彩增强",c.enabled);
@@ -40,6 +45,7 @@ namespace Gafa.CozyDualColor.Editor
                 EditorGUILayout.LabelField("编辑参数组（不改变 COZY 时间）",EditorStyles.miniLabel);
                 tab=GUILayout.Toolbar(tab,Names);
                 string prefix=Prefix[tab];
+                EditorGUILayout.PropertyField(serializedObject.FindProperty("syncFlatKit"),new GUIContent("FlatKit 统一受光（全时段）","需在 COZY 工具窗口安装 FlatKit 适配。关闭恢复原版受光。"));
                 var grass=serializedObject.FindProperty("lightGrass");
                 var lit=serializedObject.FindProperty(prefix+"lit");
                 var shade=serializedObject.FindProperty(prefix+"shade");
@@ -55,7 +61,6 @@ namespace Gafa.CozyDualColor.Editor
                 EditorGUILayout.LabelField("受光与阴影色彩强度为 1 时不增强。保色可单独关闭。受光调直射光，阴影调环境光与反射，投影染色和光晕需要真实阴影。",EditorStyles.wordWrappedMiniLabel);
                 if(File.Exists("Packages/"+DualPatch.Package+"/"+DualPatch.GrassShader))
                     EditorGUILayout.PropertyField(grass,new GUIContent("Grass01 接收光照（全时段）"));
-                if(GUILayout.Button("本组受光、阴影强度恢复到 1")) {lit.floatValue=1;shade.floatValue=1;}
             }
             if(serializedObject.ApplyModifiedProperties())
             {

@@ -892,7 +892,30 @@ Shader "BK/VegetationLeaves"
 						half3 translucency = atten * ( VdotL * direct + inputData.bakedGI * ambient ) * Translucency;\
 						color.rgb += BaseColor * translucency * strength;
 
-					SUM_LIGHT_TRANSLUCENCY( GetMainLight( inputData.shadowCoord ) );
+					
+#if defined(GAFA_COZY_DUAL_V7)
+                    {
+                        Light czKey = GetMainLight(inputData.shadowCoord); // BK_COZY_V11
+                        if (_GafaCzDuoV2.x == 0.0 && _GafaCzDuoV2.y == 0.0 && _CzShade5.w == 0.0 && _CzShape5.z == 0.0)
+                        {
+                            SUM_LIGHT_TRANSLUCENCY( czKey );
+                        }
+                        else
+                        {
+                            czKey = GetMainLight(inputData.shadowCoord, inputData.positionWS, CalculateShadowMask(inputData));
+                            float3 czDir = CzDuoDirect(czKey.color);
+                            float3 czAmbient = CzShade7(inputData.bakedGI,czKey,abs(dot(inputData.normalWS,czKey.direction)));
+                            float czAtt = czKey.distanceAttenuation * lerp(1.0, czKey.shadowAttenuation, shadow);
+                            half3 czLightDir = czKey.direction + inputData.normalWS * normal;
+                            half czVDotL = pow(saturate(dot(inputData.viewDirectionWS, -czLightDir)), scattering);
+                            half3 czTrans = czAtt * (czDir * (czVDotL * direct) +
+                                czKey.color * czAmbient * ambient) * Translucency;
+                            color.rgb += BaseColor * czTrans * strength;
+                        }
+                    }
+#else
+                    SUM_LIGHT_TRANSLUCENCY( GetMainLight( inputData.shadowCoord ) );
+#endif
 
 					#if defined(_ADDITIONAL_LIGHTS)
 						uint meshRenderingLayers = GetMeshRenderingLayer();

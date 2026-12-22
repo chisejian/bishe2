@@ -163,7 +163,17 @@ half4 UniversalFragment_DSTRM(InputData inputData, SurfaceData surfaceData, floa
     mainLight.distanceAttenuation = 1.0;
 #endif
 
+#if defined(GAFA_COZY_DUAL_V7) && defined(FLATKIT_LIGHT_PASS_DR_INCLUDED) && defined(SHADER_STAGE_FRAGMENT)
+    Light czOriginal10 = mainLight;
+    bool czSync10 = _GafaCzDuoV2.w > 0.5;
+    #if defined(_LIGHT_LAYERS) && VERSION_GREATER_EQUAL(12, 0)
+    czSync10 = czSync10 && IsMatchingLightLayer(mainLight.layerMask, meshRenderingLayers);
+    #endif
+#endif
     StylizeLight(mainLight);
+#if defined(GAFA_COZY_DUAL_V7) && defined(FLATKIT_LIGHT_PASS_DR_INCLUDED) && defined(SHADER_STAGE_FRAGMENT)
+    if (czSync10) mainLight = czOriginal10;
+#endif
 
     #if defined(_SCREEN_SPACE_OCCLUSION)
         AmbientOcclusionFactor aoFactor = GetScreenSpaceAmbientOcclusion(inputData.normalizedScreenSpaceUV);
@@ -203,6 +213,13 @@ half4 UniversalFragment_DSTRM(InputData inputData, SurfaceData surfaceData, floa
         const half3 brdf = _BaseColor.rgb;
     #endif
     
+#if defined(GAFA_COZY_DUAL_V7) && defined(FLATKIT_LIGHT_PASS_DR_INCLUDED) && defined(SHADER_STAGE_FRAGMENT)
+    if (czSync10)
+    {
+        inputData.bakedGI = CzShade7(inputData.bakedGI,mainLight,dot(inputData.normalWS,mainLight.direction));
+        mainLight.color = CzDuoDirect(mainLight.color);
+    }
+#endif
     BRDFData brdfData;
     InitializeBRDFData(brdf, 1.0 - 1.0 / kDielectricSpec.a, 0, 0, surfaceData.alpha, brdfData);
     half3 color = GlobalIllumination(brdfData, inputData.bakedGI, 1.0, inputData.normalWS, inputData.viewDirectionWS);
@@ -211,7 +228,20 @@ half4 UniversalFragment_DSTRM(InputData inputData, SurfaceData surfaceData, floa
     if (IsMatchingLightLayer(mainLight.layerMask, meshRenderingLayers))
     #endif
     #endif
+#if defined(GAFA_COZY_DUAL_V7) && defined(FLATKIT_LIGHT_PASS_DR_INCLUDED) && defined(SHADER_STAGE_FRAGMENT)
+    {
+        if (czSync10)
+        {
+            color += CzGlow5(inputData.positionWS,inputData.normalWS,mainLight);
+            // Apply URP visibility once, bypassing only the main-light custom shadow multiplier.
+            mainLight.distanceAttenuation *= mainLight.shadowAttenuation;
+            mainLight.shadowAttenuation = 1.0;
+        }
+        color += LightingPhysicallyBased_DSTRM(mainLight, inputData);
+    }
+#else
     color += LightingPhysicallyBased_DSTRM(mainLight, inputData);
+#endif
 
     #if defined(_ADDITIONAL_LIGHTS)
     uint pixelLightCount = GetAdditionalLightsCount();

@@ -137,7 +137,7 @@ Material:
     - __dirty: 1
     m_Colors:
     - _2ndColor: {r: 0.71156317, g: 0.735849, b: 0.3436276, a: 1}
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.604545, g: 0.6603774, b: 0.5825027, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
