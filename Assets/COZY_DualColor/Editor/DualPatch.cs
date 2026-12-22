@@ -12,7 +12,7 @@ namespace Gafa.CozyDualColor.Editor
         internal const string GrassId = "bce3e723df534916bb49a52717a4cabe";
         internal const string GrassShader = "Shaders/GafaCzDuoGrass.shader";
         internal const string Marker = "GAFA_COZY_DUAL_V2";
-        internal const string CurrentMarker = "GAFA_COZY_DUAL_V6";
+        internal const string CurrentMarker = "GAFA_COZY_DUAL_V7";
         internal sealed class Target
         {
             internal readonly string role, name, id, sha;
@@ -112,7 +112,7 @@ namespace Gafa.CozyDualColor.Editor
         }
         internal static string Lighting(string src, string gi, string header)
         {
-            if (Digest(Utf8.GetBytes(header)) != "7b660ea7b835b0c3abbe5cb16011b03f9ed02ad2a7914a912350138dd6ef47d3")
+            if (Digest(Utf8.GetBytes(header)) != "25d75ffffc2fe951b6c7f8ddf953bcca29bf0ea2d4fe06b21bc638f6384f902c")
                 throw new InvalidDataException("配套光照代码与此版本不符，请重新解压完整工具。");
             const string start = "half4 UniversalFragmentPBR(InputData inputData, SurfaceData surfaceData)";
             src = Sub(src, start, header + "\n" + LocalGI(gi) + "\n\n" + start);
@@ -121,21 +121,21 @@ namespace Gafa.CozyDualColor.Editor
             const string simple = "MixRealtimeAndBakedGI(mainLight, inputData.normalWS, inputData.bakedGI, aoFactor);";
             foreach(var hook in new[]{"lightingData.mainLightColor = LightingPhysicallyBased(", "lightingData.mainLightColor += CalculateBlinnPhong("})
                 src=Sub(src,hook,"lightingData.giColor += CzGlow5(inputData.positionWS,inputData.normalWS,mainLight);\n        "+hook);
-            const string adjust = "\n    inputData.bakedGI = CzShade6(inputData.bakedGI,mainLight,dot(inputData.normalWS,mainLight.direction));\n    mainLight.color = CzDuoDirect(mainLight.color);";
+            const string adjust = "\n    inputData.bakedGI = CzShade7(inputData.bakedGI,mainLight,dot(inputData.normalWS,mainLight.direction));\n    mainLight.color = CzDuoDirect(mainLight.color);";
             src = Sub(src, pbr, pbr + adjust);
             src = Sub(src, "lightingData.giColor = GlobalIllumination(", "lightingData.giColor = CzDuoGI(");
             return Sub(src, simple, simple + adjust);
         }
         internal static string Asset(string role, string src)
         {
-            const string foliage = "    ambient = CzShade6(ambient,light,dot(n,light.direction))+CzGlow5(i.world,n,light);\n    light.color = CzDuoDirect(light.color);";
+            const string foliage = "    ambient = CzShade7(ambient,light,dot(n,light.direction))+CzGlow5(i.world,n,light);\n    light.color = CzDuoDirect(light.color);";
             switch (role)
             {
                 case "gafa":
                     const string fres = "float fres = pow(";
                     return Sub(src, fres, Guard(
                         "    Lc = CzDuoDirect(Lc);\n" +
-                        "    amb = CzShade6(amb,light,dot(N,light.direction))+CzGlow5(positionWS,N,light);") + "    " + fres);
+                        "    amb = CzShade7(amb,light,dot(N,light.direction))+CzGlow5(positionWS,N,light);") + "    " + fres);
                 case "card": case "bgs":
                     const string formula = "return half4(MixFog(c.rgb*(ambient+light.color*";
                     return Sub(src, formula, Guard(foliage) + "    " + formula);
@@ -194,7 +194,7 @@ namespace Gafa.CozyDualColor.Editor
         Light czSun = GetMainLight(czSc, input.positionWS, half4(1,1,1,1));
         // The source card uses Cull Off. Keep the two sides of each blade readable.
         float czFacing = abs(dot(czN, czSun.direction));
-        float3 czSky = CzShade6(SampleSH(czN),czSun,czFacing)+CzGlow5(input.positionWS,czN,czSun);
+        float3 czSky = CzShade7(SampleSH(czN),czSun,czFacing)+CzGlow5(input.positionWS,czN,czSun);
         float3 czDir = CzDuoDirect(czSun.color);
         finalColor.rgb *= (czSky + czDir * (czFacing * czSun.distanceAttenuation * czSun.shadowAttenuation));
     }

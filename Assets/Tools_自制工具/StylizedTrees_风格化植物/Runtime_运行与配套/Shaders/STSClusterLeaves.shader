@@ -109,7 +109,7 @@ Shader "StylizedTreeStudio/URP Cluster Leaves"
     Light mainLight=GetMainLight(inputData.shadowCoord);
     half through=pow(saturate(dot(-inputData.viewDirectionWS,mainLight.direction+n*.25)),2);
     
-#if defined(GAFA_COZY_DUAL_V6)
+#if defined(GAFA_COZY_DUAL_V7)
     mainLight = CzDuoTransmitted(mainLight, n);
 #endif
     surface.emission=c.rgb*mainLight.color*through*_Translucency*lerp(.35,1,mainLight.shadowAttenuation);

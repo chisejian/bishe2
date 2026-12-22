@@ -3,7 +3,7 @@
 #ifndef GAFA_COZY_DUAL_V2
 #define GAFA_COZY_DUAL_V2 1
 #define GAFA_COZY_DUAL_V3 1
-#define GAFA_COZY_DUAL_V6 1
+#define GAFA_COZY_DUAL_V7 1
 float4 _GafaCzDuoV2;
 // The controller publishes the live weather ambient color per camera.
 // w=0 falls back to URP's own ambient settings.
@@ -62,28 +62,29 @@ float3 CzDuoReflect(float3 incoming)
 }
 
 float4 _CzShade5, _CzGlow5, _CzShape5;
-float3 CzShade6(float3 gi, Light sun, float facing)
+// Keep the real direct term. Replace only the missing fraction of
+// diffuse chromaticity using the available indirect luminance.
+// For sky A, key D, visibility v and retention 1, before tint:
+// v*D + v*A + (1-v)*Y(A)*(A+D)/Y(A+D) has the hue of A+D.
+float3 CzShade7(float3 gi, Light sun, float facing)
 {
-    float3 a = CzDuoAmbient(gi);
-    float3 sky6 = a;
+    float3 sky = CzDuoAmbient(gi);
     float mask = saturate(1.0 - sun.shadowAttenuation);
-    // Carry weather hue into occluded indirect light without restoring direct energy.
-    a = CzDuoAdjust(a, max(_GafaCzDuoV2.y,0.0)*mask*0.65, CzDuoChroma(sun.color), 1.0);
-    float3 tint = _CzShade5.rgb;
-    float3 shaded6 = lerp(a, tint * (max(0.0,CzDuoY(a))/max(0.08,CzDuoY(tint))), mask*_CzShade5.w);
-    float visibility6 = 1.0 - mask;
-    float blend6 = saturate(_CzShape5.z) * smoothstep(0.0,0.25,visibility6);
-    if (blend6 <= 0.0 || mask <= 0.0 || facing <= 0.0 || sun.distanceAttenuation <= 0.0)
-        return shaded6;
-    // Match incident diffuse chromaticity without altering URP shadow visibility.
-    float3 key6 = CzDuoDirect(sun.color) * (saturate(facing) * sun.distanceAttenuation);
-    float3 ref6 = max(sky6,0.0) + key6;
-    float3 direct6 = key6 * visibility6;
-    float energy6 = max(0.0,CzDuoY(shaded6));
-    float3 needed6 = max(0.0,ref6 * ((energy6+CzDuoY(direct6))/max(CzDuoY(ref6),1e-8)) - direct6);
-    float y6 = CzDuoY(needed6);
-    if (y6 <= 1e-8 || energy6 <= 1e-8 || CzDuoY(key6) <= 1e-8) return shaded6;
-    return lerp(shaded6, needed6 * (energy6/y6), blend6);
+    if (mask <= 0.0) return sky;
+    float3 ambient7 = CzDuoAdjust(sky, max(_GafaCzDuoV2.y,0.0)*mask*0.65,
+                                 CzDuoChroma(sun.color), 1.0);
+    float keep7 = saturate(_CzShape5.z);
+    float energy7 = CzDuoY(sky);
+    if (keep7 > 0.0 && energy7 > 1e-7 && facing > 0.0 && sun.distanceAttenuation > 0.0)
+    {
+        float3 key7 = CzDuoDirect(sun.color) * (saturate(facing)*sun.distanceAttenuation);
+        float3 reference7 = max(sky,0.0) + max(key7,0.0);
+        float3 colored7 = reference7 * (energy7/max(CzDuoY(reference7),1e-7));
+        ambient7 = lerp(ambient7,lerp(sky,colored7,mask),keep7);
+    }
+    // User shadow tint remains effective even at maximum retention.
+    float3 tint7 = _CzShade5.rgb;
+    return lerp(ambient7,tint7*(max(0.0,CzDuoY(ambient7))/max(0.08,CzDuoY(tint7))),mask*_CzShade5.w);
 }
 #if defined(SHADER_STAGE_FRAGMENT) && defined(MAIN_LIGHT_CALCULATE_SHADOWS)
 float CzTap5(float3 p)

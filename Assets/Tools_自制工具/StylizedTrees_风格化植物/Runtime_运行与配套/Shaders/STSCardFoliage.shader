@@ -59,8 +59,8 @@ Shader "StylizedTreeStudio/URP Cards"
     Light light=GetMainLight(TransformWorldToShadowCoord(i.world));float diffuse=floor(saturate(dot(n,light.direction)*.5+.5)*3)/3;
     float3 ambient=max(SampleSH(n)*.45,float3(.18,.18,.18));
     
-#if defined(GAFA_COZY_DUAL_V6)
-    ambient = CzShade6(ambient,light,dot(n,light.direction))+CzGlow5(i.world,n,light);
+#if defined(GAFA_COZY_DUAL_V7)
+    ambient = CzShade7(ambient,light,dot(n,light.direction))+CzGlow5(i.world,n,light);
     light.color = CzDuoDirect(light.color);
 #endif
     return half4(MixFog(c.rgb*(ambient+light.color*(.3+.7*diffuse)*light.shadowAttenuation),i.fog),1);

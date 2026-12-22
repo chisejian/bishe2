@@ -9,6 +9,10 @@ namespace Gafa.CozyDualColor.Editor
     [CustomEditor(typeof(Controller))]
     public sealed class DualColorInspector : UnityEditor.Editor
     {
+        int tab=2;
+        static readonly string[] Names={"深夜","清晨","白天","傍晚"};
+        static readonly string[] Prefix={"night.","dawn.","","dusk."};
+        public override bool RequiresConstantRepaint()=>true;
         public override void OnInspectorGUI()
         {
             var c=(Controller)target;
@@ -24,22 +28,34 @@ namespace Gafa.CozyDualColor.Editor
             serializedObject.Update();
             using(new EditorGUI.DisabledScope(!c.enabled))
             {
-                var lit=serializedObject.FindProperty("lit");
-                var shade=serializedObject.FindProperty("shade");
+                if(c.SkySync) EditorGUILayout.LabelField("已同步 COZY 天空渐变条",EditorStyles.boldLabel);
+                else
+                {
+                    EditorGUILayout.PropertyField(serializedObject.FindProperty("weatherSphere"),new GUIContent("备用天气球（自动）"));
+                    EditorGUILayout.HelpBox(c.Minute>=0?"未检测到多色天空，使用 COZY 时钟。":c.ClockIssue+" 暂用白天参数。",MessageType.Warning);
+                }
+                int pct=Mathf.RoundToInt(c.Blend*100f);
+                EditorGUILayout.LabelField($"当前  {Names[c.From]} {100-pct}%   /   {Names[(c.From+1)%4]} {pct}%",EditorStyles.wordWrappedLabel);
+                EditorGUILayout.Space();
+                EditorGUILayout.LabelField("编辑参数组（不改变 COZY 时间）",EditorStyles.miniLabel);
+                tab=GUILayout.Toolbar(tab,Names);
+                string prefix=Prefix[tab];
                 var grass=serializedObject.FindProperty("lightGrass");
+                var lit=serializedObject.FindProperty(prefix+"lit");
+                var shade=serializedObject.FindProperty(prefix+"shade");
                 EditorGUILayout.Slider(lit,0,3,new GUIContent("受光色彩强度"));
-                EditorGUILayout.Slider(serializedObject.FindProperty("sunRetention"),0f,1f,new GUIContent("半影阳光保色","0 为旧版，1 最大保色。完全遮挡处保留阴影色。"));
+                EditorGUILayout.Slider(serializedObject.FindProperty(prefix+"sunRetention"),0f,1f,new GUIContent("阴影中保留阳光色","0 关闭保色，1 最大保色。投影染色会在保色后叠加。"));
                 EditorGUILayout.Slider(shade,0,3,new GUIContent("阴影色彩强度"));
-                EditorGUILayout.PropertyField(serializedObject.FindProperty("shadowColor"),new GUIContent("投影颜色"));
-                EditorGUILayout.Slider(serializedObject.FindProperty("shadowTintStrength"),0f,1f,new GUIContent("投影染色强度"));
-                EditorGUILayout.PropertyField(serializedObject.FindProperty("haloColor"),new GUIContent("边缘光晕颜色"));
-                EditorGUILayout.Slider(serializedObject.FindProperty("shadowHaloStrength"),0f,3f,new GUIContent("光晕强度"));
-                EditorGUILayout.Slider(serializedObject.FindProperty("haloWidth"),0.5f,12f,new GUIContent("光晕半径（像素）"));
-                EditorGUILayout.Slider(serializedObject.FindProperty("haloSoftness"),0f,1f,new GUIContent("光晕柔和度"));
-                EditorGUILayout.LabelField("1 为原始光色。受光调直射光，阴影调环境光与反射，投影染色和光晕需要真实阴影。",EditorStyles.wordWrappedMiniLabel);
+                EditorGUILayout.PropertyField(serializedObject.FindProperty(prefix+"shadowColor"),new GUIContent("投影颜色"));
+                EditorGUILayout.Slider(serializedObject.FindProperty(prefix+"shadowTintStrength"),0f,1f,new GUIContent("投影染色强度"));
+                EditorGUILayout.PropertyField(serializedObject.FindProperty(prefix+"haloColor"),new GUIContent("边缘光晕颜色"));
+                EditorGUILayout.Slider(serializedObject.FindProperty(prefix+"shadowHaloStrength"),0f,3f,new GUIContent("光晕强度"));
+                EditorGUILayout.Slider(serializedObject.FindProperty(prefix+"haloWidth"),0.5f,12f,new GUIContent("光晕半径（像素）"));
+                EditorGUILayout.Slider(serializedObject.FindProperty(prefix+"haloSoftness"),0f,1f,new GUIContent("光晕柔和度"));
+                EditorGUILayout.LabelField("受光与阴影色彩强度为 1 时不增强。保色可单独关闭。受光调直射光，阴影调环境光与反射，投影染色和光晕需要真实阴影。",EditorStyles.wordWrappedMiniLabel);
                 if(File.Exists("Packages/"+DualPatch.Package+"/"+DualPatch.GrassShader))
-                    EditorGUILayout.PropertyField(grass,new GUIContent("Grass01 接收光照"));
-                if(GUILayout.Button("两个滑杆恢复到 1")) {lit.floatValue=1;shade.floatValue=1;}
+                    EditorGUILayout.PropertyField(grass,new GUIContent("Grass01 接收光照（全时段）"));
+                if(GUILayout.Button("本组受光、阴影强度恢复到 1")) {lit.floatValue=1;shade.floatValue=1;}
             }
             if(serializedObject.ApplyModifiedProperties())
             {

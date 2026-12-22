@@ -13,7 +13,7 @@ namespace Gafa.CozyDualColor.Editor
 {
     internal sealed class DualColorWindow : EditorWindow
     {
-        const string Title = "受光与阴影色彩 V6";
+        const string Title = "受光与阴影色彩 V9";
         const string ControlName = "COZY · 受光与阴影色彩";
         const string PackageRoot = "Packages/" + DualPatch.Package + "/";
         const string HeaderId = "569c76ce91fd42ea97a44ecbd613df79";
@@ -60,6 +60,7 @@ namespace Gafa.CozyDualColor.Editor
             if(controls) DestroyImmediate(controls);
         }
         void OnFocus() => ReadState();
+        void OnInspectorUpdate() { if(current) Repaint(); }
         void OnHierarchyChange() { if(!current || observedScene!=SceneManager.GetActiveScene()) Locate(); Repaint(); }
         void OnProjectChange() => ReadState();
 
@@ -184,7 +185,7 @@ namespace Gafa.CozyDualColor.Editor
             if(PrefabStageUtility.GetCurrentPrefabStage()!=null)
                 throw new InvalidOperationException("请退出预制体模式，再还原工程。");
             if(!EditorUtility.DisplayDialog("还原适配",
-                (upgrading ? "先还原旧版光照代码。Grass01 只还原 Shader 引用，保留现有材质参数，并保留场景控制器及滑杆数值。还原后请一键安装 V6。" : "校验原始备份并还原整个工程的光照代码。Grass01 只还原 Shader 引用，保留现有材质参数。工具创建的独立控制器会从当前场景移除，其他场景的控制器需单独移除。") + "\n\n检测到其他源文件后续编辑时将停止还原。",
+                (upgrading ? "先还原旧版光照代码。Grass01 只还原 Shader 引用，保留现有材质参数，并保留场景控制器及滑杆数值。还原后请一键安装 V9。" : "校验原始备份并还原整个工程的光照代码。Grass01 只还原 Shader 引用，保留现有材质参数。工具创建的独立控制器会从当前场景移除，其他场景的控制器需单独移除。") + "\n\n检测到其他源文件后续编辑时将停止还原。",
                 "还原","取消")) return;
             bool changed=false;
             bool wasCopy=files.CopiedPackage;
@@ -209,7 +210,7 @@ namespace Gafa.CozyDualColor.Editor
                     }
                 }
                 report="";
-                status=upgrading ? "已还原旧版。等待 Unity 导入完成后，请一键安装 V6。" : "已还原。请保存场景，等 Unity 重新导入完成。";
+                status=upgrading ? "已还原旧版。等待 Unity 导入完成后，请一键安装 V9。" : "已还原。请保存场景，等 Unity 重新导入完成。";
             }
             finally
             {
@@ -269,7 +270,7 @@ namespace Gafa.CozyDualColor.Editor
             bool busy=EditorApplication.isPlayingOrWillChangePlaymode || EditorApplication.isCompiling || EditorApplication.isUpdating;
             scroll=EditorGUILayout.BeginScrollView(scroll);
             EditorGUILayout.Space(9);
-            EditorGUILayout.LabelField("COZY    /    受光与阴影色彩 V6",EditorStyles.boldLabel);
+            EditorGUILayout.LabelField("COZY    /    受光与阴影色彩 V9",EditorStyles.boldLabel);
             EditorGUILayout.LabelField("当前场景   "+SceneManager.GetActiveScene().name,EditorStyles.miniLabel);
             EditorGUILayout.Space(6);
             if(!installed && !files.HasState)
@@ -281,9 +282,9 @@ namespace Gafa.CozyDualColor.Editor
             }
             else if(installed && !files.IsCurrent)
             {
-                EditorGUILayout.HelpBox("检测到旧版光照代码。请先还原旧版，再一键安装 V6。你的场景材质无需重新替换。",MessageType.Warning);
+                EditorGUILayout.HelpBox("检测到旧版光照代码。请先还原旧版，再一键安装 V9。你的场景材质无需重新替换。",MessageType.Warning);
                 using(new EditorGUI.DisabledScope(busy || !files.HasState))
-                    if(GUILayout.Button("还原旧版以便安装 V6",GUILayout.Height(33))) Execute(()=>Restore(true));
+                    if(GUILayout.Button("还原旧版以便安装 V9",GUILayout.Height(33))) Execute(()=>Restore(true));
             }
             else if(!installed || !resolved)
             {
