@@ -203,7 +203,7 @@ Material:
     - _ZWrite: 1
     m_Colors:
     - DiffusionProfile_093864fd5b504f02934c761b9e60daac_Asset: {r: 0, g: 0, b: 0, a: 0}
-    - _Color: {r: 0.7509908, g: 1, b: 0.4009434, a: 1}
+    - _Color: {r: 0.21363053, g: 0.33962262, b: 0.033641864, a: 1}
     - _DiffusionProfileAsset: {r: 0, g: 0, b: 0, a: 0}
     - _DiffusionProfile_Asset: {r: -9.2396434e+33, g: 2.6337685e-36, b: 2.14897e-38, a: 6.8169325e-31}
     - _DoubleSidedConstants: {r: 1, g: 1, b: -1, a: 1}

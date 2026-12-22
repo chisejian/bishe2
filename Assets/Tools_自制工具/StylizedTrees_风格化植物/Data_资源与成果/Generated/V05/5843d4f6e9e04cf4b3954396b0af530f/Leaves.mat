@@ -46,7 +46,7 @@ Material:
     - _WindSpeed: 1
     - _WindStrength: 0.12
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.35105023, g: 0.5849056, b: 0.30624774, a: 1}
     - _LeafAverage: {r: 0.33565032, g: 0.4964282, b: 0.17693876, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
