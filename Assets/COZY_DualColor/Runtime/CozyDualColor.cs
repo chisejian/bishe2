@@ -4,7 +4,7 @@ using UnityEngine.Rendering;
 
 namespace Gafa.CozyDualColor
 {
-    // No material instances, renderer traversal or writes to COZY lights.
+    // No material assets or COZY lights are edited.
     [ExecuteAlways, DisallowMultipleComponent]
     [AddComponentMenu("COZY/受光与阴影色彩")]
     public sealed class CozyDualColor : MonoBehaviour
@@ -178,13 +178,87 @@ namespace Gafa.CozyDualColor
         }
         [Tooltip("仅对安装时选择适配的 Grass01 生效。关闭后按原来的 Unlit 绘制。")]
         public bool lightGrass = true;
+        public bool syncFlatKit = true;
         [HideInInspector] public bool createdByInstaller;
 
         static readonly int Property = Shader.PropertyToID("_GafaCzDuoV2");
         static readonly int AmbientProperty = Shader.PropertyToID("_GafaCzDuoAmbientV3");
         static CozyDualColor owner;
+        // The two water materials share URP/Lit. Override only the plugin values during rendering.
+        sealed class WaterSlot
+        {
+            public Renderer renderer;
+            public Material water;
+            public int slot;
+            public MaterialPropertyBlock prior=new MaterialPropertyBlock(),block=new MaterialPropertyBlock();
+            public bool applied;
+        }
+        readonly System.Collections.Generic.List<WaterSlot> waterSlots=new System.Collections.Generic.List<WaterSlot>();
+        readonly System.Collections.Generic.List<Material> shared=new System.Collections.Generic.List<Material>();
+        public int WaterCount=>waterSlots.Count;
+        static bool Water(Material m)
+        {
+            if(!m)return false;
+            string n=m.name;
+            return n=="Water01" || n=="Water02" || n=="Water01 (Instance)" || n=="Water02 (Instance)";
+        }
+        public void FindWater()
+        {
+            ReleaseWater();
+            waterSlots.Clear();
+            if(!isActiveAndEnabled || gameObject.scene!=SceneManager.GetActiveScene())return;
+            foreach(var r in UnityEngine.Object.FindObjectsByType<MeshRenderer>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+            {
+                if(!r || !r.gameObject.scene.isLoaded)continue;
+                r.GetSharedMaterials(shared);
+                for(int i=0;i<shared.Count;i++)
+                    if(Water(shared[i])) waterSlots.Add(new WaterSlot{renderer=r,water=shared[i],slot=i});
+            }
+            shared.Clear();
+        }
+        void ProtectWater(ScriptableRenderContext context,System.Collections.Generic.List<Camera> cameras)
+        {
+            if(gameObject.scene!=SceneManager.GetActiveScene())return;
+            foreach(var item in waterSlots)
+            {
+                var r=item.renderer;
+                if(!r || item.applied)continue;
+                r.GetSharedMaterials(shared);
+                if(item.slot>=shared.Count || shared[item.slot]!=item.water)continue;
+                r.GetPropertyBlock(item.prior,item.slot);
+                if(item.prior.isEmpty)r.GetPropertyBlock(item.block);
+                else r.GetPropertyBlock(item.block,item.slot);
+                item.block.SetVector(Property,Vector4.zero);
+                item.block.SetVector(Tint,Vector4.zero);
+                item.block.SetVector(Glow,Vector4.zero);
+                item.block.SetVector(Shape,Vector4.zero);
+                item.block.SetVector(AmbientProperty,Vector4.zero);
+                r.SetPropertyBlock(item.block,item.slot);
+                item.applied=true;
+            }
+            shared.Clear();
+        }
+        void EndWater(ScriptableRenderContext context,System.Collections.Generic.List<Camera> cameras)=>ReleaseWater();
+        void ReleaseWater()
+        {
+            foreach(var item in waterSlots)
+            {
+                if(!item.applied)continue;
+                item.applied=false;
+                if(!item.renderer)continue;
+                item.renderer.GetSharedMaterials(shared);
+                if(item.slot<shared.Count)
+                    item.renderer.SetPropertyBlock(item.prior.isEmpty?null:item.prior,item.slot);
+            }
+            shared.Clear();
+        }
+        void WaterScene(Scene scene,LoadSceneMode mode)=>FindWater();
         void OnEnable()
         {
+            FindWater();
+            RenderPipelineManager.beginContextRendering+=ProtectWater;
+            RenderPipelineManager.endContextRendering+=EndWater;
+            SceneManager.sceneLoaded+=WaterScene;
             RenderPipelineManager.beginCameraRendering -= BeforeCamera;
             RenderPipelineManager.beginCameraRendering += BeforeCamera;
             SceneManager.activeSceneChanged -= SceneChanged;
@@ -195,9 +269,13 @@ namespace Gafa.CozyDualColor
         {
             RenderPipelineManager.beginCameraRendering -= BeforeCamera;
             SceneManager.activeSceneChanged -= SceneChanged;
+            RenderPipelineManager.beginContextRendering-=ProtectWater;
+            RenderPipelineManager.endContextRendering-=EndWater;
+            SceneManager.sceneLoaded-=WaterScene;
+            ReleaseWater();
             if (owner == this) Clear();
         }
-        void SceneChanged(Scene before, Scene after) => Apply();
+        void SceneChanged(Scene before, Scene after) {FindWater();Apply();}
         void BeforeCamera(ScriptableRenderContext context, Camera camera)
         {
             if (gameObject.scene != SceneManager.GetActiveScene())
@@ -227,7 +305,7 @@ namespace Gafa.CozyDualColor
             Shader.SetGlobalVector(Glow,Pack(palette.haloColor,Mathf.Clamp(palette.shadowHaloStrength,0f,3f)));
             Shader.SetGlobalVector(Shape,new Vector4(Mathf.Clamp(palette.haloWidth,0.5f,12f),Mathf.Clamp(palette.haloSoftness,0f,1f),Mathf.Clamp01(palette.sunRetention),0));
             Shader.SetGlobalVector(Property, new Vector4(Mathf.Clamp(palette.lit, 0f, 3f)-1f,
-                Mathf.Clamp(palette.shade, 0f, 3f)-1f, lightGrass ? 1f : 0f, 0f));
+                Mathf.Clamp(palette.shade, 0f, 3f)-1f, lightGrass ? 1f : 0f, syncFlatKit ? 1f : 0f));
             // COZY writes these scene ambient settings as it updates its weather.
             // Standard shader ambient globals are also available as a fallback.
             if (RenderSettings.ambientMode == AmbientMode.Trilight || RenderSettings.ambientMode == AmbientMode.Flat)

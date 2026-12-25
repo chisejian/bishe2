@@ -66,7 +66,7 @@ namespace Gafa.CozyDualColor.Editor
             writable=canWrite;
         }
 
-        string AssetPath(string role)
+        string AssetPath(string role,bool forWrite=true)
         {
             var spec=Spec(role);
             string path=lookup(spec.id);
@@ -79,7 +79,7 @@ namespace Gafa.CozyDualColor.Editor
             CheckTree(full);
             Check(File.Exists(full+".meta") && File.ReadLines(full+".meta").Any(x=>x.Trim()=="guid: "+spec.id),
                 "资源标识不一致 " + path);
-            Check(writable(path) && (File.GetAttributes(full)&FileAttributes.ReadOnly)==0, "已修改未保存、只读或被锁定 " + path);
+            if(forWrite)Check(writable(path),"不可编辑 "+spec.name);
             return full;
         }
 
@@ -123,6 +123,41 @@ namespace Gafa.CozyDualColor.Editor
             return true;
         }
 
+        internal bool OriginalUrp => IsCompleteEmbeddedUrp(embedded,"17.3.0");
+        internal bool ExistsLighting => File.Exists(InPackage("lighting"));
+        internal string RestoreLightingOnly(string header,bool write)
+        {
+            CheckTree(active);
+            CheckTree(embedded);
+            string ticket=Path.Combine(active,Ticket);
+            string backup=Path.Combine(active,"lighting.orig");
+            string seal=Path.Combine(active,"state.sha256");
+            foreach(var path in new[]{ticket,backup,seal,InPackage("lighting"),InPackage("gi")})
+            {
+                CheckTree(path);
+                Check(File.Exists(path),"缺少文件 "+path);
+            }
+            Check(File.ReadAllText(seal).Trim()==Hash(ticket),"安装记录校验失败。");
+            var row=File.ReadAllLines(ticket).Where(x=>x.StartsWith("lighting\t",StringComparison.Ordinal)).ToArray();
+            Check(row.Length==1,"缺少唯一的 lighting 安装记录。");
+            var cols=row[0].Split('\t');
+            Check(cols.Length==3 && Hash(backup)==cols[1],"原始光照备份不匹配。");
+            Check(OriginalUrp,"不是已核对的 URP 17.3.0 原始文件，保留现有改动。");
+            byte[] old=File.ReadAllBytes(backup);
+            Check(DualPatch.Matches(old,Spec("lighting")),"备份版本不匹配。");
+            string dest=InPackage("lighting");
+            byte[] previous=File.ReadAllBytes(dest);
+            Check(DualPatch.Matches(previous,Spec("lighting")),"本机光照文件发生变化。");
+            string src=DualPatch.Lighting(DualPatch.Decode(old),DualPatch.Decode(File.ReadAllBytes(InPackage("gi"))),header);
+            byte[] next=DualPatch.EncodeLike(old,src);
+            Check(DualPatch.Digest(next)==cols[2],"无法复现上次安装的光照代码，未写入。");
+            if(write)
+            {
+                Put(dest,next,DualPatch.Digest(previous));
+                Check(Hash(dest)==cols[2],"写入后校验失败。");
+            }
+            return "发现旧安装记录，但 Lighting.hlsl 已回到原版。原始文件、备份和待修复内容均已核对。";
+        }
         internal Plan Inspect(string urp, string version, bool registry, bool grass, string header, string configPath)
         {
             Check(!HasState,"已有安装记录。请先还原，不能重复覆盖。");
@@ -271,6 +306,177 @@ namespace Gafa.CozyDualColor.Editor
                 else File.Replace(temp,dest,null);
             }
             finally { if(File.Exists(temp)) File.Delete(temp); }
+        }
+        // Only the two active ASE translucency paths need an additional pass through the color functions.
+        internal string CompleteExtras(bool undo)
+        {
+            string dir=Path.Combine(project,Folder,"Extras_V12");
+            CheckTree(dir);
+            if(undo&&!Directory.Exists(dir))return "";
+            var notes=new List<string>();
+            int hit=0;
+            foreach(string role in new[]{"pw","gafa","card","cluster","bgs","poly"})
+            {
+                var spec=Spec(role);
+                var back=Path.Combine(dir,role+".orig");
+                if(undo&&!File.Exists(back))continue;
+                if(!undo && string.IsNullOrEmpty(lookup(spec.id)))
+                {notes.Add("未找到 "+spec.name);continue;}
+                try
+                {
+                    CheckTree(back);
+                    string path=AssetPath(role,false);
+                    var live=File.ReadAllBytes(path);
+                    var src=DualPatch.Decode(live);
+                    if(undo)
+                    {
+                        var bytes=File.ReadAllBytes(back);
+                        Check(DualPatch.Matches(bytes,spec),"备份不匹配 "+spec.name);
+                        var original=DualPatch.Decode(bytes);
+                        if(src==original)continue;
+                        Check(src==DualPatch.Asset(role,original),"还原前检测到其他修改 "+spec.name);
+                        Check(AssetPath(role)==path,"路径变化 "+spec.name);
+                        Put(path,bytes,DualPatch.Digest(live));
+                        continue;
+                    }
+                    if(DualPatch.Matches(live,spec))
+                    {
+                        var next=DualPatch.EncodeLike(live,DualPatch.Asset(role,src));
+                        Check(AssetPath(role)==path,"路径变化 "+spec.name);
+                        Directory.CreateDirectory(dir);
+                        if(!File.Exists(back))Put(back,live,"-");
+                        Check(Hash(back)==DualPatch.Digest(live),"备份不匹配 "+spec.name);
+                        Put(path,next,DualPatch.Digest(live));
+                        Check(Hash(path)==DualPatch.Digest(next),"写入校验失败 "+spec.name);
+                        if(role=="poly")notes.Add("Polytope 植被已补齐");
+                        hit++;
+                    }
+                    else if(src.Contains(DualPatch.CurrentMarker) && (src.Contains("CzDuo")||src.Contains("CzShade7"))){hit++;if(role=="poly")notes.Add("Polytope 植被已接入");}
+                    else notes.Add("未覆盖其他版本 "+spec.name);
+                }
+                catch(Exception e){if(undo)throw;notes.Add(e.Message);}
+            }
+            if(undo)Directory.Move(dir,dir+"-Restored-"+Guid.NewGuid().ToString("N"));
+            return "Gaia、GAFA 与植被专项代码匹配 "+hit+" 项。"+string.Join("；",notes);
+        }
+        string BkFolder => Path.Combine(project,Folder,"BK_V11");
+        internal bool BkActive => Directory.Exists(BkFolder);
+        static string UpgradeBk(string role,string original)
+        {
+            string old=DualPatch.Asset(role,original);
+            string next=old.Replace("Light czKey = GetMainLight(inputData.shadowCoord);",
+                "Light czKey = GetMainLight(inputData.shadowCoord); // BK_COZY_V11")
+                .Replace("if (_GafaCzDuoV2.x == 0.0 && _GafaCzDuoV2.y == 0.0)",
+                "if (_GafaCzDuoV2.x == 0.0 && _GafaCzDuoV2.y == 0.0 && _CzShade5.w == 0.0 && _CzShape5.z == 0.0)")
+                .Replace("float3 czDir = CzDuoDirect(czKey.color);",
+                "czKey = GetMainLight(inputData.shadowCoord, inputData.positionWS, CalculateShadowMask(inputData));\n                            float3 czDir = CzDuoDirect(czKey.color);")
+                .Replace("CzDuoAmbient(inputData.bakedGI)","CzShade7(inputData.bakedGI,czKey,abs(dot(inputData.normalWS,czKey.direction)))");
+            Check(next.Contains("BK_COZY_V11") && next.Contains("CzShade7(") && next.Contains("CalculateShadowMask(inputData)") && next.Contains("_CzShape5.z == 0.0"),"BK 注入位置不匹配。");
+            return next;
+        }
+        internal static bool KnownShaderSource(string role,byte[] bytes)
+        {
+            if(role!="leaf" && role!="imp" && role!="poly")return false;
+            string raw=BkText(bytes);
+            const string anchor="SUM_LIGHT_TRANSLUCENCY( GetMainLight( inputData.shadowCoord ) );";
+            string original=(role=="poly"?raw:raw.Replace(UpgradeBk(role,anchor),anchor)).Replace(DualPatch.Asset(role,anchor),anchor);
+            if(DualPatch.Digest(DualPatch.Utf8.GetBytes(original))!=Spec(role).sha)return false;
+            return raw==original || raw==DualPatch.Asset(role,original) || (role!="poly" && raw==UpgradeBk(role,original));
+        }
+        static string BkText(byte[] b)=>DualPatch.Decode(b);
+        internal string SyncBk(bool undo)
+        {
+            CheckTree(BkFolder);
+            if(!undo)
+            {
+                Check(IsCurrent,"请先安装统一受光。");
+                string code=File.ReadAllText(InPackage("lighting"));
+                Check(code.Contains("mainLight.color = CzDuoDirect(mainLight.color)") && code.Contains("CzShade7(inputData.bakedGI") && code.Contains("CzGlow5(inputData.positionWS"),"URP 受光代码不完整。");
+                foreach(var pair in new string[][] {new[]{"8665be1c16705ae6b7ccadbce6a33b0b","BK_Grass.shader","3200c8a3488bed5915cdc0326d94218cae808350c4b497785c10cabc5b1c4c8f"},
+new[]{"9649d1f91c4d57cf9516e2cf516d9f2c","BK_StandardLayer.shader","7265b9c4d50d02d1486a13c027a4098a10e4efb7f08dfc735b718db0ce92408c"},
+new[]{"caa1b7f949505078bd2a8bba1630857c","BK_VegetationTrunk.shader","9ca1c4d768fa850a8ed130763268874e57fc621f6ac0387372c15173fbaad52c"}})
+                {
+                    var path=lookup(pair[0]);
+                    Check(!string.IsNullOrEmpty(path)&&path.StartsWith("Assets/",StringComparison.Ordinal) && File.Exists(path),"未找到 "+pair[1]);
+                    string src=BkText(File.ReadAllBytes(path));
+                    Check(DualPatch.Digest(DualPatch.Utf8.GetBytes(src))==pair[2] && src.Contains("UniversalFragmentPBR( inputData, surfaceData)") && src.Contains("ShaderLibrary/Lighting.hlsl"),pair[1]+" 与核对版本不同，已停止。");
+                }
+            }
+            var changes=new List<Change>();
+            var notes=new List<string>();
+            int passed=3;
+            foreach(string role in new[]{"leaf","imp"})
+            {
+                string label=role=="leaf"?"树叶":"远景替身";
+                try
+                {
+                string back=Path.Combine(BkFolder,role+".orig");
+                if(undo && !File.Exists(back))continue;
+                string path=AssetPath(role,false);
+                byte[] live=File.ReadAllBytes(path);
+                var spec=Spec(role);
+                string raw=BkText(live);
+                const string anchor="SUM_LIGHT_TRANSLUCENCY( GetMainLight( inputData.shadowCoord ) );";
+                string block=DualPatch.Asset(role,anchor);
+                string original=raw.Replace(UpgradeBk(role,anchor),anchor).Replace(block,anchor);
+                Check(DualPatch.Digest(DualPatch.Utf8.GetBytes(original))==spec.sha,spec.name+" 含其他修改，未覆盖。");
+                string next=UpgradeBk(role,original);
+                CheckTree(back);
+                if(File.Exists(back))
+                {
+                    byte[] saved=File.ReadAllBytes(back);
+                    string prior=BkText(saved);
+                    Check(prior==original || prior==DualPatch.Asset(role,original),"BK 备份不匹配。");
+                    Check(raw==next || raw==prior,"BK 文件发生变化，未覆盖。");
+                    if(!undo && raw!=next)Check(AssetPath(role)==path,"路径变化 "+spec.name);
+                    if(undo)
+                    {
+                        if(raw!=prior){Check(AssetPath(role)==path,"路径变化 "+spec.name);changes.Add(new Change{path=path,source=live,bytes=saved});}
+                        continue;
+                    }
+                }
+                else
+                {
+                    Check(raw==original || raw==DualPatch.Asset(role,original),"缺少 BK 原始备份。");
+                    Check(AssetPath(role)==path,"路径变化 "+spec.name);
+                    Directory.CreateDirectory(BkFolder);
+                    Put(back,live,"-");
+                    Check(Hash(back)==DualPatch.Digest(live),"BK 备份校验失败。");
+                }
+                if(raw!=next)
+                {
+                    var nextBytes=DualPatch.EncodeLike(live,next);
+                    Put(path,nextBytes,DualPatch.Digest(live));
+                    Check(Hash(path)==DualPatch.Digest(nextBytes),"写入校验失败 "+spec.name);
+                }
+                notes.Add(label+(raw==next?"已接入":"已补齐"));
+                passed++;
+                }
+                catch(Exception ex)
+                {
+                    if(undo)throw;
+                    notes.Add(label+"未完成："+ex.Message);
+                }
+            }
+            if(!undo)return "BK "+passed+"/5。"+string.Join("；",notes);
+            var applied=new List<Change>();
+            try
+            {
+                foreach(var c in changes)
+                {
+                    Put(c.path,c.bytes,DualPatch.Digest(c.source));
+                    applied.Add(c);
+                    Check(Hash(c.path)==DualPatch.Digest(c.bytes),"BK 写入校验失败。");
+                }
+                if(undo && BkActive)Directory.Move(BkFolder,BkFolder+"-Restored-"+Guid.NewGuid().ToString("N"));
+            }
+            catch
+            {
+                applied.Reverse();
+                foreach(var c in applied)Put(c.path,c.source,DualPatch.Digest(c.bytes));
+                throw;
+            }
+            return "已撤回 BK 透光补丁。";
         }
         internal void Install(Plan p)
         {
