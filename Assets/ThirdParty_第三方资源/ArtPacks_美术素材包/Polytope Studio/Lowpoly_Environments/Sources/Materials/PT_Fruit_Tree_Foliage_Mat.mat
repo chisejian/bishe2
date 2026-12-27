@@ -97,7 +97,7 @@ Material:
     - _GlossyReflections: 1
     - _Gradient: 0.123
     - _GradientPower: 1.74
-    - _LeavesThickness: 0.5
+    - _LeavesThickness: 0.328
     - _MaskClipValue: 0.5
     - _Metallic: 0
     - _Mode: 3
@@ -107,7 +107,7 @@ Material:
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _SNOWONOFF: 0
-    - _Smoothness: 0
+    - _Smoothness: 0.815
     - _SmoothnessTextureChannel: 0
     - _SnowAmount: 1
     - _SnowCoverage: 0.45
@@ -134,6 +134,6 @@ Material:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _GroundColor: {r: 0.4339623, g: 0.08802065, b: 0.08802065, a: 1}
-    - _TopColor: {r: 0.19748716, g: 0.5, b: 0.06367925, a: 1}
+    - _TopColor: {r: 0.61894053, g: 0.7484276, b: 0.56249744, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
