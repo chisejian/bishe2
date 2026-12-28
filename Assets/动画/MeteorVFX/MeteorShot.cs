@@ -13,6 +13,7 @@ namespace Bishe.Effects
     {
         [InspectorName("流星")] public MeteorWake meteor;
         [InspectorName("月光")] public Transform moon;
+        [InspectorName("固定开场取景")] public bool fixedOpeningFrame;
         [InspectorName("落点")] public Vector3 landing;
         [InspectorName("爆炸取景高度")] public float aimHeight = 11f;
         [InspectorName("原开场菜单")] public Canvas openingMenu;
@@ -26,6 +27,7 @@ namespace Bishe.Effects
         Vector3 Viewpoint => menuPosition+Vector3.up*4.55f;
         Camera lens;
         Vector3 origin;
+        Quaternion openingFrame;
         float originalFov, originalNear;
         CanvasGroup reveal;
         CozySatelliteModule satellites;
@@ -112,6 +114,7 @@ namespace Bishe.Effects
         void RememberOrigin()
         {
             origin=transform.position;
+            openingFrame=transform.rotation;
             originalFov=lens.fieldOfView;
             originalNear=lens.nearClipPlane;
         }
@@ -168,10 +171,9 @@ namespace Bishe.Effects
             if (!moon || !meteor) return;
             float t=meteor.impactSeconds;
             Vector3 eye=Viewpoint;
-            Vector3 sky=-moon.forward;
             // Keep stars and pickup timing in the moon's original frame even
             // as the opening composition widens to include the canopy.
-            var moonFrame=Quaternion.LookRotation(sky);
+            var moonFrame = fixedOpeningFrame ? openingFrame : Quaternion.LookRotation(-moon.forward);
             meteor.SkyGlints(eye,moonFrame,lens.farClipPlane,originalFov);
             float progress=FollowProgress(moonFrame,eye);
             float lead=progress*(1-progress);
