@@ -201010,8 +201010,8 @@ MonoBehaviour:
   torsoTwist: 0
   standDuration: 2.1
   cameraDuration: 3.4
-  menuCameraOffset: {x: -0.4, y: 0.5, z: 1.5}
-  menuLookHeight: 0.58
+  menuCameraOffset: {x: -0.68, y: 0.64, z: 1.5}
+  menuLookHeight: 0.31
   menuFieldOfView: 37
   cameraArcWidth: 1.8
   menuCanvas: {fileID: 862068416}

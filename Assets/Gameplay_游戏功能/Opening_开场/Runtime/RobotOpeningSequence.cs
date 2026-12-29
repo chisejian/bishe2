@@ -193,9 +193,13 @@ namespace RobotOpening
             }
             if (State == OpeningState.Menu)
             {
-                if(GetSeatedSettingsHash()!=seatedSettingsHash)RebuildSeatedPose();
-                ApplyPose(0);
-                if (chest) chest.rotation = Quaternion.AngleAxis(Mathf.Sin(Time.unscaledTime*.8f)*.65f,playerAnimator.transform.right)*chest.rotation;
+                if(maxStand) SampleMaxStand(0);
+                else
+                {
+                    if(GetSeatedSettingsHash()!=seatedSettingsHash)RebuildSeatedPose();
+                    ApplyPose(0);
+                    if (chest) chest.rotation = Quaternion.AngleAxis(Mathf.Sin(Time.unscaledTime*.8f)*.65f,playerAnimator.transform.right)*chest.rotation;
+                }
                 BuildMenuCamera();
                 ApplyMenuCamera();
                 float fade = Mathf.Clamp01((Time.unscaledTime-stateStarted)/.65f);
@@ -205,7 +209,8 @@ namespace RobotOpening
             else if (State == OpeningState.Transition)
             {
                 float elapsed = Time.unscaledTime - stateStarted;
-                ApplyPose(Mathf.SmoothStep(0,1,Mathf.Clamp01(elapsed/standDuration)));
+                if(maxStand) SampleMaxStand(elapsed);
+                else ApplyPose(Mathf.SmoothStep(0,1,Mathf.Clamp01(elapsed/standDuration)));
                 menuContent.alpha = 1-Mathf.Clamp01(elapsed/.4f);
                 if (elapsed >= cameraDuration) CompleteOpening();
             }
@@ -214,6 +219,24 @@ namespace RobotOpening
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;
                 ProjectMenu();
+            }
+        }
+
+        // The Max clip is relative to BellyRobot. Keep the Animator disabled until the handoff.
+        AnimationClip maxStand;
+        void SampleMaxStand(float elapsed)
+        {
+            if(!visualRoot)return;
+            visualRoot.localPosition=standingVisualPosition;
+            maxStand.SampleAnimation(visualRoot.gameObject,Mathf.Clamp(elapsed,0,maxStand.length));
+            float blend=Mathf.SmoothStep(0,1,Mathf.InverseLerp(maxStand.length,cameraDuration,elapsed));
+            if(blend<=0)return;
+            for(int i=0;i<bones.Count;i++)
+            {
+                var joint=bones[i];
+                if(!joint)continue;
+                joint.localPosition=Vector3.Lerp(joint.localPosition,standingPositions[i],blend);
+                joint.localRotation=Quaternion.Slerp(joint.localRotation,standingRotations[i],blend);
             }
         }
 
@@ -231,6 +254,18 @@ namespace RobotOpening
                 var bone = playerAnimator.GetBoneTransform((HumanBodyBones)i);
                 if (bone) bones.Add(bone);
             }
+            if((gameObject.scene.path=="Assets/Scenes_场景/Test_测试场景/动画zhou.unity" ||
+                gameObject.scene.path=="Assets/Scenes_场景/Main_正式场景/正式场景_清理版.unity") &&
+               visualRoot.Find("Robot_GameRig/Root/mixamorig:Hips"))
+                maxStand=Resources.Load<AnimationClip>("Bishe2StandMax");
+            if(maxStand)
+            {
+                // Include non-humanoid finger and end joints so no clip pose survives the handoff.
+                foreach(var joint in visualRoot.Find("Robot_GameRig/Root").GetComponentsInChildren<Transform>(true))
+                    if(joint.name.StartsWith("mixamorig:",StringComparison.Ordinal) && !bones.Contains(joint))
+                        bones.Add(joint);
+                cameraDuration=Mathf.Max(cameraDuration,maxStand.length+.25f);
+            }
             standingPositions = new Vector3[bones.Count];
             standingRotations = new Quaternion[bones.Count];
             seatedPositions = new Vector3[bones.Count];
@@ -244,7 +279,12 @@ namespace RobotOpening
             leftSoleOffset = leftFoot.position.y-player.position.y;
             rightSoleOffset = rightFoot.position.y-player.position.y;
             standingLeftFootRotation = leftFoot.rotation; standingRightFootRotation = rightFoot.rotation;
-            RebuildSeatedPose();
+            if(maxStand)
+            {
+                SampleMaxStand(0);
+                MenuHipHeight=hips.position.y-groundY;
+            }
+            else RebuildSeatedPose();
             poseReady=true;
         }
 
@@ -318,6 +358,7 @@ namespace RobotOpening
         static void AlignBone(Transform bone,Transform child,Vector3 direction) { bone.rotation=Quaternion.FromToRotation(child.position-bone.position,direction.normalized)*bone.rotation; }
         void ApplyPose(float standing)
         {
+            if(maxStand){SampleMaxStand(standing*cameraDuration);return;}
             if(visualRoot)visualRoot.localPosition=Vector3.Lerp(seatedVisualPosition,standingVisualPosition,standing);
             for(int i=0;i<bones.Count;i++)
             {

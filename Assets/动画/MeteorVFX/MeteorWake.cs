@@ -310,7 +310,8 @@ namespace Bishe.Effects
         bool ShowImpact()
         {
             if(impactSeconds<Launch-Contact-.0001f || impactSeconds>=-.0001f) RestoreBody();
-            SyncSmoke(impactSeconds + .0001f >= smokeDelay);
+            float delay = fasterOpening ? smokeDelay * .5f : smokeDelay;
+            SyncSmoke(impactSeconds + .0001f >= delay);
             if (impactSeconds < Launch-Contact-.0001f)
             {
                 if (!root) Build();
@@ -674,8 +675,26 @@ namespace Bishe.Effects
             showingPod=false;
         }
 
+        // Keep the moon hold and post-impact camera on their original clocks.
+        const float EntrySpeed = 1.3f;
+        bool fasterOpening;
+        Animator entryAnimator;
+        float savedSpeed;
+        bool speeding;
+
+        void UpdateEntrySpeed(bool flying)
+        {
+            if (!entryAnimator || speeding == flying) return;
+            if (flying) savedSpeed = entryAnimator.speed;
+            entryAnimator.speed = flying ? savedSpeed * EntrySpeed : savedSpeed;
+            speeding = flying;
+        }
+
         void OnDisable()
         {
+            UpdateEntrySpeed(false);
+            entryAnimator = null;
+            fasterOpening = false;
             RestoreBody();
             airborne=hull=nucleus=null;
             gust?.Dispose();
@@ -698,6 +717,9 @@ namespace Bishe.Effects
 
         void OnEnable()
         {
+            fasterOpening = Application.IsPlaying(gameObject) &&
+                gameObject.scene.path == "Assets/Scenes_场景/Main_正式场景/正式场景_清理版.unity";
+            if (fasterOpening) entryAnimator = GetComponent<Animator>();
 #if UNITY_EDITOR
             if (!Application.IsPlaying(gameObject))
             {
@@ -728,6 +750,8 @@ namespace Bishe.Effects
         void LateUpdate()
         {
             if (!Application.IsPlaying(gameObject) || !glow) return;
+            if (fasterOpening)
+                UpdateEntrySpeed(impactSeconds >= Launch - Contact - .0001f && impactSeconds < -.0001f);
             if (ShowImpact()) return;
             double now = Time.timeAsDouble;
             Vector3 pos = transform.position;
