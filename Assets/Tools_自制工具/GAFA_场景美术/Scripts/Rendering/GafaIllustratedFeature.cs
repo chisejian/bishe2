@@ -94,6 +94,8 @@ class GafaIllustratedPass : ScriptableRenderPass
     class InkData
     {
         public RendererListHandle list;
+        public Material maskMaterial;
+        public int maskPass, cameraMask;
     }
 
     // 每个全屏通道一份参数；纹理在执行时才可用，所以放进各自的 MaterialPropertyBlock（录制命令时复制）
@@ -186,7 +188,15 @@ class GafaIllustratedPass : ScriptableRenderPass
             builder.UseRendererList(data.list);
             builder.SetRenderAttachment(ink, 0, AccessFlags.Write);
             builder.SetRenderAttachmentDepth(depthAttachment, AccessFlags.Read);
-            builder.SetRenderFunc((InkData d, RasterGraphContext ctx) => ctx.cmd.DrawRendererList(d.list));
+            data.maskMaterial = m_Material;
+            data.maskPass = m_Material.FindPass("RobotNoInk");
+            data.cameraMask = cameraData.camera.cullingMask;
+            builder.SetRenderFunc((InkData d, RasterGraphContext ctx) =>
+            {
+                ctx.cmd.DrawRendererList(d.list);
+                if (d.maskPass >= 0)
+                    RobotV4Runtime.RobotMaterialBinding.MaskInk(ctx.cmd, d.maskMaterial, d.maskPass, d.cameraMask);
+            });
         }
 
         // ---------------------------------------------------------------- 2. SAO（半分辨率）+ 深度感知模糊

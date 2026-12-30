@@ -374,5 +374,30 @@ Shader "Hidden/GAFA/IllustratedPost"
             }
             ENDHLSL
         }
+
+        // Ink mode zero only on depth-matched robot pixels. Leave camera color and depth intact.
+        Pass
+        {
+            Name "RobotNoInk"
+            ZTest Equal
+            ZWrite Off
+            ColorMask A
+            HLSLPROGRAM
+            #pragma vertex RobotMaskVert
+            #pragma fragment RobotMaskFrag
+            #pragma multi_compile_instancing
+            struct RobotVertex
+            {
+                float3 positionOS : POSITION;
+                UNITY_VERTEX_INPUT_INSTANCE_ID
+            };
+            float4 RobotMaskVert(RobotVertex input) : SV_POSITION
+            {
+                UNITY_SETUP_INSTANCE_ID(input);
+                return TransformObjectToHClip(input.positionOS);
+            }
+            half4 RobotMaskFrag() : SV_Target { return half4(0, 0, 0, 0); }
+            ENDHLSL
+        }
     }
 }

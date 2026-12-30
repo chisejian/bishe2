@@ -16,7 +16,14 @@ namespace RobotOpening
 
         RobotOpeningSequence opening;
         AudioSource music;
-        GameObject overlay;
+        GameObject overlay, pausePanel;
+        Button resumeButton;
+        float previousScale;
+        bool paused, returnToPause;
+        bool[] enabledControls;
+#if ENABLE_INPUT_SYSTEM
+        PlayerInput playerInput;
+#endif
         Slider firstSlider;
         float originalVolume;
         readonly Channel soundtrack = new Channel("Music");
@@ -44,6 +51,11 @@ namespace RobotOpening
         void Awake()
         {
             opening = GetComponent<RobotOpeningSequence>();
+            // Older scenes parent the speaker under the opening-only CanvasGroup.
+            menuButton.transform.SetParent(opening.menuCanvas.transform, false);
+#if ENABLE_INPUT_SYSTEM
+            playerInput = opening.playerInputs.GetComponent<PlayerInput>();
+#endif
             originalVolume = AudioListener.volume;
             soundtrack.Load();
             effects.Load();
@@ -67,31 +79,131 @@ namespace RobotOpening
 
         void Open()
         {
-            if (opening.State != RobotOpeningSequence.OpeningState.Menu) return;
+            if (overlay && overlay.activeSelf) { Close(); return; }
+            returnToPause = paused;
+            if (returnToPause) pausePanel.SetActive(false);
+            if (opening.IsGameplayReady) PauseGameplay();
             if (!overlay) BuildPanel();
-            opening.menuContent.interactable = false;
-            opening.menuContent.blocksRaycasts = false;
+            if (opening.State == RobotOpeningSequence.OpeningState.Menu)
+                opening.menuContent.interactable = opening.menuContent.blocksRaycasts = false;
             overlay.SetActive(true);
             firstSlider.Select();
         }
 
         void Update()
         {
-            if (!overlay || !overlay.activeSelf) return;
 #if ENABLE_INPUT_SYSTEM
-            if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame) Close();
+            bool escape = Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame;
 #else
-            if (Input.GetKeyDown(KeyCode.Escape)) Close();
+            bool escape = Input.GetKeyDown(KeyCode.Escape);
 #endif
+            if (overlay && overlay.activeSelf)
+            {
+                if (opening.IsGameplayReady && !paused) PauseGameplay();
+                if (escape) Close();
+                return;
+            }
+            if (!opening.IsGameplayReady) return;
+            if (escape)
+            {
+                if (paused) Resume();
+                else ShowPause();
+                return;
+            }
+            if (paused) return;
+#if ENABLE_INPUT_SYSTEM
+            bool drag = Mouse.current != null && Mouse.current.rightButton.isPressed;
+            bool mouseLook = !playerInput || string.IsNullOrEmpty(playerInput.currentControlScheme)
+                || playerInput.currentControlScheme == "KeyboardMouse";
+#else
+            bool drag = Input.GetMouseButton(1);
+            bool mouseLook = true;
+#endif
+            SetPointer(drag && mouseLook && Application.isFocused);
+            if (mouseLook && !drag) opening.playerInputs.look = Vector2.zero;
+        }
+
+        void SetPointer(bool locked)
+        {
+            var input = opening.playerInputs;
+            input.cursorLocked = locked;
+            if ((Cursor.lockState == CursorLockMode.Locked) != locked || Cursor.visible == locked)
+                input.SetCursorState(locked);
+        }
+
+        void PauseGameplay()
+        {
+            if (paused) return;
+            paused = true;
+            previousScale = Time.timeScale;
+            Time.timeScale = 0;
+            SetPointer(false);
+            var controls = opening.controlsToGate;
+            enabledControls = new bool[controls.Length];
+            for (int i = 0; i < controls.Length; i++)
+            {
+                if (!controls[i]) continue;
+                enabledControls[i] = controls[i].enabled;
+                controls[i].enabled = false;
+            }
+            ResetInput();
+        }
+
+        void ResetInput()
+        {
+            var input = opening.playerInputs;
+            if (!input) return;
+            input.move = input.look = Vector2.zero;
+            input.jump = input.sprint = false;
+        }
+
+        void ShowPause()
+        {
+            PauseGameplay();
+            if (!pausePanel)
+            {
+                var shade = Shade("PauseMenu");
+                pausePanel = shade.gameObject;
+                resumeButton = ActionButton(shade, "Resume", 0, 40);
+                resumeButton.onClick.AddListener(Resume);
+                ActionButton(shade, "Quit", 0, -40).onClick.AddListener(Quit);
+            }
+            pausePanel.SetActive(true);
+            resumeButton.Select();
+        }
+
+        void Resume()
+        {
+            if (!paused) return;
+            paused = false;
+            Time.timeScale = previousScale;
+            if (pausePanel) pausePanel.SetActive(false);
+            var events = UnityEngine.EventSystems.EventSystem.current;
+            if (events) events.SetSelectedGameObject(null);
+            if (!opening) return;
+            ResetInput();
+            var controls = opening.controlsToGate;
+            for (int i = 0; i < enabledControls.Length; i++)
+                if (enabledControls[i] && controls[i]) controls[i].enabled = true;
         }
 
         void Close()
         {
             PlayerPrefs.Save();
             overlay.SetActive(false);
-            opening.menuContent.interactable = true;
-            opening.menuContent.blocksRaycasts = true;
-            menuButton.Select();
+            if (returnToPause) ShowPause();
+            else if (paused) Resume();
+            else if (opening.State == RobotOpeningSequence.OpeningState.Menu)
+            {
+                opening.menuContent.interactable = opening.menuContent.blocksRaycasts = true;
+                menuButton.Select();
+            }
+        }
+
+        void OnDisable()
+        {
+            if (overlay) overlay.SetActive(false);
+            Resume();
         }
 
         void Quit()
@@ -110,6 +222,7 @@ namespace RobotOpening
             if (menuButton) menuButton.onClick.RemoveListener(Open);
             if (quitButton) quitButton.onClick.RemoveListener(Quit);
             if (overlay) Destroy(overlay);
+            if (pausePanel) Destroy(pausePanel);
         }
 
         static RectTransform Rect(Transform parent, string name, float x, float y, float w, float h)
@@ -151,12 +264,19 @@ namespace RobotOpening
             return button;
         }
 
-        void BuildPanel()
+        RectTransform Shade(string name)
         {
-            var shade = Rect(opening.menuCanvas.transform, "AudioSettings", 0, 0, 0, 0);
+            var shade = Rect(opening.menuCanvas.transform, name, 0, 0, 0, 0);
             shade.anchorMin = Vector2.zero;
             shade.anchorMax = Vector2.one;
             Paint(shade, new Color(0.02f, 0.04f, 0.08f, 0.62f), true);
+            menuButton.transform.SetAsLastSibling();
+            return shade;
+        }
+
+        void BuildPanel()
+        {
+            var shade = Shade("AudioSettings");
             overlay = shade.gameObject;
             var panel = Rect(shade, "Panel", 0, 0, 850, 420);
             Paint(panel, new Color(0.055f, 0.105f, 0.14f, 0.96f));
