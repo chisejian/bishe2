@@ -333,20 +333,20 @@ MonoBehaviour:
   sourcePrefabGuid: 23ac352ffe0f3f249999f2444b7bcbfa
   revision: a4949e3d064c49dc96a2ac89a5617699
   protectedSourcePaths:
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTreeBroken02.fbx
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeBroken02.mat
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/PineTrees/Textures/PineTreeTrunk01_o.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeBroken02_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTreeBroken02.fbx
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeBroken02.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/PineTrees/Textures/PineTreeTrunk01_o.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeBroken02_m.png
   - Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeBroken02_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeBroken02_n.png
   - "Assets/Legacy_历史资源/Bishe_旧工程/DirectoryRemnants_目录遗留/Assets/\u6811/OakTreeBroken02.prefab"
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/PineTrees/Textures/PineTreeTrunk01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/PineTrees/Textures/PineTreeTrunk01_m.png
   - Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
   - Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_mask.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_mask.png
 --- !u!21 &171094660244971832
 Material:
   serializedVersion: 8

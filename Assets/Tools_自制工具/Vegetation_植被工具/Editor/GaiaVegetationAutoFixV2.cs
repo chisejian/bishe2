@@ -20,7 +20,7 @@ public sealed class GaiaVegetationAutoFixV2 : EditorWindow
     private const int MaxDetailVertices = 180000;
     private readonly List<GameObject> sources = new List<GameObject>();
     private Vector2 scroll;
-    private string outputFolder = "Assets/ThirdParty_第三方资源/Modified_改造素材包/GaiaVegetation_盖亚植被/Repaired_修复成果";
+    private string outputFolder = "Assets/Art_游戏美术/Modified_改造素材包/GaiaVegetation_盖亚植被/Repaired_修复成果";
     private int detailLod = 1;
     private float treeThreshold = 4.5f;
     private bool includeModelFBX = false;
@@ -265,7 +265,7 @@ public sealed class GaiaVegetationAutoFixV2 : EditorWindow
     {
         if (string.IsNullOrEmpty(path) || !path.StartsWith("Assets/", StringComparison.Ordinal) ||
             path.Contains("..") || path.EndsWith("/") || path.Contains("//"))
-            throw new Exception("输出目录必须为 Assets/ 下的安全路径，例如 Assets/ThirdParty_第三方资源/Modified_改造素材包/GaiaVegetation_盖亚植被/Repaired_修复成果");
+            throw new Exception("输出目录必须为 Assets/ 下的安全路径，例如 Assets/Art_游戏美术/Modified_改造素材包/GaiaVegetation_盖亚植被/Repaired_修复成果");
     }
 
     private void InspectAll()

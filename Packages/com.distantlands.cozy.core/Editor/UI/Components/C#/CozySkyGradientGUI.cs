@@ -56,7 +56,7 @@ namespace DistantLands.Cozy.EditorScripts
                 string assetPath = AssetDatabase.GetAssetPath(profile);
                 if (assetPath.StartsWith("Packages/", System.StringComparison.Ordinal))
                 {
-                    const string folder = "Assets/COZY_CustomSky";
+                    const string folder = "Assets/Art_游戏美术/COZY_CustomSky";
                     if (!AssetDatabase.IsValidFolder(folder)) AssetDatabase.CreateFolder("Assets", "COZY_CustomSky");
                     string newPath = AssetDatabase.GenerateUniqueAssetPath(folder + "/" + PresetNames[index + 1] + ".asset");
                     editable = Object.Instantiate(profile);

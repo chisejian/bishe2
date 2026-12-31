@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Water02
+  m_Shader: {fileID: -6465566751694194690, guid: 823f6b206953b674a9a64f9e3ec57752, type: 3}
+  m_Parent: {fileID: 2100000, guid: ac035e850020fe84dae1e5dd49abb816, type: 2}
+  m_ModifiedSerializedProperties: 8
+  m_ValidKeywords:
+  - _CAUSTICS
+  - _INTERSECTION_FOAM
+  - _NORMALMAP
+  - _REFRACTION
+  - _TRANSLUCENCY
+  m_InvalidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _FOAMON_ON
+  - _INTERSECTIONSHARP_ON
+  - _RECEIVEDYNAMICEFFECTSHEIGHT_ON
+  - _RECEIVEDYNAMICEFFECTSNORMAL_ON
+  - _RIVERMODELEGACY_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  - _ZCLIP_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  - SHADOWCASTER
+  - DepthOnly
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FoamTexDynamic:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _IntersectionNoise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CausticsBrightness: 2
+    - _CausticsOn: 1
+    - _CausticsSpeed: 1.5
+    - _Cull: 0
+    - _Depth: 0.45
+    - _DistanceNormalsTiling: 0.1
+    - _DstBlend: 10
+    - _EdgeFade: 0.1
+    - _EnvironmentReflectionsOn: 1
+    - _FoamBaseAmount: 0
+    - _FoamBubblesStrength: 0.1
+    - _FoamDistortion: 0
+    - _FoamSpeed: 1
+    - _FoamSubSpeed: -0.25
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _HorizonDistance: 8
+    - _IntersectionClipping: 0.5
+    - _IntersectionFalloff: 0.5
+    - _IntersectionLength: 3
+    - _IntersectionRippleDist: 32
+    - _IntersectionRippleStrength: 0.5
+    - _IntersectionSpeed: 0.1
+    - _IntersectionTiling: 0.2
+    - _LightingOn: 1
+    - _NormalSpeed: 3
+    - _NormalStrength: 0.135
+    - _NormalTiling: 0.05
+    - _ReceiveShadows: 1
+    - _ReflectionDistortion: 0.05
+    - _ReflectionStrength: 1
+    - _RefractionOn: 1
+    - _RefractionStrength: 0.1
+    - _ShadingMode: 1
+    - _SlopeSpeed: 2
+    - _Smoothness: 0.8
+    - _SparkleIntensity: 0
+    - _SparkleSize: 0.28
+    - _SunReflectionDistortion: 0.49
+    - _SunReflectionSize: 0.5
+    - _Surface: 1
+    - _Tiling: 4
+    - _TranslucencyCurvatureMask: 0.75
+    - _TranslucencyOn: 1
+    - _TranslucencyReflectionMask: 1
+    - _WaveHeight: 0.15
+    - _WaveNormalStr: 0.1
+    - _WaveSpeed: 2
+    - _WaveSteepness: 0.1
+    - _WaveTint: 0
+    m_Colors:
+    - _BaseColor: {r: 0.097187586, g: 0.15330923, b: 0.22641507, a: 0.65}
+    - _Color: {r: 0.09718756, g: 0.1533092, b: 0.22641504, a: 0.65}
+    - _Direction: {r: 1, g: 0, b: -1, a: 0.2}
+    - _DistanceNormalsFadeDist: {r: 100, g: 300, b: 0, a: 0}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HorizonColor: {r: 0.84, g: 1, b: 1, a: 0.15}
+    - _NormalTiling: {r: 0.5, g: 0.5, b: 0, a: 0}
+    - _ShallowColor: {r: 0.1, g: 0.9, b: 0.89, a: 0.02}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _WaterShallowColor: {r: 0, g: 0, b: 0, a: 0}
+    - _WaveFadeDistance: {r: 150, g: 500, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &9054511472871577933
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

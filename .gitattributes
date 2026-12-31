@@ -4,8 +4,8 @@
 Packages/com.unity.render-pipelines.universal/** -text
 Packages/com.unity.render-pipelines.universal-config/** -text
 Assets/B904_35_Selected_ASCII_Embedded.fbx filter=lfs diff=lfs merge=lfs -text
-Assets/ThirdParty_第三方资源/美术馆资源/B904/B904/2.blend filter=lfs diff=lfs merge=lfs -text
-Assets/ThirdParty_第三方资源/JP_School*corridor_V2/Scenes/School_Corridor/LightingData.asset filter=lfs diff=lfs merge=lfs -text
+Assets/Art_游戏美术/美术馆资源/B904/B904/2.blend filter=lfs diff=lfs merge=lfs -text
+Assets/Art_游戏美术/JP_School*corridor_V2/Scenes/School_Corridor/LightingData.asset filter=lfs diff=lfs merge=lfs -text
 Assets/Scenes_场景/Main_正式场景/RooftopAged/Refit/2.fbx filter=lfs diff=lfs merge=lfs -text
 Assets/Scenes_场景/Test_测试场景/Rooftop01/TerrainLocal/Map.asset filter=lfs diff=lfs merge=lfs -text
-Assets/NavMeshProject/Assets/PureNature/Scenes/Scene_Demo/场景1.asset filter=lfs diff=lfs merge=lfs -text
+Assets/Legacy_历史资源/NavMeshProject/Assets/PureNature/Scenes/Scene_Demo/场景1.asset filter=lfs diff=lfs merge=lfs -text

@@ -91,7 +91,7 @@ MonoBehaviour:
   m_Name: GafaIllustratedProfile
   m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.VolumeProfile
   components:
-  - {fileID: 5676989083947227528}
+  - {fileID: 5676989083947227529}
   - {fileID: 3605233730461457111}
   - {fileID: -3042119193601805519}
   - {fileID: -2087075095130149561}
@@ -135,7 +135,7 @@ MonoBehaviour:
   maxNits:
     m_OverrideState: 0
     m_Value: 1000
---- !u!114 &5676989083947227528
+--- !u!114 &5676989083947227529
 MonoBehaviour:
   m_ObjectHideFlags: 3
   m_CorrespondingSourceObject: {fileID: 0}

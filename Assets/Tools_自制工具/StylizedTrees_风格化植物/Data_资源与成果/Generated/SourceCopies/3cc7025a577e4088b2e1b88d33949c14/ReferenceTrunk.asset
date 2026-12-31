@@ -548,23 +548,23 @@ MonoBehaviour:
   sourcePrefabGuid: be8551c551cbeae48a33eb963131894a
   revision: 3cc7025a577e4088b2e1b88d33949c14
   protectedSourcePaths:
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree05_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Materials/OakTreeDead01.mat
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree05_id.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeDead.mat
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree02_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTreeDead01.fbx
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree05_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Materials/OakTreeDead01.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree05_id.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeDead.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree02_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTreeDead01.fbx
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeDead01_a.png
   - Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree01_m.png
   - "Assets/Legacy_历史资源/Bishe_旧工程/DirectoryRemnants_目录遗留/Assets/\u6811/OakTreeDead01.prefab"
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Noise_ColorVariation.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Noise_ColorVariation.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_n.png
   - Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
   - Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_id.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_id.png

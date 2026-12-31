@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:Template name="Toolbar" src="project://database/Assets/Art_%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF/Functional_%E5%8A%9F%E8%83%BD%E6%8F%92%E4%BB%B6/Stylized%20Water%20For%20URP/Scripts/UI/Toolbar.uxml" />
+    <ui:Instance template="Toolbar" />
+    <ui:Label text="Stylized Water For URP" style="-unity-text-align: upper-center;&#10;margin-bottom: 10px;&#10;margin-top: 10px;&#10;">
+        <Style src="project://database/Assets/Art_%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF/Functional_%E5%8A%9F%E8%83%BD%E6%8F%92%E4%BB%B6/Stylized%20Water%20For%20URP/Scripts/UI/About.uss" />
+    </ui:Label>
+    <ui:Label text="Version 1.1.2 (September 2020)" style="margin-bottom: 10px;&#10;margin-top: 10px;&#10;-unity-text-align: upper-center;&#10;">
+        <Style src="project://database/Assets/Art_%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF/Functional_%E5%8A%9F%E8%83%BD%E6%8F%92%E4%BB%B6/Stylized%20Water%20For%20URP/Scripts/UI/About.uss" />
+    </ui:Label>
+    <ui:Label text="Designed &amp; Developed by Alexander Ameye" style="-unity-text-align: upper-center;&#10;margin-bottom: 10px;&#10;margin-top: 10px;&#10;">
+        <Style src="project://database/Assets/Art_%E6%B8%B8%E6%88%8F%E7%BE%8E%E6%9C%AF/Functional_%E5%8A%9F%E8%83%BD%E6%8F%92%E4%BB%B6/Stylized%20Water%20For%20URP/Scripts/UI/About.uss" />
+    </ui:Label>
+</ui:UXML>

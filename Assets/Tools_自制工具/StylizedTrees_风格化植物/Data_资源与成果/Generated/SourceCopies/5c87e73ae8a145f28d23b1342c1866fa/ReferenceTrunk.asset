@@ -156,31 +156,31 @@ MonoBehaviour:
   sourcePrefabGuid: 7836fe73991d47f438b48060514f50a8
   revision: 5c87e73ae8a145f28d23b1342c1866fa
   protectedSourcePaths:
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeLeaves01b_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTree04.fbx
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree02_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeLeaves01_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree04_id.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Clouds/NoiseClouds01.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Materials/OakTree04.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeLeaves01b_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/OakTree04.fbx
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree02_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTreeLeaves01_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree04_id.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Clouds/NoiseClouds01.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Materials/OakTree04.mat
   - Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs
   - "Assets/Legacy_历史资源/Bishe_旧工程/DirectoryRemnants_目录遗留/Assets/\u6811/OakTree04.prefab"
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree01_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTree04.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTree04.mat
   - Packages/com.unity.render-pipelines.universal/Shaders/SimpleLit.shader
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree04_n.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Noise_ColorVariation.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/OakTree04_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Noise_ColorVariation.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_m.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Grass01_a.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Textures/Surfaces/Moss_n.png
   - Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_n.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/OakTree04_n.png
   - Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_id.png
-  - Assets/ThirdParty_第三方资源/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeLeaves01.mat
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/Billboards/Tree01_id.png
+  - Assets/Art_游戏美术/ArtPacks_美术素材包/PureNature_自然环境/Package_素材包/Models/Vegetation/OakTrees/Textures/Materials/OakTreeLeaves01.mat
 --- !u!21 &2553390163239973523
 Material:
   serializedVersion: 8
